@@ -10,7 +10,7 @@
     core: { name: "Ferdinand", role: "Your assistant", price: 0 },
     sales: { name: "AI Sales Rep", role: "Finds and follows up new business", price: 79 },
     receptionist: { name: "AI Receptionist", role: "Answers every enquiry, books it in", price: 49 },
-    bookkeeper: { name: "AI Bookkeeper", role: "Invoices, receipts and chasing payments", price: 49 },
+    bookkeeper: { name: "AI Bookkeeper", role: "Invoices, receipts and chasing payments", price: 0, soon: true }, // not built yet: shown as Coming soon, never priced or counted
     marketer: { name: "AI Marketer", role: "Posts, reviews and newsletters in your brand", price: 59 },
     custom: { name: "Your own AI employee", role: "Any computer task you show it once", price: 99 }
   };
@@ -178,7 +178,9 @@
     var recovered = n * t.enq * t.miss * ANSWERED;
     var recoveredValue = recovered * t.win * t.job;
     var conversations = PROSPECTS * REPLY;
-    var hires = t.hire.slice(0, 3);
+    // Only AI employees you can hire today are recommended and costed. Ones still coming (soon: true) are listed after them.
+    var hires = t.hire.filter(function (k) { return !EMP[k].soon; }).slice(0, 3);
+    var soon = t.hire.filter(function (k) { return EMP[k].soon; });
     var hireCost = hires.reduce(function (a, k) { return a + EMP[k].price; }, 0);
     var cost = (n === 1 ? 29 : 39 * n) + Math.min(199, hireCost);
     var gain = timeValue + recoveredValue;
@@ -186,7 +188,7 @@
       type: t, key: typeKey in TYPES ? typeKey : "other", people: n,
       hoursWeek: hoursWeek, hoursMonth: hoursMonth, timeValue: timeValue,
       recovered: recovered, recoveredValue: recoveredValue, conversations: conversations,
-      hires: hires, cost: cost, gain: gain, multiple: gain / cost
+      hires: hires, soon: soon, cost: cost, gain: gain, multiple: gain / cost
     };
   }
 

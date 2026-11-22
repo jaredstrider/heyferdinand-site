@@ -118,7 +118,7 @@
       ['End of day','Ask <i>"What\'s still open?"</i> and clear it, or let Ferdinand move it to tomorrow.']
     ].map(function(x){return '<div class="tile"><div class="k">'+x[0]+'</div><p>'+x[1]+'</p></div>'}).join('');
     $('g-say').innerHTML=say.concat(['Who still owes me money?','What\'s still open?']).filter(function(v,i,a){return a.indexOf(v)===i}).map(function(x){return '<span>"'+esc(x)+'"</span>'}).join('');
-    $('g-hire').innerHTML=t.hire.map(function(k){var e=E[k],tasks=(t.tasks[k]||[]).slice(0,2);return li(e.name+', $'+e.price+' a month',esc(tasks.join('. '))+'.')}).join('');
+    $('g-hire').innerHTML=t.hire.filter(function(k){return !E[k].soon}).concat(t.hire.filter(function(k){return E[k].soon})).map(function(k){var e=E[k],tasks=(t.tasks[k]||[]).slice(0,2);return e.soon?li(e.name+', coming soon','Not ready to hire yet. What it will do: '+esc(tasks.join('. '))+'.'):li(e.name+', $'+e.price+' a month',esc(tasks.join('. '))+'.')}).join('');
     var later=[
       li('Let the routine run','Once you trust a kind of draft, like booking confirmations, tell Ferdinand he can send those without asking. Everything else still waits for your tap.'),
       team?li('Bring your team in','Switch to Teams and invite everyone. Each person gets their own Ferdinand and briefing; you get the shared pipeline and the owner view.'):li('Add help as you grow','When someone joins you, switch to Teams. They get their own Ferdinand and you see the shared pipeline.'),

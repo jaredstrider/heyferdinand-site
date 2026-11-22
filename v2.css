@@ -105,4 +105,15 @@ footer .cols3 a,footer .cols3 span{color:var(--muted)!important}
 .ad-c[data-emp=own]{--emp:var(--emp-own)}
 .ad-c[data-emp]::before,.ad-c.hi[data-emp]::before{content:"";display:block;position:absolute;left:0;right:0;top:0;height:2px;margin:0;border-radius:0;background:var(--emp)}
 .ad-c[data-emp] .who::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--emp);margin:0 8px 1px 0;vertical-align:middle}
+/* Not built yet (the AI Bookkeeper): a dashed top line, "Coming soon" where the price would be, and nothing to buy. */
+.ad-c.soon[data-emp]::before{background:repeating-linear-gradient(90deg,var(--emp) 0 6px,transparent 6px 10px)}
+.ad-c.soon .amt{font-size:28px!important;line-height:44px;color:var(--muted)}
+.ad-c.soon .per{color:var(--muted)!important}
+.ad-c.soon ul{color:var(--muted)}
+.x-row.x-soon{cursor:default}
+.x-row.x-soon>div{font-size:15.5px}
+.x-row.x-soon .x-dash{width:18px;height:18px;border:1px dashed var(--line2);border-radius:4px}
+.x-row.x-soon b{color:var(--muted)}
+.x-row.x-soon small{display:block;font-size:13px;color:var(--muted2)}
+.x-row.x-soon .x-sn{font:500 11px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted2);border:1px dashed var(--line2);border-radius:999px;padding:5px 8px;white-space:nowrap}
 @media (max-width:640px){#r-team{grid-template-columns:1fr}}
