@@ -376,16 +376,17 @@
 @media (max-width:1100px){.x-rec.x-rec2{grid-template-columns:repeat(2,290px);justify-content:center}.x-rec.x-rec2>.grid{grid-column:1/-1}}
 @media (max-width:680px){.x-rec.x-rec2{grid-template-columns:minmax(0,290px)}}
 .x-rec2>.x-one,.x-talk>.x-one{min-width:0;max-width:100%}
-/* a little taller than the fragment, so its last line ("WhatsApp and missed calls: coming soon.") is not cut by the tab bar */
-#receptionist .nx-phone-employee{height:826px}
-#receptionist .nx-phone-employee .nxe-screen{height:804px}
+/* Same size as the other iPhones on the page (290 x 612, the iPhone shape). The page scrolls under the tab bar like the real app. */
+#receptionist .nx-phone-employee{height:612px}
+#receptionist .nx-phone-employee .nxe-screen{height:590px}
+#receptionist .nx-phone-employee .nxe-body>*{flex-shrink:0}
 
-/* #download: Mac and Windows side by side, stacked on narrow screens */
+/* #download: Mac and Windows side by side, stacked up to tablet width so each stays big enough to read */
 .dl-pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:48px;align-items:end}
 .dl-pics figure{margin:0;display:grid;gap:14px;min-width:0}
 .dl-pics figcaption{font-size:15px;color:var(--muted);text-align:center}
 .dl-pics figcaption b{display:block;color:var(--fg);font-size:16px;font-weight:500;margin-bottom:2px}
-@media (max-width:760px){.dl-pics{grid-template-columns:minmax(0,1fr);gap:36px}}
+@media (max-width:900px){.dl-pics{grid-template-columns:minmax(0,1fr);gap:36px}}
 
 /* #hires: the Your team page above the cards */
 .mk-team{margin-top:48px}
