@@ -91,3 +91,18 @@ footer .cols3 a,footer .cols3 span{color:var(--muted)!important}
 .btn.dl-nav{display:none!important}
 .p-kit-card{border-radius:var(--r-xl)!important}
 #r-team{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Employee colours (spec F, dark theme). Colour only on rings, soft fills, the 6px dot and the 2px card line. */
+:root{--emp-ferdinand:#4c8dff;--emp-sales:#a08cf5;--emp-reception:#3dbdb8;--emp-marketer:#e586b0;--emp-books:#b3b85e;--emp-own:#d9906a;
+  --emp-sales-soft:rgba(160,140,245,.14);--emp-reception-soft:rgba(61,189,184,.14);--emp-marketer-soft:rgba(229,134,176,.14);--emp-books-soft:rgba(179,184,94,.14);--emp-own-soft:rgba(217,144,106,.14)}
+/* AI employee cards (#hires, assessment results): the employee colour as a 2px top line and a 6px dot before the name. Spec F, dark theme. */
+.ad-c{position:relative;overflow:hidden}
+.ad-c[data-emp=ferdinand]{--emp:var(--emp-ferdinand)}
+.ad-c[data-emp=sales]{--emp:var(--emp-sales)}
+.ad-c[data-emp=reception]{--emp:var(--emp-reception)}
+.ad-c[data-emp=books]{--emp:var(--emp-books)}
+.ad-c[data-emp=marketer]{--emp:var(--emp-marketer)}
+.ad-c[data-emp=own]{--emp:var(--emp-own)}
+.ad-c[data-emp]::before,.ad-c.hi[data-emp]::before{content:"";display:block;position:absolute;left:0;right:0;top:0;height:2px;margin:0;border-radius:0;background:var(--emp)}
+.ad-c[data-emp] .who::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--emp);margin:0 8px 1px 0;vertical-align:middle}
+@media (max-width:640px){#r-team{grid-template-columns:1fr}}

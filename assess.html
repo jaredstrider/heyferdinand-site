@@ -137,8 +137,8 @@
     $('r-team').innerHTML=picked.map(function(k,i){
       var list=(ai?ai.tasks.filter(function(x){return x.employee===k}).map(function(x){return x.task}):[]);
       if(list.length<2)list=list.concat((t.tasks[k]||[]).filter(function(x){return list.indexOf(x)<0})).slice(0,3);
-      var e=E[k];
-      return '<div class="ad-c'+(i===1?' hi':'')+'"><div class="who">'+esc(e.name)+'</div><div class="amt">'+(e.price?'$'+e.price+'<small> a month</small>':(r.people===1?'$29':'$'+39*r.people)+'<small> a month</small>')+'</div><p class="per">'+esc(e.role)+'</p><ul>'+list.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
+      var e=E[k],emp={core:'ferdinand',sales:'sales',receptionist:'reception',bookkeeper:'books',marketer:'marketer',custom:'own'}[k];
+      return '<div class="ad-c'+(i===1?' hi':'')+'"'+(emp?' data-emp="'+emp+'"':'')+'><div class="who">'+esc(e.name)+'</div><div class="amt">'+(e.price?'$'+e.price+'<small> a month</small>':(r.people===1?'$29':'$'+39*r.people)+'<small> a month</small>')+'</div><p class="per">'+esc(e.role)+'</p><ul>'+list.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
     }).join('');
     var leads=ai&&ai.leads&&ai.leads.sources||[];
     $('r-leads').hidden=!leads.length;
