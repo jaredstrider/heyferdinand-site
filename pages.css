@@ -112,3 +112,8 @@ main>section:first-child::after{display:none}
 .w-found img{width:28px;height:28px;object-fit:contain;border-radius:6px;background:#fff;padding:2px}
 .w-found i{width:18px;height:18px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:block}
 @media (prefers-reduced-motion:no-preference){.w-found:not([hidden]){animation:wfade .5s cubic-bezier(.16,1,.3,1)}}
+.p-pal{display:flex;flex-wrap:wrap;gap:10px}
+.p-pal div{display:grid;gap:3px;justify-items:start;font-size:12px}
+.p-pal i{display:block;width:44px;height:44px;border-radius:12px;border:1px solid rgba(0,0,0,.12)}
+.p-pal span{color:#3a3a3f;font-variant-numeric:tabular-nums}
+.p-pal small{color:#8e8e93;font-size:11px}
