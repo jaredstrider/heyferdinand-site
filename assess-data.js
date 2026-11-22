@@ -4,7 +4,7 @@
    all time and money maths happens here, from these figures, so nothing on the page is a model's guess. */
 (function () {
   // Set to the deployed function URL, e.g. "https://<project>.supabase.co/functions/v1/assessment". Empty = website reading off.
-  var ENDPOINT = "";
+  var ENDPOINT = "https://ugjefntptgncvhvlmdpr.supabase.co/functions/v1/assessment";
 
   var EMP = {
     core: { name: "Ferdinand", role: "Your assistant", price: 0 },
