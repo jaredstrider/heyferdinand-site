@@ -31,6 +31,14 @@
       <button class="btn p-go" type="submit" id="a-go">Get my free assessment</button>
     </form>
     <p class="p-note" id="a-status" role="status">No sign-up needed. Your website is only read to build this page.</p>
+    <div class="w-panel" id="working" hidden aria-live="polite">
+      <div class="w-orb" aria-hidden="true"><i class="w-ring"></i><i class="w-ring w-r2"></i><i class="w-core"></i><i class="w-scan"></i></div>
+      <div class="w-site" id="w-site"></div>
+      <div class="w-now" id="w-now">Getting started</div>
+      <div class="w-detail" id="w-detail">&nbsp;</div>
+      <ol class="w-steps" id="w-steps"></ol>
+      <div class="w-found" id="w-found" hidden></div>
+    </div>
   </div>
 </section>
 
@@ -161,6 +169,53 @@
     '</div>';
   }
 
+  // The working panel: a glowing orb, the stage it is on, a line of what it is pulling up, and a checklist.
+  // Stages are timed to the usual ~17 second read; the last one waits for the real answer.
+  function startWork(site,reading,type){
+    var p=$('working'),steps=reading?[
+      ['Opening '+site,['Checking it is a public website','Following any redirects','Reading your homepage']],
+      ['Reading what you do',['Finding your business name','Reading how you describe your work','Spotting who your customers are']],
+      ['Pulling your brand',['Looking for your logo','Reading your stylesheets for colours','Finding the fonts you use','Listening for your tone of voice']],
+      ['Finding jobs for your AI employees',['Looking at how customers reach you','Matching follow-ups, bookings and invoices','Picking your first hires']],
+      ['Working out what it is worth',['Hours back each week','Enquiries you could stop missing','Where new customers could come from']]
+    ]:[
+      ['Reading your kind of business',['Typical admin hours for '+(type?T[type].label.toLowerCase():'businesses like yours'),'How customers usually get in touch']],
+      ['Picking your AI team',['Matching jobs to AI employees','Choosing your first hires']],
+      ['Working out what it is worth',['Hours back each week','Enquiries you could stop missing']]
+    ];
+    var at=[0,2500,6000,10000,14000],quick=[0,800,1600],times=reading?at:quick,timers=[],di=0,cur=-1,detailT;
+    $('w-site').textContent=reading?site:'';$('w-site').hidden=!reading;
+    $('w-found').hidden=true;$('w-found').innerHTML='';
+    $('w-steps').innerHTML=steps.map(function(s){return '<li><span class="w-tick" aria-hidden="true"></span>'+esc(s[0])+'</li>'}).join('');
+    var lis=$('w-steps').children;
+    function detail(){var d=steps[cur][1];var el=$('w-detail');el.classList.remove('w-in');void el.offsetWidth;el.textContent=d[di%d.length]+'…';el.classList.add('w-in');di++}
+    function go(i){
+      if(i<=cur)return;cur=i;di=0;
+      for(var k=0;k<lis.length;k++)lis[k].className=k<i?'w-done':k===i?'w-on':'';
+      var now=$('w-now');now.classList.remove('w-in');void now.offsetWidth;now.textContent=steps[i][0];now.classList.add('w-in');
+      clearInterval(detailT);detail();detailT=setInterval(detail,reading?1300:500);
+    }
+    p.hidden=false;p.classList.remove('w-finished');
+    try{p.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){}
+    times.forEach(function(t,i){timers.push(setTimeout(function(){go(i)},t))});
+    var began=Date.now();
+    return {finish:function(ai,then){
+      var wait=Math.max(0,(reading?1200:2300)-(Date.now()-began));
+      setTimeout(function(){
+        timers.forEach(clearTimeout);clearInterval(detailT);go(steps.length-1);
+        for(var k=0;k<lis.length;k++)lis[k].className='w-done';
+        p.classList.add('w-finished');$('w-now').textContent='Your assessment is ready';
+        var b=ai&&ai.brand,cols=b&&b.colors||[];
+        if(b&&(b.name||cols.length)){
+          $('w-detail').textContent='Found your brand';
+          $('w-found').innerHTML=(b.logo_url?'<img src="'+esc(b.logo_url)+'" alt="" onerror="this.remove()">':'')+'<b>'+esc(b.name||'')+'</b>'+cols.map(function(c){return /^#[0-9a-f]{6}$/i.test(c.hex)?'<i style="background:'+c.hex+'"></i>':''}).join('');
+          $('w-found').hidden=false;
+        }else $('w-detail').textContent='All done';
+        setTimeout(function(){p.hidden=true;then()},b&&b.name?1500:700);
+      },wait);
+    }};
+  }
+
   function cleanUrl(v){v=(v||'').trim();if(!v)return '';if(!/^https?:\/\//i.test(v))v='https://'+v;try{var u=new URL(v);return /\./.test(u.hostname)?u.href:''}catch(e){return ''}}
 
   $('af').addEventListener('submit',function(e){
@@ -169,9 +224,11 @@
     if(!url&&!type){$('a-status').textContent='Add your website, or pick what you do.';return}
     if($('a-url').value.trim()&&!url){$('a-status').textContent='That website address doesn\'t look right. Try yourbusiness.com.';return}
     state={key:type||'other',people:people,name:'',summary:'',ai:null,over:{}};
-    var done=function(msg){$('a-status').textContent=msg;$('a-go').disabled=false;$('results').hidden=false;render();$('results').scrollIntoView({behavior:'smooth'})};
-    if(url&&A.ENDPOINT){
-      $('a-go').disabled=true;$('a-status').textContent='Ferdinand is reading your website. This takes about 20 seconds.';
+    var reading=!!(url&&A.ENDPOINT),work=startWork(reading?new URL(url).hostname.replace(/^www\./,''):'',reading,type);
+    $('a-go').disabled=true;$('results').hidden=true;
+    var done=function(msg){work.finish(state.ai,function(){$('a-status').textContent=msg;$('a-go').disabled=false;$('results').hidden=false;render();$('results').scrollIntoView({behavior:'smooth'})})};
+    if(reading){
+      $('a-status').textContent='Ferdinand is reading your website. This takes about 20 seconds.';
       fetch(A.ENDPOINT,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({url:url,business_type:type||undefined,team_size:people,website:$('a-hp').value})})
         .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
         .then(function(x){
