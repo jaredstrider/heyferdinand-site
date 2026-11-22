@@ -101,7 +101,11 @@
 .nx-phone-customers *,.nx-phone-customers *::before,.nx-phone-customers *::after{box-sizing:border-box;margin:0;padding:0;border:0;font:inherit;color:inherit;letter-spacing:inherit;text-transform:none;background:none;box-shadow:none}
 .nx-phone-customers svg{display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .nx-phone-customers .nx-screen{position:relative;height:700px;border-radius:30px;background:var(--nx-bg);border:1px solid var(--nx-line);overflow:hidden}
-.nx-phone-customers .nx-scroll{padding:24px 14px 0;display:flex;flex-direction:column;gap:9px}
+.nx-phone-customers .nx-island{position:absolute;top:9px;left:50%;width:82px;height:24px;margin-left:-41px;border-radius:999px;background:#000;box-shadow:0 0 0 1px #050505}
+.nx-phone-customers .nx-status{height:42px;display:flex;align-items:center;justify-content:space-between;padding:0 22px 0 28px;font:600 12.5px/1 var(--nx-sans);color:var(--nx-fg);letter-spacing:0}
+.nx-phone-customers .nx-sys{display:flex;align-items:center;gap:5px}
+.nx-phone-customers .nx-sys svg{display:block}
+.nx-phone-customers .nx-scroll{padding:2px 14px 0;display:flex;flex-direction:column;gap:9px}
 .nx-phone-customers .nx-mono{font-family:var(--nx-mono);font-size:10.5px;line-height:1.35;color:var(--nx-mut2);letter-spacing:0;font-variant-numeric:tabular-nums}
 .nx-phone-customers .nx-title{font-weight:500;font-size:23px;line-height:1.15;letter-spacing:-.025em;color:var(--nx-fg)}
 .nx-phone-customers .nx-search{display:flex;align-items:center;gap:8px;height:32px;padding:0 10px;border-radius:6px;background:var(--nx-s1);border:1px solid var(--nx-line);color:var(--nx-mut2);font-size:13.5px}
