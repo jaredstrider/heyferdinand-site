@@ -1,10 +1,12 @@
-/* Ferdinand Design v2 (approved 22 Nov 2026). Nexvyn-style quiet monochrome on top of the existing site:
-   near-black surfaces, hairlines, small radii, one accent (Ferdinand blue) for focus and selection only,
-   inverted-foreground primary buttons, Apple's system font, mono annotations, one moment of motion. */
+/* Ferdinand website look, 24 Nov 2026 (Jared): the old site's feel on the new app's brand.
+   From the old site: the blue glow over the hero and a few bands, hairlines between bands, the blue dot before each
+   eyebrow, and the scroll scenes (index.html scripts). From the new: a pure black canvas, filled cards with no
+   outlines, one blue (#0091ff, the app's tint), Apple's system font in sentence case (no mono capital labels),
+   and the app's own colours for each AI employee. The rules are in BRAND.md in this folder. */
 :root{
-  --bg:#0a0a0a; --band:#0e0e0e; --card:#121212; --card2:#181818; --glass:rgba(255,255,255,.04);
-  --fg:#ebebeb; --muted:#a1a1a1; --muted2:#6e6e6e; --line:#232323; --line2:#333;
-  --accent:#4c8dff; --accent2:#7aa8ff; --glow:rgba(76,141,255,.28); --ok:#3ecf7a; --warn:#e0a34a;
+  --bg:#000; --band:#000; --card:#1c1c1e; --card2:#2c2c2e; --glass:rgba(255,255,255,.04);
+  --fg:#f5f5f7; --muted:rgba(235,235,245,.6); --muted2:rgba(235,235,245,.5); --line:#2c2c2e; --line2:#3a3a3c;
+  --accent:#0091ff; --accent2:#0091ff; --glow:rgba(0,145,255,.28); --ok:#30d158; --warn:#ff9230;
   --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Segoe UI",system-ui,sans-serif;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --r-sm:4px; --r:6px; --r-lg:10px; --r-xl:14px;
@@ -12,60 +14,61 @@
 }
 body{background:var(--bg);color:var(--fg);letter-spacing:-.005em}
 
-/* Type: solid, quieter headings; mono eyebrows */
-h1,h2{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:var(--fg)!important;-webkit-text-fill-color:var(--fg)!important;font-weight:500!important;letter-spacing:-.035em!important}
+/* Type: solid, quieter headings; eyebrows in the system font, as written */
+h1,.mh1,h2{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:var(--fg)!important;-webkit-text-fill-color:var(--fg)!important;font-weight:500!important;letter-spacing:-.035em!important}
 h2{font-size:clamp(30px,4.4vw,52px)}
-main>section:first-child h1{font-size:clamp(46px,8vw,104px)}
 .sub{color:var(--muted)!important;font-size:clamp(17px,1.9vw,21px)!important;line-height:1.4!important;max-width:46ch}
-.eye,.band.light .eye,.k,.tile .k,.plan .who,.ad-c .who,.b-out .who{font-family:var(--mono)!important;font-size:12px!important;font-weight:500!important;letter-spacing:.04em!important;text-transform:uppercase;color:var(--muted2)!important}
-.eye::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin:0 8px 1px 0;vertical-align:middle}
+.eye,.band.light .eye,.k,.tile .k,.plan .who,.ad-c .who,.b-out .who{font-family:var(--sans)!important;font-size:15px!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
+.eye{font-weight:500!important}
+.eye::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin:0 8px 2px 0;vertical-align:middle}
+main>section:first-child h1,main>section:first-child .mh1{font-size:clamp(46px,8vw,104px)}
 
-/* Bands: one dark world, hairline separators, no colour washes */
-.band{border-top:1px solid var(--line)}
+/* Bands: one black canvas, hairlines between bands, a soft blue glow at the top of the hero, pricing and the AI employee bands */
+.band{border-top:1px solid rgba(255,255,255,.07)}
 main>section:first-child{border-top:0}
-.band.glow{background:radial-gradient(70% 45% at 50% 0%,rgba(76,141,255,.10),transparent 70%),var(--bg)!important}
-.band.glow2,.band.grey{background:var(--band)!important}
+.band.glow{background:radial-gradient(70% 45% at 50% 0%,rgba(0,145,255,.11),transparent 70%),var(--bg)!important}
+.band.glow2{background:radial-gradient(60% 38% at 50% 0%,rgba(0,145,255,.07),transparent 70%),var(--bg)!important}
+.band.grey{background:#0a0a0b!important}
 .band.light{background:var(--bg)!important;color:var(--fg)!important}
 .band.light h2,.band.light h3{color:var(--fg)!important;-webkit-text-fill-color:var(--fg)!important}
 .band.light .sub,.band.light p{color:var(--muted)}
-.band.light .x-light .tile,.band.light .tile{background:var(--card)!important;border-color:var(--line)!important;color:var(--fg)!important}
+.band.light .x-light .tile,.band.light .tile{background:var(--card)!important;border:0!important;color:var(--fg)!important}
 .band.light .x-light .tile h3{color:var(--fg)!important;-webkit-text-fill-color:var(--fg)!important}
 .band.light .x-light .tile p,.band.light .tile p{color:var(--muted)!important}
-.band.light .x-light .tile:hover{border-color:var(--line2)!important}
 .ips3 figcaption h3,.x-one figcaption h3{color:var(--fg)!important;-webkit-text-fill-color:var(--fg)!important}
 .ips3 figcaption p,.x-one figcaption p{color:var(--muted)!important}
 
 /* Nav */
-.nav{background:rgba(10,10,10,.78)!important;border-bottom:1px solid var(--line)!important}
-.nav::after{background:var(--accent)!important;height:1px!important}
+.nav{background:rgba(0,0,0,.78)!important;border-bottom:.5px solid var(--line)!important}
 .nav .menu a{color:var(--muted)}.nav .menu a:hover{color:var(--fg)}
+.nav::after{background:var(--accent)!important;height:1px!important}
 
-/* Buttons: compact, r6, primary = inverted foreground */
-.btn{border-radius:var(--r)!important;background:var(--fg)!important;color:var(--bg)!important;font-weight:500!important;font-size:15px!important;padding:10px 18px!important;border:1px solid var(--fg)!important;transition:transform .15s var(--ease),opacity .15s var(--ease)!important}
+/* Buttons: compact, r6. 26 Nov 2026 (Jared, cta.gallery): the main action is one blue "Start free" button, at most one
+   per section; every other action is a plain blue text link (.go-link). */
+.btn{border-radius:var(--r)!important;background:var(--accent)!important;color:#fff!important;font-weight:600!important;font-size:15px!important;padding:10px 18px!important;border:1px solid var(--accent)!important;transition:transform .15s var(--ease),opacity .15s var(--ease)!important}
 .btn:hover{transform:none!important;opacity:.88}
 .btn:active{transform:scale(.97)!important}
 .btn.x-ghost,.btn.lt,.btn.dl-nav{background:var(--card)!important;color:var(--fg)!important;border-color:var(--line2)!important}
 .nav .btn{padding:6px 12px!important;font-size:13px!important}
 .links{font-size:17px!important;gap:22px!important}
-.links a{color:var(--fg)!important}
-.links a:not(.btn)::after{content:" ›";color:var(--muted2)}
+.links a{color:var(--accent)!important}
+.links a:not(.btn)::after{content:" ›";color:inherit}
 .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent)!important;outline-offset:2px}
 
-/* Cards: r10/14, hairline, no glow */
-.tile,.plan,.ad-c,.b-in,.b-out,.card,.cmpwrap,.dl-app,.td-side,.p-leads,.p-assume,.x-faq details,.window{border-radius:var(--r-xl)!important;border:1px solid var(--line)!important;background:var(--card)!important;box-shadow:none!important}
-.tile:hover,.plan:hover,.ad-c:hover{transform:none!important;border-color:var(--line2)!important}
-.plan.hi,.ad-c.hi,.b-out,.dl-app.mine{border-color:var(--line2)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)!important}
-.plan.hi::before,.ad-c.hi::before{content:"";display:block;height:2px;margin:-34px -30px 18px;background:var(--accent);border-radius:var(--r-xl) var(--r-xl) 0 0}
-.ad-c.hi::before{margin:-32px -30px 18px}
+/* Cards: filled, r14, no outline, no glow, nothing moves on hover */
+.tile,.plan,.ad-c,.b-in,.b-out,.card,.cmpwrap,.dl-app,.td-side,.p-leads,.p-assume,.x-faq details,.window,.cn,.bot,.step{border-radius:var(--r-xl)!important;border:0!important;background:var(--card)!important;box-shadow:none!important}
+.tile:hover,.plan:hover,.ad-c:hover,.cn:hover,.bot:hover{transform:none!important}
+.plan.hi,.ad-c.hi,.dl-app.mine{box-shadow:inset 0 0 0 1.5px var(--accent)!important}
 .plan .amt,.ad-c .amt,.b-t,.p-num{font-weight:500!important;letter-spacing:-.03em}
+.plan .amt{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:6px}.plan .amt small{white-space:nowrap}
 .ad-c .per,.p-num{color:var(--fg)!important}
 .ad-c li::before,.plan li::before{background:var(--muted2)!important}
 .tile h3{font-weight:500}
 
 /* Inputs */
-.x-assess input,.p-field input,.p-field select,.x-form input{background:var(--card)!important;border:1px solid var(--line2)!important;color:var(--fg)!important;border-radius:var(--r)!important}
+.x-assess input,.p-field input,.p-field select,.x-form input{background:var(--card)!important;border:0!important;color:var(--fg)!important;border-radius:var(--r)!important}
 .x-assess-or{color:var(--muted)!important}.x-assess-or a{color:var(--accent2)!important}
-.x-bill{border-radius:var(--r)!important;background:var(--card2)!important;border:1px solid var(--line)}
+.x-bill{border-radius:var(--r)!important;background:var(--card2)!important;border:0}
 .x-bill button{border-radius:var(--r-sm)!important}
 .x-bill button[aria-pressed="true"]{background:var(--bg)!important;box-shadow:inset 0 0 0 1px var(--line2)}
 .x-row{border-top-color:var(--line)!important}
@@ -75,27 +78,28 @@ main>section:first-child{border-top:0}
 .cmp th.f{color:var(--fg)!important}
 .cmp td,.cmp th{border-bottom-color:var(--line)!important}
 
-/* Calmer decoration */
-.aur{opacity:.35!important;filter:blur(110px) saturate(.6)!important}
+/* Calmer decoration: the last call's breathing light stays soft */
 #cta.breath::before{opacity:.35}
-footer{border-top:1px solid var(--line)!important;color:var(--muted2)!important}
+
+/* Footer */
+footer{border-top:.5px solid var(--line)!important;color:var(--muted2)!important}
 footer .cols3 a,footer .cols3 span{color:var(--muted)!important}
 
 @media (prefers-reduced-motion:reduce){.btn{transition:none!important}}
 
 /* fixes after first look */
-.links .btn,.ctas .btn:not(.x-ghost):not(.lt){color:var(--bg)!important}
+.links .btn,.ctas .btn:not(.x-ghost):not(.lt){color:#fff!important}
 .nav .menu{gap:20px!important;white-space:nowrap}
 .nav .menu a{white-space:nowrap}
 @media (max-width:980px){.nav .menu{display:none!important}}
-.btn.dl-nav{display:none!important}
 .p-kit-card{border-radius:var(--r-xl)!important}
 #r-team{grid-template-columns:repeat(2,minmax(0,1fr))}
 
-/* Employee colours (spec F, dark theme). Colour only on rings, soft fills, the 6px dot and the 2px card line. */
-:root{--emp-ferdinand:#4c8dff;--emp-sales:#a08cf5;--emp-reception:#3dbdb8;--emp-marketer:#e586b0;--emp-books:#b3b85e;--emp-own:#d9906a;
-  --emp-sales-soft:rgba(160,140,245,.14);--emp-reception-soft:rgba(61,189,184,.14);--emp-marketer-soft:rgba(229,134,176,.14);--emp-books-soft:rgba(179,184,94,.14);--emp-own-soft:rgba(217,144,106,.14)}
-/* AI employee cards (#hires, assessment results): the employee colour as a 2px top line and a 6px dot before the name. Spec F, dark theme. */
+/* Employee colours: the app's own (DESIGN 12.3). AI Sales Outbound blue lion, AI Receptionist green leopard,
+   AI Marketer purple rhino, AI Bookkeeper amber buffalo; an own AI bot keeps the colour its owner picked. */
+:root{--emp-ferdinand:#0091ff;--emp-sales:#1E86FC;--emp-reception:#14C16F;--emp-marketer:#8F59F9;--emp-books:#F59312;--emp-own:#FD690F;
+  --emp-sales-soft:rgba(30,134,252,.16);--emp-reception-soft:rgba(20,193,111,.16);--emp-marketer-soft:rgba(143,89,249,.16);--emp-books-soft:rgba(245,147,18,.16);--emp-own-soft:rgba(253,105,15,.16)}
+/* AI employee cards (#hires, assessment results): the employee colour as a 6px dot before the name. Spec F, dark theme. */
 .ad-c{position:relative;overflow:hidden}
 .ad-c[data-emp=ferdinand]{--emp:var(--emp-ferdinand)}
 .ad-c[data-emp=sales]{--emp:var(--emp-sales)}
@@ -103,10 +107,8 @@ footer .cols3 a,footer .cols3 span{color:var(--muted)!important}
 .ad-c[data-emp=books]{--emp:var(--emp-books)}
 .ad-c[data-emp=marketer]{--emp:var(--emp-marketer)}
 .ad-c[data-emp=own]{--emp:var(--emp-own)}
-.ad-c[data-emp]::before,.ad-c.hi[data-emp]::before{content:"";display:block;position:absolute;left:0;right:0;top:0;height:2px;margin:0;border-radius:0;background:var(--emp)}
 .ad-c[data-emp] .who::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--emp);margin:0 8px 1px 0;vertical-align:middle}
-/* Not built yet (the AI Bookkeeper): a dashed top line, "Coming soon" where the price would be, and nothing to buy. */
-.ad-c.soon[data-emp]::before{background:repeating-linear-gradient(90deg,var(--emp) 0 6px,transparent 6px 10px)}
+/* Not built yet (the AI Bookkeeper): "Coming soon" where the price would be, and nothing to buy. */
 .ad-c.soon .amt{font-size:28px!important;line-height:44px;color:var(--muted)}
 .ad-c.soon .per{color:var(--muted)!important}
 .ad-c.soon ul{color:var(--muted)}
@@ -115,5 +117,92 @@ footer .cols3 a,footer .cols3 span{color:var(--muted)!important}
 .x-row.x-soon .x-dash{width:18px;height:18px;border:1px dashed var(--line2);border-radius:4px}
 .x-row.x-soon b{color:var(--muted)}
 .x-row.x-soon small{display:block;font-size:13px;color:var(--muted2)}
-.x-row.x-soon .x-sn{font:500 11px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted2);border:1px dashed var(--line2);border-radius:999px;padding:5px 8px;white-space:nowrap}
+.x-row.x-soon .x-sn{font:500 12px/1 var(--sans);color:var(--muted);background:var(--card2);border-radius:999px;padding:5px 9px;white-space:nowrap}
 @media (max-width:640px){#r-team{grid-template-columns:1fr}}
+
+/* 26 Nov 2026 (Jared): one main button, real links everywhere, a moving hero, one pricing card, a real footer. */
+/* Secondary actions: a plain blue text link with a chevron, never a second button */
+.go-link{color:var(--accent)!important;text-decoration:none;font-size:17px}
+.go-link::after{content:" \203A"}
+.go-link:hover{text-decoration:underline;text-underline-offset:3px}
+.ctas{align-items:center;column-gap:24px!important}
+
+/* Nav: links in the menu (Sign in last), one blue Start free. Below 980px the menu folds into the Menu button
+   (30 Nov 2026), which opens the same six links under the bar; site.js closes it on a link, on Escape and on a tap
+   outside. Sign in stays as text beside it, and on narrow phones it moves into that list. */
+.nav .brand{color:inherit;text-decoration:none}
+.nav-act{display:flex;gap:16px;align-items:center}
+.nav-login{display:none;font:500 13px var(--sans);color:var(--muted);text-decoration:none;white-space:nowrap}
+.nav-login:hover{color:var(--fg)}
+.nav-more{display:none}
+@media (max-width:980px){
+  .nav-login{display:inline}
+  .nav-more{display:block}
+  .nav-more summary{list-style:none;cursor:pointer;display:flex;align-items:center;min-height:44px;padding:0 2px;font:500 13px var(--sans);color:var(--fg);white-space:nowrap;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+  .nav-more summary::-webkit-details-marker{display:none}
+  .nav-more summary::after{content:"";width:6px;height:6px;margin:-3px 0 0 7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg)}
+  .nav-more[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+  .nav-sheet{position:absolute;left:0;right:0;top:100%;display:grid;background:#000;border-bottom:.5px solid var(--line2);padding:4px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));animation:nav-sheet .22s var(--ease)}
+  .nav-sheet a{display:flex;align-items:center;min-height:48px;color:var(--fg);text-decoration:none;font:500 17px var(--sans);border-top:.5px solid var(--line)}
+  .nav-sheet a:first-child{border-top:0}
+  .nav-sheet .nav-sheet-in{display:none;color:var(--muted)}
+}
+@media (max-width:480px){.nav-login{display:none}.nav-sheet .nav-sheet-in{display:flex}}
+@keyframes nav-sheet{from{opacity:0;transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.nav-sheet{animation:none}}
+
+/* Hero background: blue grain on black from our own WebGL shader (index.html, "Hero background" script).
+   The CSS gradient under it is what shows without WebGL, and while the first frame loads. */
+.hero-bg{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(70% 46% at 50% 62%,rgba(0,145,255,.30),rgba(0,145,255,.08) 55%,transparent 80%),#000}
+.hero-bg canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .9s var(--ease)}
+.hero-bg.on canvas{opacity:1}
+#top>.in{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){.hero-bg canvas{transition:none}}
+
+/* Download cards: the sign-in link sits at the bottom of the card */
+.dl-app .dl-get{margin-top:auto;padding:9px 0;font-size:15px}
+
+/* Pricing: one card with the price, what you get and the one button; the Free plan below it, nothing to press */
+#pricing .price{grid-template-columns:minmax(0,1fr);max-width:860px;margin-left:auto;margin-right:auto}
+#pricing .pr-main{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:center;padding:34px 36px}
+#pricing .pr-what{display:grid;gap:14px}
+#pricing .pr-main .amt{font-size:52px}
+#pricing .pr-go{display:grid;gap:10px;justify-items:center;text-align:center}
+#pricing .pr-go .btn{padding:13px 28px!important;font-size:17px!important;margin:0}
+#pricing .pr-go small{color:var(--muted);font-size:13px;max-width:22ch}
+#pricing .pr-free{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:18px 36px}
+#pricing .pr-free .amt{font-size:22px}
+#pricing .pr-free ul{flex:1 1 300px;display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;color:var(--muted)}
+#pricing .pr-free li::before{margin-top:7px;width:6px;height:6px}
+@media (max-width:700px){#pricing .pr-main{grid-template-columns:minmax(0,1fr);padding:28px 22px}#pricing .pr-go{justify-items:stretch}#pricing .pr-go .btn{text-align:center}#pricing .pr-go small{max-width:none}#pricing .pr-free{padding:18px 22px}}
+
+/* Footer (footer.design): trust line and the one button, four columns where every item is a real link,
+   a meta row with the examples line, and the large fading wordmark. Same on every page. */
+footer.ft{padding:64px max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));text-align:left;font-size:14px;overflow:hidden}
+.ft-in{max-width:1040px;margin:0 auto}
+.ft-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:40px 56px;padding-bottom:40px;border-bottom:.5px solid var(--line)}
+.ft-trust{flex:0 1 280px}
+footer.ft .ft-trust p{margin:0;max-width:none;color:var(--fg);font-size:17px;line-height:1.35}
+.ft-trust small{display:block;margin-top:8px;color:var(--muted);font-size:14px}
+.ft-trust .btn{margin-top:22px}
+.ft-cols{flex:1 1 520px;max-width:640px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.ft-h{display:block;margin:0 0 10px;font-size:13px;font-weight:600;color:var(--fg)}
+.ft-cols a{display:block;padding:5px 0;color:var(--muted);text-decoration:none;font-size:14px;line-height:1.3}
+.ft-cols a:hover{color:var(--fg)}
+.ft-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 32px;padding:18px 0 10px;font-size:12px;color:var(--muted2)}
+footer.ft .ft-meta p{margin:0;max-width:62ch}
+.ft-word{font-size:clamp(76px,17.6vw,218px);font-weight:700;letter-spacing:-.055em;line-height:.8;margin:10px 0 0 -.03em;padding-bottom:.04em;white-space:nowrap;user-select:none;
+  background:linear-gradient(180deg,rgba(245,245,247,.85) 8%,rgba(245,245,247,0) 96%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+@media (max-width:700px){.ft-trust{flex-basis:100%}.ft-cols{flex-basis:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}}
+
+.hero-note{position:relative;z-index:3;margin:22px auto 0;font-size:15px;line-height:1.4;color:var(--muted);text-wrap:balance}
+
+/* Pricing: after the seat, only what the AI uses (27 Nov 2026) */
+#pricing .uses{max-width:860px;margin:16px auto 0;background:var(--card);border-radius:var(--r-xl);padding:26px 36px;text-align:left}
+#pricing .uses h3{margin:0 0 6px;font-size:21px;font-weight:600;letter-spacing:-.01em}
+#pricing .use-l{list-style:none;margin:0;padding:0}
+#pricing .use-l li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+#pricing .use-l li:first-child{border-top:0}
+#pricing .use-l b{font-weight:600}
+#pricing .use-l span{color:var(--muted)}
+@media (max-width:700px){#pricing .uses{padding:22px}#pricing .use-l li{grid-template-columns:minmax(0,1fr);gap:4px}}

@@ -1,6 +1,6 @@
 /* Ferdinand free AI assessment: business types, the estimate model and the setup guides.
    Shared by assess.html and setup.html. Every figure is a typical starting point the owner can change on the page.
-   The website reader (Supabase function "assessment") only classifies the business and reads the brand;
+   The website reader (Supabase function "assessment") classifies the business, reads the brand and runs the free site check;
    all time and money maths happens here, from these figures, so nothing on the page is a model's guess. */
 (function () {
   // Set to the deployed function URL, e.g. "https://<project>.supabase.co/functions/v1/assessment". Empty = website reading off.
@@ -8,20 +8,20 @@
 
   var EMP = {
     core: { name: "Ferdinand", role: "Your assistant", price: 0 },
-    sales: { name: "AI Sales Rep", role: "Finds and follows up new business", price: 79 },
-    receptionist: { name: "AI Receptionist", role: "Answers every enquiry, books it in", price: 49 },
-    bookkeeper: { name: "AI Bookkeeper", role: "Invoices, receipts and chasing payments", price: 0, soon: true }, // not built yet: shown as Coming soon, never priced or counted
-    marketer: { name: "AI Marketer", role: "Posts, reviews and newsletters in your brand", price: 59 },
-    custom: { name: "Your own AI employee", role: "Any computer task you show it once", price: 99 }
+    sales: { name: "AI Sales Outbound", role: "Finds and follows up new business", price: 0, usage: true },
+    receptionist: { name: "AI Receptionist", role: "Answers every enquiry, books it in", price: 0, usage: true },
+    bookkeeper: { name: "AI Bookkeeper", role: "Invoices, receipts and chasing payments", price: 0, usage: true },
+    marketer: { name: "AI Marketer", role: "Posts, reviews and newsletters in your brand", price: 0, usage: true },
+    custom: { name: "Your own AI bot", role: "Any computer task you show it once", price: 0, usage: true }
   };
 
-  // hours: admin hours per person per week. rate: value of an hour of the owner's time (USD).
-  // job: average value of a won job or sale (USD). enq: enquiries per person per month.
+  // hours: admin hours per person per week. rate: value of an hour of the owner's time (rand).
+  // job: average value of a won job or sale (rand). enq: enquiries per person per month.
   // miss: share of enquiries that go unanswered or too late. win: share of answered enquiries that become work.
   var TYPES = {
     trades: {
       label: "Trades and home services", eg: "plumbers, electricians, builders, cleaners",
-      hours: 10, rate: 45, job: 600, enq: 30, miss: 0.27, win: 0.3,
+      hours: 10, rate: 800, job: 10000, enq: 30, miss: 0.27, win: 0.3,
       hire: ["receptionist", "bookkeeper", "marketer", "sales"],
       tasks: {
         core: ["Talk after each job: notes, photos and the next visit saved", "Quote follow-ups drafted the same day"],
@@ -34,20 +34,20 @@
     },
     property: {
       label: "Property and estate agency", eg: "estate agents, rentals, property managers",
-      hours: 14, rate: 60, job: 6000, enq: 25, miss: 0.2, win: 0.05,
+      hours: 14, rate: 1100, job: 100000, enq: 25, miss: 0.2, win: 0.05,
       hire: ["receptionist", "marketer", "sales", "bookkeeper"],
       tasks: {
         core: ["Talk after every viewing: feedback and next steps saved", "A weekly update to every seller, ready for your tap"],
         receptionist: ["Reply to portal and WhatsApp enquiries in minutes", "Qualify buyers and book viewings"],
         marketer: ["Write listings from a spoken walk-through", "Launch and just-sold posts in your brand"],
-        sales: ["Find owners in your area who may sell soon", "Follow up every show-day visitor"],
+        sales: ["Find owners in your area who may sell this year", "Follow up every show-day visitor"],
         bookkeeper: ["Chase documents and paperwork until they're in"]
       },
       say: ["Just showed Oak Lane to the Kims. They loved the garden.", "Send every seller their Friday update.", "Who came to Sunday's show day?", "Book a second viewing Thursday morning."]
     },
     professional: {
       label: "Professional services", eg: "consultants, accountants, lawyers, agencies",
-      hours: 12, rate: 90, job: 2500, enq: 10, miss: 0.15, win: 0.25,
+      hours: 12, rate: 1600, job: 45000, enq: 10, miss: 0.15, win: 0.25,
       hire: ["sales", "bookkeeper", "marketer", "receptionist"],
       tasks: {
         core: ["Meeting notes and next steps written for you", "Proposals and follow-ups drafted in your voice"],
@@ -60,7 +60,7 @@
     },
     retail: {
       label: "Shops and e-commerce", eg: "boutiques, online stores, showrooms",
-      hours: 8, rate: 30, job: 80, enq: 60, miss: 0.2, win: 0.2,
+      hours: 8, rate: 550, job: 1500, enq: 60, miss: 0.2, win: 0.2,
       hire: ["receptionist", "marketer", "bookkeeper", "sales"],
       tasks: {
         core: ["Supplier and customer emails drafted for you", "A morning briefing on orders and stock questions"],
@@ -73,7 +73,7 @@
     },
     hospitality: {
       label: "Restaurants and hospitality", eg: "restaurants, cafes, guesthouses, venues",
-      hours: 8, rate: 30, job: 120, enq: 80, miss: 0.2, win: 0.3,
+      hours: 8, rate: 550, job: 2000, enq: 80, miss: 0.2, win: 0.3,
       hire: ["receptionist", "marketer", "bookkeeper", "sales"],
       tasks: {
         core: ["Supplier orders and staff notes by voice", "A morning briefing on bookings and events"],
@@ -86,7 +86,7 @@
     },
     health_beauty: {
       label: "Salons, spas and wellness", eg: "hair, beauty, spas, gyms, therapists",
-      hours: 8, rate: 35, job: 70, enq: 60, miss: 0.25, win: 0.5,
+      hours: 8, rate: 600, job: 1200, enq: 60, miss: 0.25, win: 0.5,
       hire: ["receptionist", "marketer", "bookkeeper", "sales"],
       tasks: {
         core: ["Client notes saved after each appointment", "Reminders for clients who are due back"],
@@ -99,7 +99,7 @@
     },
     field_sales: {
       label: "Field sales and distribution", eg: "reps, wholesalers, medical and industrial sales",
-      hours: 12, rate: 50, job: 3000, enq: 15, miss: 0.15, win: 0.15,
+      hours: 12, rate: 900, job: 55000, enq: 15, miss: 0.15, win: 0.15,
       hire: ["sales", "marketer", "bookkeeper", "receptionist"],
       tasks: {
         core: ["Talk after every customer meeting: logged in under a minute", "Follow-ups and quotes drafted the same day", "Managers see every rep's day"],
@@ -112,7 +112,7 @@
     },
     recruitment: {
       label: "Recruitment and staffing", eg: "recruiters, staffing and placement agencies",
-      hours: 14, rate: 55, job: 4000, enq: 20, miss: 0.2, win: 0.05,
+      hours: 14, rate: 1000, job: 70000, enq: 20, miss: 0.2, win: 0.05,
       hire: ["sales", "receptionist", "marketer", "bookkeeper"],
       tasks: {
         core: ["Candidate and client notes after every call", "Interview bookings and follow-ups drafted"],
@@ -125,7 +125,7 @@
     },
     coaching: {
       label: "Coaches, trainers and tutors", eg: "coaches, personal trainers, tutors, courses",
-      hours: 10, rate: 60, job: 600, enq: 15, miss: 0.2, win: 0.2,
+      hours: 10, rate: 1100, job: 10000, enq: 15, miss: 0.2, win: 0.2,
       hire: ["receptionist", "marketer", "sales", "bookkeeper"],
       tasks: {
         core: ["Session notes and homework sent after each session", "A morning briefing on who's booked"],
@@ -138,7 +138,7 @@
     },
     automotive: {
       label: "Car sales and motor trade", eg: "dealerships, used cars, workshops",
-      hours: 12, rate: 45, job: 1500, enq: 40, miss: 0.2, win: 0.08,
+      hours: 12, rate: 800, job: 25000, enq: 40, miss: 0.2, win: 0.08,
       hire: ["receptionist", "sales", "marketer", "bookkeeper"],
       tasks: {
         core: ["Talk after every test drive: notes and next step saved", "Finance and trade-in follow-ups drafted"],
@@ -150,8 +150,9 @@
       say: ["Just did a test drive with Ahmed. He wants the white one.", "Send him the finance options.", "Who enquired this week and hasn't come in?", "Book the Polo in for a service Friday."]
     },
     other: {
-      label: "Another kind of business", eg: "anything else with customers",
-      hours: 10, rate: 45, job: 500, enq: 20, miss: 0.2, win: 0.2,
+      // pick: what the choice is called in a list, the same words as the home page and the app. label: how a sentence names it.
+      label: "Another kind of business", pick: "Something else", eg: "anything else with customers",
+      hours: 10, rate: 800, job: 9000, enq: 20, miss: 0.2, win: 0.2,
       hire: ["receptionist", "sales", "bookkeeper", "marketer"],
       tasks: {
         core: ["Talk after anything: emails, tasks and notes done for you", "A morning briefing on what matters today"],
@@ -160,13 +161,14 @@
         bookkeeper: ["Invoices, receipts and chasing payments"],
         marketer: ["Posts and reviews in your brand"]
       },
-      say: ["Just met with a new client. Send a thank-you.", "What's still open?", "Remind me to call the supplier.", "Who owes me money?"]
+      say: ["Just met with a new client. Send a thank-you.", "What's still open?", "Remind me to call the supplier.", "Who still owes me money?"]
     }
   };
 
+  var SEAT = 599;          // rand a person a month, every plan; AI employees are free to hire, then usage (docs/PRICING.md, 27 Nov 2026)
   var SAVE_SHARE = 0.45;   // share of admin time Ferdinand takes on
   var ANSWERED = 0.6;      // share of missed enquiries the AI Receptionist saves
-  var PROSPECTS = 100;     // new prospects the AI Sales Rep contacts a month (about 5 a working day)
+  var PROSPECTS = 100;     // new prospects the AI Sales Outbound contacts a month (about 5 a working day)
   var REPLY = 0.05;        // prospects who reply and want to talk
 
   function estimate(typeKey, people, overrides) {
@@ -178,20 +180,19 @@
     var recovered = n * t.enq * t.miss * ANSWERED;
     var recoveredValue = recovered * t.win * t.job;
     var conversations = PROSPECTS * REPLY;
-    // Only AI employees you can hire today are recommended and costed. Ones still coming (soon: true) are listed after them.
-    var hires = t.hire.filter(function (k) { return !EMP[k].soon; }).slice(0, 3);
-    var soon = t.hire.filter(function (k) { return EMP[k].soon; });
-    var hireCost = hires.reduce(function (a, k) { return a + EMP[k].price; }, 0);
-    var cost = (n === 1 ? 29 : 39 * n) + Math.min(199, hireCost);
+    // Every AI employee for this kind of business, in the order it is hired. All are free to hire.
+    var hires = t.hire.slice();
+    var hireCost = hires.reduce(function (a, k) { return a + EMP[k].price * (EMP[k].perPerson ? n : 1); }, 0);
+    var cost = SEAT * n + hireCost;
     var gain = timeValue + recoveredValue;
     return {
       type: t, key: typeKey in TYPES ? typeKey : "other", people: n,
       hoursWeek: hoursWeek, hoursMonth: hoursMonth, timeValue: timeValue,
       recovered: recovered, recoveredValue: recoveredValue, conversations: conversations,
-      hires: hires, soon: soon, cost: cost, gain: gain, multiple: gain / cost
+      hires: hires, cost: cost, gain: gain, multiple: gain / cost
     };
   }
 
   window.FERDINAND_ASSESS = { ENDPOINT: ENDPOINT, EMP: EMP, TYPES: TYPES, estimate: estimate,
-    assumptions: { SAVE_SHARE: SAVE_SHARE, ANSWERED: ANSWERED, PROSPECTS: PROSPECTS, REPLY: REPLY } };
+    assumptions: { SEAT: SEAT, SAVE_SHARE: SAVE_SHARE, ANSWERED: ANSWERED, PROSPECTS: PROSPECTS, REPLY: REPLY } };
 })();

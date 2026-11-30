@@ -1,0 +1,28 @@
+# Ferdinand
+
+> Ferdinand is the AI that runs a business. He builds a second brain of how the business works (customers, prices, people, decisions and how things are done) from its website, mail, calendar, calls, chats and what the owner tells him. The owner and staff talk to him, and his AI employees and AI bots do the work from that brain. Nothing goes out without a person's tap. Built in South Africa. Mission: bring AI to every business owner.
+
+Price: free to start, then R599 (about US$49) per person per month, billed monthly. Then only what the AI uses, priced before it runs, with a monthly limit the owner sets. No contracts and no set-up fee.
+
+## What it does
+
+- The company brain: one place that holds what the business knows, and grows every week.
+- Mail, calendar and meetings: replies drafted in the owner's own words, a daily briefing, and notes from every meeting and online call.
+- Every leading AI model in one app: Claude, GPT, Gemini, Grok and more. Ferdinand picks the best model for each job every week, and the owner can change it.
+- AI employees, for software that connects (Gmail, Outlook, Google Calendar, Facebook, Instagram, websites, Xero, Sage, NetSuite): AI Sales Outbound, AI Receptionist, AI Marketer and AI Bookkeeper. Free to hire.
+- AI bots, for websites with no connection (insurer portals, SARS eFiling, supplier and bank portals): each has its own computer. Shown a task once, a bot repeats it as code and uses AI only when a page changes.
+- Set up for each kind of business: sales teams and suppliers, accounting, professional services, trades and field service, property management, recruitment, insurance and advice.
+- On iPhone, Android, Mac, Windows and the web.
+
+## Pages
+
+- [Home](https://heyferdinand.com/): the brain, the free assessment, AI models, AI employees, AI bots and the price
+- [Free AI business assessment](https://heyferdinand.com/assess.html): a free site check for Google and AI search, the brand kit, the time back and the AI team, read from a business's website
+- [Setup guide](https://heyferdinand.com/setup.html): the first ten minutes, the first week, and which AI employees to hire
+- [Security](https://heyferdinand.com/security.html): what Ferdinand stores, where, and who sees it
+- [Start free](https://app.heyferdinand.com/start)
+- [Download the apps](https://app.heyferdinand.com/download)
+
+## Contact
+
+hello@heyferdinand.com

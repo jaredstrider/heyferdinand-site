@@ -1,0 +1,290 @@
+<!--
+  Chapter snippets for index.html, 27 Nov 2026. Paste each <section> where its comment says.
+  Needs in index.html: <link rel="stylesheet" href="chapters.css"> in the head, <script src="chapters.js" defer></script> before </body>,
+  and the existing symbols #fe, #hp-lion, #hp-leopard, #hp-rhino, #hp-buffalo (already in index.html).
+  Every class starts with st- (chapters.css). Sections reuse the site's .band and .eye.
+  Ids used by chapters.js: #night, #how, #overnight, #hires (tabs). Keep them.
+  Everything shows as live (no "coming soon"). No supplier names.
+-->
+
+<!-- HERO: replace the hero's links and note with these two lines (keep h1, sub, the assessment URL box and the devices) -->
+<div class="links"><a class="btn" href="https://app.heyferdinand.com/start">Start free</a><a class="btn x-ghost" data-call href="mailto:hello@heyferdinand.com?subject=Book%20a%2030-minute%20call&amp;body=Hi%2C%0D%0A%0D%0AI%27d%20like%20a%2030-minute%20call%20about%20Ferdinand.%0D%0A%0D%0AMy%20name%3A%20%0D%0AMy%20business%3A%20%0D%0AMy%20phone%20number%3A%20%0D%0ATwo%20times%20that%20suit%20me%3A%20%0D%0A">Book a 30-minute call</a></div>
+<p class="hero-note">Free to start, then <span data-zar="599">R599</span> a person a month. Monthly. No contracts. Cancel any time.</p>
+
+
+<!-- #week: right after the hero. Chip links point to sections that exist after the reorder; retarget if your ids differ. -->
+<section class="band c st" id="week">
+  <div class="st-wrap">
+    <p class="eye">8 jobs Ferdinand takes off your plate</p>
+    <h2>What eats your week?</h2>
+    <p class="st-lead">Tap one to see who does it for you.</p>
+    <nav class="st-chips" aria-label="Jobs Ferdinand does">
+      <a href="#night" style="--c:#0091ff">Follow-ups</a>
+      <a href="#how" style="--c:#0091ff">Quotes</a>
+      <a href="#hires" data-st-tab="st-t-book" style="--c:var(--st-buffalo)">Invoices</a>
+      <a href="#hires" data-st-tab="st-t-rec" style="--c:var(--st-leopard)">Enquiries</a>
+      <a href="#hires" data-st-tab="st-t-mkt" style="--c:var(--st-rhino)">Social posts</a>
+      <a href="#everywhere" style="--c:#0091ff">Meeting notes</a>
+      <a href="#hires" data-st-tab="st-t-rec" style="--c:var(--st-leopard)">Bookings</a>
+      <a href="#bots" style="--c:#0091ff">Month-end</a>
+    </nav>
+    <p class="st-week-note">Each one goes to an AI employee who already knows your business.</p>
+  </div>
+</section>
+
+
+<!-- #night: after the free assessment detail. Replaces the old owners and talk sections. -->
+<section class="band st st-night" id="night">
+  <div class="st-wrap">
+    <div class="st-side">
+      <p class="eye">20 things, 23:40, still at the kitchen table</p>
+      <h2>The work got done. The admin after it didn't.</h2>
+      <p class="st-lead">Say the list out loud once. Ferdinand drafts each one, files what it learns, and leaves you the few that need you.</p>
+      <div class="st-counter" aria-live="polite">
+        <div class="st-big st-num"><span id="st-done">0</span><small> of 19 taken by Ferdinand</small></div>
+        <div class="st-meter"><i id="st-bar"></i></div>
+        <div class="st-split"><span><b id="st-drafted">0</b> drafted, one tap each</span><span><b id="st-filed">0</b> filed</span><span><b id="st-word">0</b> need a word</span></div>
+      </div>
+      <p class="st-final">By 07:30 it is a few taps. The last one is yours.</p>
+    </div>
+    <div class="st-notes">
+      <div class="st-notes-top"><span>Notes, Wednesday 25 Nov</span><b>23:40</b></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- #how: after #night. Replaces the old reps phone story. -->
+<section class="band st st-how" id="how">
+  <div class="st-pin">
+    <div class="st-wrap">
+      <div class="st-txt">
+        <p class="eye">3 steps, about 40 seconds</p>
+        <h2>Say it once, in the car.</h2>
+        <p class="st-lead">No forms and no fields. You speak, Ferdinand writes it the way you would, and you decide.</p>
+        <div class="st-steps">
+          <div class="st-step on"><span class="k">01</span><b>You talk.</b><p>Tap the orb and just start. Ferdinand hears where one thought ends.</p></div>
+          <div class="st-step"><span class="k">02</span><b>Ferdinand drafts.</b><p>The right person, the right invoice, in your words.</p></div>
+          <div class="st-step"><span class="k">03</span><b>You tap Approve.</b><p>It sends, logs the invoice and sets the reminder.</p></div>
+        </div>
+        <p class="st-stepcount"><b id="st-stepn">01</b> / 03</p>
+      </div>
+      <div class="st-phone" role="img" aria-label="Ferdinand on iPhone. Sam says: tell Harlow their order is ready Thursday and send the invoice. Ferdinand drafts the email to Priya with invoice INV-2041 attached. Sam taps Approve, it is sent, and Ferdinand sets a reminder for 26 December if it is unpaid.">
+        <div class="st-scr">
+          <div class="st-island"></div>
+          <div class="st-screens">
+            <div class="st-sc st-talk on">
+              <div class="st-sb"><span>07:41</span><span></span></div>
+              <p class="lab">Listening</p>
+              <p class="said">Tell Harlow their order is ready Thursday and send the invoice<span>…</span></p>
+              <svg class="st-wave" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><path data-w="1" stroke="#fff" style="animation-duration:5s"/><path data-w="2" stroke="#0091FF" style="animation-duration:3.6s"/><path data-w="3" stroke="#8F59F9" style="animation-duration:7s"/></svg>
+              <span class="end"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></svg></span>
+            </div>
+            <div class="st-sc st-chat">
+              <div class="st-sb"><span>07:41</span><span></span></div>
+              <div class="hd"><span class="st-av sm fe"><svg><use href="#fe"/></svg></span><b>Ferdinand<small>Knows Harlow Foods</small></b></div>
+              <div class="body">
+                <div class="st-bub me">Tell Harlow their order is ready Thursday and send the invoice</div>
+                <div class="st-bub f">Here is the email to Priya. INV-2041 is attached.</div>
+                <div class="st-draft">
+                  <div class="m"><span>To</span><b>Priya Govender</b><span>Subject</span><b>Your order is ready for Thursday</b></div>
+                  <p>Hi Priya, your order goes out Thursday before 10:00, back gate as usual. Invoice INV-2041 is attached. Thanks, Sam</p>
+                  <div class="st-att"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span>INV-2041.pdf<small class="st-num">R14,860.00</small></span></div>
+                  <div class="st-pbs"><span class="st-pb pri">Approve</span><span class="st-pb">Edit</span><span class="st-pb">Decline</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="st-sc st-chat">
+              <div class="st-sb"><span>07:42</span><span></span></div>
+              <div class="hd"><span class="st-av sm fe"><svg><use href="#fe"/></svg></span><b>Ferdinand<small>Knows Harlow Foods</small></b></div>
+              <div class="body">
+                <div class="st-bub me">Tell Harlow their order is ready Thursday and send the invoice</div>
+                <div class="st-bub f">Here is the email to Priya. INV-2041 is attached.</div>
+                <div class="st-sent"><span class="st-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Sent to Priya Govender<small>07:42, from your own mailbox</small></span></div>
+                <div class="st-bub f">Done. I logged INV-2041 for R14,860.00 and I'll remind you on 26 Dec if it is unpaid.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- #hires: AI employees as one chapter with tabs. Folds in the old social and receptionist sections. -->
+<section class="band st" id="hires">
+  <div class="st-wrap">
+    <p class="eye">4 AI employees, free to hire</p>
+    <h2>Hire the help. Keep the yes.</h2>
+    <p class="st-lead">Each AI employee works from the same brain, so the first email it writes already sounds like you.</p>
+    <div class="st-emp">
+      <div class="st-tabs" role="tablist" aria-label="AI employees">
+        <button class="st-tab" type="button" role="tab" id="st-t-sales" aria-controls="st-p-sales" aria-selected="true"><span class="st-av" style="--c:var(--st-lion)"><svg aria-hidden="true"><use href="#hp-lion"/></svg></span><span><b>AI Sales Outbound</b><small>Finds leads, writes first emails</small></span><span class="stt">5 wait</span></button>
+        <button class="st-tab" type="button" role="tab" id="st-t-rec" aria-controls="st-p-rec" aria-selected="false"><span class="st-av" style="--c:var(--st-leopard)"><svg aria-hidden="true"><use href="#hp-leopard"/></svg></span><span><b>AI Receptionist</b><small>Answers enquiries, books visits</small></span><span class="stt">3 today</span></button>
+        <button class="st-tab" type="button" role="tab" id="st-t-mkt" aria-controls="st-p-mkt" aria-selected="false"><span class="st-av" style="--c:var(--st-rhino)"><svg aria-hidden="true"><use href="#hp-rhino"/></svg></span><span><b>AI Marketer</b><small>Your posts, in your voice</small></span><span class="stt">Thu 08:00</span></button>
+        <button class="st-tab" type="button" role="tab" id="st-t-book" aria-controls="st-p-book" aria-selected="false"><span class="st-av" style="--c:var(--st-buffalo)"><svg aria-hidden="true"><use href="#hp-buffalo"/></svg></span><span><b>AI Bookkeeper</b><small>Invoices, and chases what you're owed</small></span><span class="stt">3 chased</span></button>
+      </div>
+      <div class="st-panel" role="tabpanel" id="st-p-sales" aria-labelledby="st-t-sales">
+        <div class="st-ph"><span class="st-av" style="--c:var(--st-lion)"><svg aria-hidden="true"><use href="#hp-lion"/></svg></span><span><b>Found 12 property managers in Sandton</b><small>Each runs 10 or more buildings. 5 first emails wait for you.</small></span></div>
+        <div class="st-work">
+          <div class="m"><span>To</span><b>Nomvula Dlamini, Keystone Property Group</b><span>Subject</span><b>Geysers across your 14 buildings</b></div>
+          <p>Hi Nomvula, we look after geysers for a few blocks near yours in Sandton. When one bursts we are usually there within two hours, before 10:00 if it is a morning call. Would a short visit to walk your buildings help? Thanks, Sam</p>
+          <p class="why">Why her: Keystone lists 14 buildings on its website, and you fixed 3 burst geysers in Sandton this month.</p>
+          <div class="st-btns"><span class="pri">Approve</span><span>Edit</span><span>Decline</span></div>
+        </div>
+      </div>
+      <div class="st-panel" role="tabpanel" id="st-p-rec" aria-labelledby="st-t-rec" hidden>
+        <div class="st-ph"><span class="st-av" style="--c:var(--st-leopard)"><svg aria-hidden="true"><use href="#hp-leopard"/></svg></span><span><b>Answered at 23:04</b><small>From your website, WhatsApp or a missed call. Offers your free times and holds one.</small></span></div>
+        <div class="st-work st-msgs">
+          <p class="tm">Wednesday 23:04, WhatsApp</p>
+          <div class="st-bub c">Hi, my geyser is leaking through the ceiling. Can someone come tomorrow?</div>
+          <div class="st-bub r">Sorry to hear that. Switch it off at the board for now. Sam can come Friday at 08:00 or 13:30. Which suits you?</div>
+          <div class="st-bub c">08:00 please. 14 Jacaranda Rd, Bryanston</div>
+          <div class="st-bub r">Done, Friday 08:00 is held for you. Sam will confirm first thing.</div>
+        </div>
+        <span class="st-wait">Friday 08:00 waits for your yes</span>
+      </div>
+      <div class="st-panel" role="tabpanel" id="st-p-mkt" aria-labelledby="st-t-mkt" hidden>
+        <div class="st-ph"><span class="st-av" style="--c:var(--st-rhino)"><svg aria-hidden="true"><use href="#hp-rhino"/></svg></span><span><b>Thursday's post, two ways</b><small>Pick one or ask for another. It goes out at 08:00.</small></span></div>
+        <div class="st-opts">
+          <div class="st-opt"><div class="img a">A geyser swap in Bryanston, done in 2 hours.</div><p><b>Option A</b>Before and after, with the customer's yes to share.</p></div>
+          <div class="st-opt"><div class="img b">3 signs your geyser is about to burst</div><p><b>Option B</b>A tip post. Your tip posts get twice the saves.</p></div>
+        </div>
+        <div class="st-btns" style="margin:0"><span class="pri">Approve A</span><span>Approve B</span><span>Ask again</span></div>
+      </div>
+      <div class="st-panel" role="tabpanel" id="st-p-book" aria-labelledby="st-t-book" hidden>
+        <div class="st-ph"><span class="st-av" style="--c:var(--st-buffalo)"><svg aria-hidden="true"><use href="#hp-buffalo"/></svg></span><span><b>3 late invoices, 3 kind reminders</b><small>Written this morning. Each one waits for your yes.</small></span></div>
+        <div class="st-owed">
+          <div class="row"><span>Botha &amp; Sons</span><span>R12,400.00, 47 days</span><em>Drafted</em></div>
+          <div class="row"><span>Mokoena Dental</span><span>R6,150.00, 31 days</span><em>Drafted</em></div>
+          <div class="row"><span>Fourie, 12 Oak Ave</span><span>R2,890.00, 18 days</span><em>Drafted</em></div>
+        </div>
+        <div class="st-btns" style="margin:0"><span class="pri">Approve all 3</span><span>Read them</span></div>
+      </div>
+    </div>
+    <p class="st-empfoot">Every AI employee is free to hire. You pay only for what its AI uses. <a href="#pricing">See pricing <span class="st-ar">→</span></a></p>
+  </div>
+</section>
+
+
+<!-- #overnight: after #hires. Replaces #pipeline. -->
+<section class="band st st-overnight" id="overnight">
+  <div class="st-pin">
+    <div class="st-wrap">
+      <p class="eye">8 and a half hours, 23:00 to 07:30</p>
+      <div class="st-clockrow">
+        <div class="st-clock" aria-hidden="true">23:00</div>
+        <p class="st-lead">Your business never clocks off. While you sleep, your AI employees work from the brain and leave it all for your yes.</p>
+      </div>
+      <div class="st-rail"><i></i></div>
+      <div class="st-ticks" aria-hidden="true"><span style="left:0%">23:00</span><span style="left:23.53%">01:00</span><span style="left:47.06%">03:00</span><span style="left:70.59%">05:00</span><span style="left:100%">07:30</span></div>
+      <div class="st-feed"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- #connect: replaces the static logo grid. Only tools Ferdinand really connects to. -->
+<section class="band c st" id="connect">
+  <div class="st-wrap">
+    <h2>Works with what you already use.</h2>
+    <p class="st-lead">Connect an app once. Every AI employee and every person who's allowed can use it.</p>
+  </div>
+  <div class="st-marq" aria-label="Apps Ferdinand works with">
+    <div class="st-track"><span>Gmail</span><span>Outlook</span><span>iCloud Mail</span><span>Any IMAP mailbox</span><span>Google Calendar</span><span>Google Drive</span><span>Microsoft Teams</span><span>Google Meet</span><span>Zoom</span><span aria-hidden="true">Gmail</span><span aria-hidden="true">Outlook</span><span aria-hidden="true">iCloud Mail</span><span aria-hidden="true">Any IMAP mailbox</span><span aria-hidden="true">Google Calendar</span><span aria-hidden="true">Google Drive</span><span aria-hidden="true">Microsoft Teams</span><span aria-hidden="true">Google Meet</span><span aria-hidden="true">Zoom</span></div>
+    <div class="st-track rev"><span>Instagram</span><span>Facebook</span><span>LinkedIn</span><span>TikTok</span><span>YouTube Shorts</span><span>Webflow</span><span>WordPress</span><span>Shopify</span><span>Google Search Console</span><span>Paystack</span><span aria-hidden="true">Instagram</span><span aria-hidden="true">Facebook</span><span aria-hidden="true">LinkedIn</span><span aria-hidden="true">TikTok</span><span aria-hidden="true">YouTube Shorts</span><span aria-hidden="true">Webflow</span><span aria-hidden="true">WordPress</span><span aria-hidden="true">Shopify</span><span aria-hidden="true">Google Search Console</span><span aria-hidden="true">Paystack</span></div>
+  </div>
+  <div class="st-wrap"><p class="st-conn-note">And about 1,400 more apps through the app library.</p></div>
+</section>
+
+
+<!-- #control: trust. Absorbs the old "Private by design" section and the approval note under the logo grid. -->
+<section class="band c st" id="control">
+  <div class="st-wrap">
+    <p class="eye">You stay in charge</p>
+    <h2>Your business. Your rules.</h2>
+    <div class="st-rules">
+      <div class="st-rule"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>You approve.</h3><p>Ferdinand reads and drafts on his own. Sending, creating and paying wait for a person to tap Approve. An AI employee you let just do it still asks before it pays.</p></div>
+      <div class="st-rule"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 11h5M18.5 8.5v5"/></svg></span><h3>Each person sees what they should.</h3><p>Switch access on or off for each role and each person. Only you can read your own mail and calendar through Ferdinand.</p></div>
+      <div class="st-rule"><span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><h3>Your brain stays yours.</h3><p>Your information is never used to train AI. It is stored in London, every approval is in a log, and you can export it any time.</p></div>
+    </div>
+    <a class="st-more" href="security.html">How we keep it safe <span class="st-ar">→</span></a>
+  </div>
+</section>
+
+
+<!-- #faq: after compare. -->
+<section class="band c st" id="faq">
+  <div class="st-wrap">
+    <p class="eye">Straight answers</p>
+    <h2>Questions owners ask.</h2>
+    <div class="st-faq">
+      <details><summary>Does my data train the AI?</summary><div class="a"><p>No. Your information is never used to train AI, and the AI models Ferdinand uses are set so they don't train on what he sends them. Your data is stored in London, and you can export it any time.</p></div></details>
+      <details><summary>What does Ferdinand do without me?</summary><div class="a"><p>He reads, sorts and drafts on his own. Anything that goes out, like an email, a post or a payment, waits for a person to tap Approve. You can let an AI employee just do a job, and it still asks before it pays.</p></div></details>
+      <details><summary>What if he gets something wrong?</summary><div class="a"><p>You see every draft before it goes out, so you catch it first. Tap Edit to change a word and Ferdinand learns how you like it. Every action is in a log you can check.</p></div></details>
+      <details><summary>Which AI does it use?</summary><div class="a"><p>Every leading AI model, Claude, GPT and Gemini among them. Ferdinand picks the best one for each job and tells you why, or you choose. Each job shows its price in rand before it runs.</p></div></details>
+      <details><summary>Is it POPIA-friendly?</summary><div class="a"><p>Your company stays responsible for its information under POPIA, and Ferdinand processes it on your behalf. Anyone can ask to see, correct or delete what Ferdinand holds about them.</p><p><a href="https://app.heyferdinand.com/privacy">Read the privacy notice</a> or <a href="security.html">how we keep it safe</a>.</p></div></details>
+      <details><summary>Do I have to change my tools?</summary><div class="a"><p>No. Ferdinand works with Gmail, Outlook and any other mailbox, your calendar, Teams, Meet and Zoom, and websites on Webflow, WordPress and Shopify.</p></div></details>
+      <details><summary>What does it cost?</summary><div class="a"><p>Free to start. Then <span data-zar="599">R599</span> a person a month, plus what your AI uses, at the model you pick. You set a monthly limit and nothing runs past it. No contracts and no set-up fee.</p></div></details>
+    </div>
+  </div>
+</section>
+
+
+<!-- #setup: after #faq, before pricing. -->
+<section class="band c st" id="setup">
+  <div class="st-wrap">
+    <p class="eye">3 steps, your first week</p>
+    <h2>Set up for you.</h2>
+    <p class="st-lead">You don't need to be technical. We set Ferdinand up with you.</p>
+    <ol class="st-setup">
+      <li><span class="k">01</span><h3>We learn how you work.</h3><p>A short call about your business, your tools and what eats your week.</p></li>
+      <li><span class="k">02</span><h3>We connect it and teach it.</h3><p>Your mail, calendar and website connected, and your first AI employees and bots set up.</p></li>
+      <li><span class="k">03</span><h3>Your team learns it in a week.</h3><p>One short lesson a day for everyone, and we check in as it beds in.</p></li>
+    </ol>
+    <div class="st-ctas"><a class="btn" data-call href="mailto:hello@heyferdinand.com?subject=Book%20a%2030-minute%20call&amp;body=Hi%2C%0D%0A%0D%0AI%27d%20like%20a%2030-minute%20call%20about%20Ferdinand.%0D%0A%0D%0AMy%20name%3A%20%0D%0AMy%20business%3A%20%0D%0AMy%20phone%20number%3A%20%0D%0ATwo%20times%20that%20suit%20me%3A%20%0D%0A">Book a 30-minute call</a><a class="go-link" href="setup.html">Read the setup guide</a></div>
+    <p class="st-setup-fine">The call is free. <span data-call-mail>The button opens an email with the details to fill in. Give us two times that suit you and we confirm one. </span>Or write to <a href="mailto:hello@heyferdinand.com">hello@heyferdinand.com</a>. Bigger businesses get a quote to have it installed for them.</p>
+  </div>
+</section>
+
+
+<!-- #pricing-card: put this at the top of #pricing, in place of the heading and the two plan cards.
+     Keep the "Then only what your AI uses" block and the price note under it. The "Build your team" tick boxes
+     went on 30 Nov 2026: the people slider and Monthly or Yearly are in this card and move its one number
+     (the Pricing script in index.html). -->
+<div class="st" id="pricing-card" style="text-align:center">
+  <p class="eye">1 price, every person</p>
+  <h2>Everyone gets all of Ferdinand.</h2>
+  <div class="st-pcard">
+    <div class="x-bill" role="group" aria-label="Billing"><button type="button" id="b-m" aria-pressed="true">Monthly</button><button type="button" id="b-y" aria-pressed="false">Yearly, 2 months free</button></div>
+    <div aria-live="polite">
+      <div class="st-amt"><span class="st-amt-who" id="plan-name">1 person</span><span id="amt">R599</span> <small id="amt-per">a month</small></div>
+      <p class="st-amt-note" id="amt-note">Every person you add is R599 a month.</p>
+    </div>
+    <div class="b-f st-people"><label for="s-team">People using Ferdinand</label><output id="o-team" for="s-team">1</output><input type="range" id="s-team" min="1" max="50" value="1"></div>
+    <ul>
+      <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>The brain, Today, Chat, Mail and Calendar</li>
+      <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>On iPhone, Android, Mac, Windows and the web</li>
+      <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Company chat for your whole team</li>
+      <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Every AI employee, free to hire</li>
+    </ul>
+    <a class="btn" href="https://app.heyferdinand.com/start">Start free <span class="st-ar">→</span></a>
+    <p class="st-fine">No contracts. 16 people or more? We set it up with you on a free call.</p>
+  </div>
+</div>
+
+
+<!-- #last: the last call, after download. Replaces #cta (use the id "last" so the old #cta script stays off). -->
+<section class="band c st st-last" id="last">
+  <div class="st-wrap">
+    <svg class="st-wave" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><g class="st-breath"><path data-w="1" stroke="#fff" style="animation-duration:6s"/><path data-w="2" stroke="#0091FF" style="animation-duration:4.4s"/><path data-w="3" stroke="#8F59F9" style="animation-duration:8s"/></g></svg>
+    <h2>Say good morning to Ferdinand.</h2>
+    <div class="st-ctas"><a class="btn" href="https://app.heyferdinand.com/start">Start free <span class="st-ar">→</span></a><a class="btn x-ghost" href="#faq">Why Ferdinand <span class="st-ar">→</span></a></div>
+  </div>
+</section>
+
+
+<!-- FOOTER: the same on all four pages since 30 Nov 2026 (sub-pages put index.html in front of each #link). "Sign in", not "Log in". -->
+<!-- Product: <a href="#brain">How it works</a><a href="#hires">AI employees</a><a href="#bots">AI bots</a><a href="#models">AI models</a><a href="#compare">Compare</a><a href="#faq">Questions</a><a href="#pricing">Pricing</a> -->
+<!-- Company: <a href="mailto:hello@heyferdinand.com">Contact</a><a href="security.html">Security</a><a href="https://app.heyferdinand.com/privacy">Privacy</a><a href="https://app.heyferdinand.com/terms">Terms</a><a href="https://app.heyferdinand.com/refunds">Refunds</a> -->

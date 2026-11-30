@@ -1,0 +1,288 @@
+/* Chapters for heyferdinand.com, 27 Nov 2026.
+   Every class here starts with st- so nothing clashes with v2.css, app.css, nfa.css or ferdinand.css.
+   Sections use the site's own .band and .eye, the site tokens (--card, --muted, --accent) and one easing curve.
+   Motion lives in chapters.js; each chapter still reads fully with scripts off or reduced motion on. */
+
+.st{--st-ease:cubic-bezier(.22,1,.36,1);--st-lion:#1E86FC;--st-leopard:#14C16F;--st-rhino:#8F59F9;--st-buffalo:#F59312}
+/* .band hides overflow, which stops position:sticky. Clip sideways only, so pinned chapters can pin. */
+.st.band{overflow:visible!important;overflow-x:clip!important}
+.st-wrap{max-width:1120px;margin:0 auto;text-align:left}
+.st.c .st-wrap{text-align:center}
+.st h2{font-size:clamp(32px,5vw,58px);line-height:1.04;margin:14px 0 0;text-wrap:balance}
+.st-lead{font-size:clamp(17px,1.7vw,21px);line-height:1.45;color:var(--muted);max-width:34em;margin:16px 0 0;text-wrap:pretty}
+.st.c .st-lead{margin-inline:auto}
+.st-num{font-variant-numeric:tabular-nums}
+.st-ctas{display:flex;gap:10px 20px;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:32px}
+.st-ar{display:inline-block;margin-left:6px;transition:transform .5s var(--st-ease)}
+.st a:hover .st-ar{transform:translateX(3px)}
+
+/* Animal avatars, solid colours as in the app */
+.st-av{display:inline-grid;place-items:center;width:2.4em;height:2.4em;border-radius:50%;background:var(--c,#000);color:#fff;flex:none}
+.st-av svg{width:72%;height:72%;fill:#fff;color:#fff}
+.st-av.fe{background:#000;box-shadow:0 0 0 1px var(--line2) inset}
+.st-av.fe svg{width:84%;height:84%}
+.st-av.sm{width:1.9em;height:1.9em}
+
+/* ===== What eats your week? ===== */
+.st-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:36px auto 0;max-width:760px}
+.st-chips a{display:inline-flex;align-items:center;gap:10px;background:var(--card);color:var(--fg);border-radius:99px;padding:12px 18px 12px 14px;font-size:17px;font-weight:500;text-decoration:none;transition:transform .5s var(--st-ease),background .2s}
+.st-chips a::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,var(--accent));flex:none}
+.st-chips a:hover{transform:translateY(-3px);background:var(--card2)}
+.st-chips a .st-ar{color:var(--muted)}
+.st-week-note{margin-top:18px;font-size:15px;color:var(--muted)}
+
+/* ===== Works with: two rows, opposite ways ===== */
+.st-marq{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.st-track{display:flex;width:max-content;animation:st-mq 38s linear infinite}
+.st-track.rev{animation-duration:32s;animation-direction:reverse;margin-top:16px}
+.st-track span{display:flex;align-items:center;gap:28px;padding-right:28px;font-size:clamp(20px,2.2vw,28px);font-weight:500;letter-spacing:-.02em;color:rgba(255,255,255,.8);white-space:nowrap}
+.st-track span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--line2)}
+.st-marq:hover .st-track{animation-play-state:paused}
+@keyframes st-mq{to{transform:translateX(-50%)}}
+.st-conn-note{margin-top:28px;font-size:15px;color:var(--muted)}
+
+/* ===== 20 things, 23:40 ===== */
+.st-night .st-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.st-side{position:sticky;top:110px}
+.st-counter{margin-top:36px;background:var(--card);border-radius:16px;padding:20px 22px}
+.st-big{font-size:clamp(40px,5vw,64px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.st-big small{font-size:.42em;color:var(--muted);letter-spacing:-.01em}
+.st-meter{height:4px;border-radius:2px;background:var(--card2);margin:16px 0 14px;overflow:hidden}
+.st-meter i{display:block;height:100%;width:0;background:var(--accent);border-radius:2px;transition:width .5s var(--st-ease)}
+.st-split{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.st-split b{color:var(--fg);font-weight:600}
+.st-final{margin-top:20px;font-size:clamp(22px,2.4vw,30px);font-weight:500;letter-spacing:-.02em;line-height:1.2;color:var(--muted2);transition:color .6s var(--st-ease)}
+.st-night.done .st-final{color:var(--fg)}
+.st-notes{background:var(--card);border-radius:22px;padding:8px 0;font-size:17px}
+.st-notes-top{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;padding:14px 22px 10px}
+.st-notes-top b{color:var(--fg);font-weight:600}
+.st-item{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:13px 22px;position:relative}
+.st-item+.st-item::before{content:"";position:absolute;top:0;left:62px;right:0;height:1px;background:var(--line)}
+.st-item .n{color:var(--muted2);font-size:14px;font-variant-numeric:tabular-nums}
+.st-item .t{transition:color .5s var(--st-ease)}
+.st-who{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;white-space:nowrap;transform:translateX(10px);opacity:0;transition:transform .6s var(--st-ease),opacity .4s}
+.st-who .st-av{font-size:11px}
+.st-who em{font-style:normal;border-radius:99px;padding:3px 9px;background:rgba(0,145,255,.16);color:#5fb6ff}
+.st-who em.g{background:rgba(48,209,88,.15);color:var(--ok)}
+.st-who em.o{background:rgba(255,146,48,.16);color:var(--warn)}
+.st-item.on .t{color:var(--muted)}
+.st-item.on .st-who{transform:none;opacity:1}
+.st-item.you .t{color:var(--fg)!important;font-weight:600}
+
+/* ===== Your business. Your rules. ===== */
+.st-rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:44px;text-align:left}
+.st-rule{background:var(--card);border-radius:18px;padding:24px}
+.st-rule .ic{width:40px;height:40px;border-radius:12px;background:rgba(0,145,255,.14);color:var(--accent);display:grid;place-items:center;margin-bottom:18px}
+.st-rule .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.st-rule h3{font-size:21px;margin:0}
+.st-rule p{color:var(--muted);font-size:16px;line-height:1.45;margin:10px 0 0}
+.st-more{display:inline-block;margin-top:28px;color:var(--accent);font-size:17px;font-weight:600;text-decoration:none}
+
+/* ===== Say it once, in the car (pinned) ===== */
+.st-how{height:320vh;padding-block:0!important}
+.st-pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
+.st-how .st-wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,96px);align-items:center;width:100%}
+.st-steps{display:grid;gap:8px;margin-top:32px}
+.st-step{display:grid;grid-template-columns:54px minmax(0,1fr);gap:4px;padding:16px 0;border-top:1px solid var(--line);color:var(--muted2);transition:color .6s var(--st-ease)}
+.st-step b{font-size:clamp(22px,2.4vw,30px);font-weight:500;letter-spacing:-.02em;line-height:1.15}
+.st-step p{grid-column:2;font-size:16px;margin:0;color:inherit;max-height:0;overflow:hidden;transition:max-height .6s var(--st-ease)}
+.st-step .k{font-variant-numeric:tabular-nums;font-size:15px;padding-top:6px}
+.st-step.on{color:var(--fg)}
+.st-step.on p{max-height:80px;color:var(--muted)}
+.st-stepcount{font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:20px}
+.st-stepcount b{color:var(--fg)}
+
+/* Phone, drawn like the app's own screens */
+.st-phone{--s:1;width:calc(var(--s)*300px);height:calc(var(--s)*650px);border-radius:calc(var(--s)*50px);background:#0b0b0c;padding:calc(var(--s)*10px);box-shadow:0 0 0 1px #2a2a2d inset,0 0 0 1px #000;font-size:calc(var(--s)*13px);line-height:1.3;text-align:left;flex:none}
+.st-scr{position:relative;width:100%;height:100%;border-radius:calc(var(--s)*41px);background:#000;overflow:hidden}
+.st-island{position:absolute;top:.85em;left:50%;width:7.4em;height:2.1em;margin-left:-3.7em;border-radius:99px;background:#000;z-index:5;box-shadow:0 0 0 1px #111}
+.st-sb{display:flex;justify-content:space-between;align-items:center;padding:1.15em 2em 0 2.2em;font-weight:600;font-size:1.05em;height:3.3em}
+.st-screens{position:relative;width:100%;height:100%}
+.st-sc{position:absolute;inset:0;opacity:0;transform:translateY(14px) scale(.985);transition:opacity .5s var(--st-ease),transform .7s var(--st-ease)}
+.st-sc.on{opacity:1;transform:none}
+.st-talk{box-shadow:inset 0 0 2.4em rgba(0,145,255,.55),inset 0 0 5em rgba(143,89,249,.25)}
+.st-talk .lab{text-align:center;color:var(--muted);margin-top:2.6em;font-size:1em}
+.st-talk .said{font-size:1.75em;font-weight:600;line-height:1.22;padding:0 1.1em;margin-top:1.6em;letter-spacing:-.01em}
+.st-talk .said span{color:var(--muted2)}
+.st-talk svg.st-wave{position:absolute;left:0;right:0;bottom:7em;width:100%;height:6em;overflow:visible}
+.st-wave path{fill:none;stroke-width:2.2;transform-box:fill-box;animation:st-wv linear infinite}
+@keyframes st-wv{to{transform:translateX(-50%)}}
+.st-talk .end{position:absolute;bottom:2.4em;left:50%;margin-left:-1.9em;width:3.8em;height:3.8em;border-radius:50%;background:var(--card2);display:grid;place-items:center}
+.st-talk .end svg{width:1.4em;height:1.4em;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round}
+.st-chat .hd{display:flex;align-items:center;gap:.6em;padding:.4em 1.25em .8em;border-bottom:1px solid var(--line)}
+.st-chat .hd b{font-size:1.1em}
+.st-chat .hd small{display:block;color:var(--muted);font-size:.85em;font-weight:400}
+.st-chat .body{padding:1em;display:grid;gap:.7em}
+.st-bub{max-width:86%;padding:.62em .9em;border-radius:1.25em;font-size:1.02em;line-height:1.35}
+.st-bub.me{justify-self:end;background:var(--accent);color:#fff;border-bottom-right-radius:.4em}
+.st-bub.f{background:var(--card2);border-bottom-left-radius:.4em}
+.st-draft{background:var(--card);border-radius:1.1em;padding:.9em;font-size:.97em}
+.st-draft .m{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:.2em .4em;color:var(--muted);padding-bottom:.6em;border-bottom:1px solid var(--line)}
+.st-draft .m b{color:var(--fg);font-weight:500}
+.st-draft p{margin:.6em 0 0;color:rgba(255,255,255,.88);line-height:1.4}
+.st-att{display:flex;align-items:center;gap:.6em;margin-top:.7em;background:var(--card2);border-radius:.7em;padding:.5em .65em}
+.st-att svg{width:1.4em;height:1.4em;fill:none;stroke:var(--muted);stroke-width:1.7;stroke-linejoin:round}
+.st-att small{display:block;color:var(--muted)}
+.st-pbs{display:flex;gap:.5em;margin-top:.8em}
+.st-pb{flex:1;text-align:center;border-radius:.75em;padding:.62em 0;font-weight:600;font-size:1em;background:var(--card2)}
+.st-pb.pri{background:var(--accent);color:#fff}
+.st-sent{display:flex;gap:.6em;align-items:center;background:var(--card);border-radius:1.1em;padding:.8em .9em}
+.st-ok{width:1.9em;height:1.9em;border-radius:50%;background:var(--ok);display:grid;place-items:center;flex:none}
+.st-ok svg{width:1.1em;height:1.1em;fill:none;stroke:#000;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.st-sent small{display:block;color:var(--muted)}
+
+/* ===== AI employees, tabs ===== */
+.st-emp{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:12px;align-items:stretch;margin-top:44px}
+.st-tabs{display:grid;gap:8px;align-content:start}
+.st-tab{display:flex;gap:14px;align-items:center;text-align:left;width:100%;background:var(--card);border:0;border-radius:16px;padding:16px 18px;color:var(--fg);font:inherit;cursor:pointer;transition:transform .5s var(--st-ease),background .25s}
+.st-tab:hover{transform:translateY(-4px)}
+.st-tab .st-av{font-size:13px}
+.st-tab b{display:block;font-weight:600;font-size:17px}
+.st-tab small{display:block;color:var(--muted);font-size:14px}
+.st-tab .stt{margin-left:auto;font-size:13px;color:var(--muted);white-space:nowrap}
+.st-tab[aria-selected="true"]{background:var(--card2);box-shadow:inset 0 0 0 2px var(--accent)}
+.st-panel{background:var(--card);border-radius:22px;padding:24px;display:grid;gap:16px;align-content:start;min-height:100%;text-align:left}
+.st-panel[hidden]{display:none!important}
+.st-ph{display:flex;align-items:center;gap:12px}
+.st-ph .st-av{font-size:14px}
+.st-ph b{display:block;font-size:20px;font-weight:600;letter-spacing:-.01em}
+.st-ph small{display:block;color:var(--muted);font-size:15px}
+.st-work{background:var(--card2);border-radius:16px;padding:16px 18px;font-size:15px}
+.st-work .m{display:grid;grid-template-columns:70px minmax(0,1fr);gap:4px 10px;color:var(--muted);padding-bottom:10px;border-bottom:1px solid var(--line2)}
+.st-work .m b{color:var(--fg);font-weight:500}
+.st-work p{margin:10px 0 0;line-height:1.5;color:rgba(255,255,255,.9)}
+.st-work .why{margin-top:12px;font-size:13px;color:var(--muted)}
+.st-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.st-btns span{border-radius:10px;padding:9px 16px;font-weight:600;font-size:14px;background:#3A3A3C}
+.st-btns .pri{background:var(--accent);color:#fff}
+.st-msgs{display:grid;gap:8px}
+.st-msgs .st-bub{font-size:15px}
+.st-msgs .c{background:#3A3A3C;border-bottom-left-radius:6px}
+.st-msgs .r{justify-self:end;background:var(--st-leopard);color:#fff;border-bottom-right-radius:6px}
+.st-msgs .tm{font-size:12px;color:var(--muted2);text-align:center;margin:0}
+.st-wait{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--warn);font-weight:600}
+.st-wait::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--warn)}
+.st-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.st-opt{background:var(--card2);border-radius:16px;overflow:hidden;font-size:14px}
+.st-opt .img{aspect-ratio:4/3;display:grid;place-items:end start;padding:12px;font-weight:700;font-size:17px;line-height:1.15;letter-spacing:-.01em}
+.st-opt .img.a{background:linear-gradient(160deg,#2d3b47,#0e1720)}
+.st-opt .img.b{background:#E9E4DA;color:#1a1a1a}
+.st-opt p{padding:10px 12px 12px;margin:0;color:var(--muted)}
+.st-opt p b{color:var(--fg);display:block;font-weight:600}
+.st-owed{background:var(--card2);border-radius:16px;padding:6px 18px}
+.st-owed .row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:11px 0;font-size:15px}
+.st-owed .row+.row{border-top:1px solid var(--line2)}
+.st-owed .row span:nth-child(2){color:var(--muted);font-variant-numeric:tabular-nums}
+.st-owed .row em{font-style:normal;font-size:12px;font-weight:600;border-radius:99px;padding:3px 9px;background:rgba(0,145,255,.16);color:#5fb6ff}
+.st-empfoot{margin-top:20px;color:var(--muted);font-size:15px}
+.st-empfoot a{color:var(--accent);font-weight:600;text-decoration:none}
+
+/* ===== Overnight, the scroll is the clock ===== */
+.st-overnight{height:280vh;padding-block:0!important}
+.st-overnight .st-wrap{width:100%}
+.st-clock{font-size:clamp(72px,14vw,184px);font-weight:500;letter-spacing:-.05em;line-height:.9;font-variant-numeric:tabular-nums;margin-top:12px}
+.st-clockrow{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.st-clockrow .st-lead{max-width:22em;margin:0}
+.st-rail{position:relative;height:2px;background:var(--card2);margin:36px 0 10px;border-radius:1px}
+.st-rail i{position:absolute;left:0;top:0;height:100%;background:var(--accent);width:0;border-radius:1px}
+.st-rail b{position:absolute;top:-4px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--card2)}
+.st-rail b.on{background:var(--accent)}
+.st-ticks{position:relative;height:18px;font-size:13px;color:var(--muted2);font-variant-numeric:tabular-nums}
+.st-ticks span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.st-ticks span:first-child{transform:none}
+.st-ticks span:last-child{transform:translateX(-100%)}
+.st-feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:32px}
+.st-ev{background:var(--card);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.4;opacity:.32;transform:translateY(8px);transition:opacity .5s var(--st-ease),transform .7s var(--st-ease)}
+.st-ev.on{opacity:1;transform:none}
+.st-ev .h{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
+.st-ev .h .st-av{font-size:8px}
+.st-ev.fin{background:#fff;color:#000}
+.st-ev.fin .h{color:rgba(0,0,0,.55)}
+
+/* ===== Questions owners ask ===== */
+.st-faq{max-width:820px;margin:40px auto 0;text-align:left;display:grid;gap:8px}
+.st-faq details{background:var(--card);border-radius:16px;overflow:hidden}
+.st-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 22px;font-size:clamp(17px,1.8vw,20px);font-weight:600;letter-spacing:-.01em}
+.st-faq summary::-webkit-details-marker{display:none}
+.st-faq summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translate(-2px,-2px);transition:transform .4s var(--st-ease);flex:none}
+.st-faq details[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.st-faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:16px}
+.st-faq .a{padding:0 22px 22px;color:var(--muted);font-size:17px;line-height:1.5}
+.st-faq .a p{margin:0}
+.st-faq .a p+p{margin-top:10px}
+.st-faq .a a{color:var(--accent);text-decoration:none;font-weight:600}
+
+/* ===== Set up for you ===== */
+.st-setup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:44px;padding:0;text-align:left;counter-reset:st}
+.st-setup li{list-style:none;background:var(--card);border-radius:18px;padding:24px}
+.st-setup li .k{display:block;color:var(--muted2);font-size:15px;font-variant-numeric:tabular-nums;margin-bottom:28px}
+.st-setup li h3{font-size:21px;margin:0}
+.st-setup li p{color:var(--muted);font-size:16px;line-height:1.45;margin:10px 0 0}
+.st-setup-fine{margin:16px auto 0;max-width:46em;font-size:14px;line-height:1.45;color:var(--muted);text-wrap:pretty}
+.st-setup-fine a{color:var(--accent);text-decoration:none}
+
+/* ===== Pricing card ===== */
+.st-pcard{background:var(--card);border-radius:22px;padding:clamp(28px,4vw,44px);margin:44px auto 0;width:100%;max-width:560px;text-align:left}
+.st-amt{font-size:clamp(56px,8vw,88px);font-weight:500;letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
+.st-amt{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px}
+.st-amt small{font-size:19px;line-height:1.3;letter-spacing:0;color:var(--muted);font-weight:400;white-space:nowrap}
+/* The people slider and Monthly or Yearly sit in the card and move its one number (30 Nov 2026). */
+.st-pcard .x-bill{margin:0 0 24px}
+.st-amt-who{flex:0 0 100%;font-size:15px;font-weight:600;letter-spacing:0;line-height:1.3;color:var(--muted);margin-bottom:2px}
+.st-amt-note{margin:12px 0 0;font-size:15px;line-height:1.4;color:var(--muted)}
+.st-people{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.st-people output{color:var(--fg)}
+.st-pcard ul{list-style:none;margin:24px 0 28px;padding:0;display:grid;gap:10px;font-size:16px}
+.st-pcard li{display:flex;gap:10px;align-items:flex-start}
+.st-pcard li svg{width:16px;height:16px;flex:none;fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-top:4px}
+.st-pcard .btn{display:flex;width:100%;justify-content:center;box-sizing:border-box}
+.st-fine{font-size:14px;color:var(--muted);margin:14px 0 0;text-align:center}
+
+/* ===== Last call ===== */
+.st-last{padding-block:clamp(100px,14vw,200px)!important}
+.st-last h2{font-size:clamp(40px,7vw,92px);line-height:1}
+.st-last svg.st-wave{display:block;width:min(760px,100%);height:140px;margin:0 auto 36px;overflow:hidden}
+.st-breath{transform-origin:center;transform-box:fill-box;animation:st-br 5s var(--st-ease) infinite}
+@keyframes st-br{50%{transform:scaleY(.45)}}
+
+/* ===== Phone and tablet ===== */
+@media (max-width:900px){
+  .st-night .st-wrap{grid-template-columns:1fr}
+  .st-side{display:contents}
+  .st-final{order:2}
+  .st-counter{position:sticky;top:68px;z-index:5;margin-top:28px}
+  .st-rules,.st-setup{grid-template-columns:1fr}
+  .st-emp{grid-template-columns:1fr}
+  .st-feed{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .st-how .st-wrap{grid-template-columns:1fr;justify-items:center;gap:18px}
+  .st-how .st-txt{width:100%}
+  .st-how h2{font-size:28px}
+  .st-how .st-lead,.st-how .st-step p,.st-stepcount{display:none}
+  .st-steps{margin-top:14px;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .st-step{grid-template-columns:1fr;padding:10px 0 0}
+  .st-step b{font-size:16px}
+  .st-step .k{padding-top:0;font-size:13px}
+  .st-how .st-phone{--s:.72}
+}
+@media (max-width:560px){
+  /* Overnight on a phone (30 Nov 2026): four cards spread across the night, 23:04, 01:15, 05:30 and 07:30, with their dots on the rail, and the one-line explanation stays. */
+  .st-feed .st-ev:nth-child(2),.st-feed .st-ev:nth-child(4),.st-feed .st-ev:nth-child(5),.st-feed .st-ev:nth-child(7){display:none}
+  .st-rail b:nth-of-type(2),.st-rail b:nth-of-type(4),.st-rail b:nth-of-type(5),.st-rail b:nth-of-type(7){display:none}
+  .st-overnight .st-clockrow{gap:10px}
+  .st-overnight .st-clockrow .st-lead{font-size:16px;line-height:1.4}
+  .st-overnight .st-rail{margin:22px 5px 10px}
+  .st-overnight .st-feed{margin-top:22px}
+  .st-opts{grid-template-columns:1fr}
+  .st-item{grid-template-columns:22px minmax(0,1fr) auto;padding:12px 16px;gap:8px}
+  .st-item+.st-item::before{left:46px}
+  .st-who .st-av{display:none}
+  .st-notes{font-size:16px}
+  .st-chips a{font-size:16px;padding:10px 16px 10px 12px}
+}
+@media (max-height:760px) and (min-width:901px){.st-how .st-phone{--s:.82}}
+@media (prefers-reduced-motion:reduce){
+  .st *,.st *::before,.st *::after{animation:none!important;transition:none!important}
+  .st-who,.st-ev{opacity:1;transform:none}
+  .st-how,.st-overnight{height:auto}
+  .st-pin{position:static;height:auto;padding-block:96px}
+}
