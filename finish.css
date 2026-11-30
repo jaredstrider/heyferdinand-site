@@ -1,0 +1,82 @@
+/* Finishing pass, 30 Nov 2026, from the jury review (Awwwards-style critic) and the awwwards fixes.
+   Loaded last on every page, so each rule here wins over the older sheets without touching them.
+   What it does: AA contrast on the blue button, a real hover on every main target, a skip link, nav tap
+   targets and the current page, underlined inline links, the 23:40 tally and the comparison table on phones,
+   the drawn app screens' quietest text, the 404 page, and the footer word sized to the grid. */
+
+/* Blue button. White words on #0091ff are 3.2:1, under AA (4.5:1). The button fill takes Apple's button blue
+   (#0071e3, 4.6:1); links, eyebrow dots, the progress line and focus rings keep Ferdinand blue. */
+.btn:not(.x-ghost):not(.lt):not(.dl-nav){background:#0071e3!important;border-color:#0071e3!important}
+.btn{transition:transform .2s var(--spring),background-color .2s var(--ease),border-color .2s var(--ease)!important}
+
+/* Hover: every main target answers the pointer. Buttons rise 1px and their fill shifts (no dimming); text links
+   slide their chevron; nav links get a soft pill; the elephant tips his head. */
+@media (hover:hover){
+  .btn:hover{opacity:1!important;transform:translateY(-1px)!important}
+  .btn:not(.x-ghost):not(.lt):not(.dl-nav):hover{background:#005fc4!important;border-color:#005fc4!important}
+  .btn.x-ghost:hover,.btn.lt:hover,.btn.dl-nav:hover{background:var(--card2)!important}
+  .btn:active{transform:scale(.97)!important}
+  .go-link:hover,.links a:not(.btn):hover{text-decoration:none}
+  .go-link:hover::after,.links a:not(.btn):hover::after{transform:translateX(4px)}
+  .nav .menu a:hover{color:var(--fg);background:rgba(255,255,255,.08)}
+  .nav .brand:hover svg{transform:rotate(-10deg) scale(1.08)}
+  .x-bill button:not([aria-pressed="true"]):hover{color:var(--fg);background:rgba(255,255,255,.07)}
+  .ha-replay:hover{text-decoration:none;background:rgba(0,145,255,.14)}
+  .ft-cols a:hover{transform:translateX(3px)}
+}
+.go-link::after,.links a:not(.btn)::after{content:"\203A"!important;display:inline-block;margin-left:.3em;transition:transform .25s var(--spring)}
+.nav .brand svg{transition:transform .45s var(--spring)}
+.ha-replay{padding:6px 10px!important;margin-left:-10px;transition:background-color .2s var(--ease)}
+.ft-cols a{transition:color .2s var(--ease),transform .25s var(--spring)}
+
+/* Nav: each link is a 34px tap target, and the page you are on reads in white. */
+.nav .menu{gap:2px!important}
+.nav .menu a{padding:7px 10px;border-radius:var(--r);transition:color .2s var(--ease),background-color .2s var(--ease)}
+.nav .menu a[aria-current="page"],.nav-sheet a[aria-current="page"]{color:var(--fg)}
+
+/* Skip link: the first stop for a keyboard, out of sight until focused. */
+.skip{position:fixed;left:12px;top:-64px;z-index:1000;padding:10px 16px;border-radius:var(--r);background:#fff;color:#000;font:600 15px/1.2 var(--sans);text-decoration:none;transition:top .2s var(--ease)}
+.skip:focus{top:12px}
+
+/* Inline links inside a sentence keep an underline at rest, so they don't rely on colour alone. */
+.x-assess-or a,.st-setup-fine a{text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px}
+
+@media (prefers-reduced-motion:reduce){
+  .btn,.go-link::after,.links a::after,.nav .brand svg,.ft-cols a{transition:none!important}
+}
+
+/* The drawn app screens: their quietest grey text reaches 4.5:1. */
+.nfa .f-s-search kbd,.nfa .f-cs{color:var(--label-2)}
+
+/* Footer word: as wide as the grid above it. */
+.ft-word{font-size:clamp(76px,17.6vw,258px)}
+
+/* The supplier portal's small headings in the bot screen are labels, not h6. */
+.td-p .td-ph{font-size:16px;font-weight:600;margin:0 0 10px}
+.pg .td-ph{font-size:1.45em;margin:.2em 0 .6em;font-weight:600;color:#1d1d1f}
+.wshead h3.ws-t{margin:0;font-size:18px;line-height:1.3;letter-spacing:-.01em!important;font-weight:600!important;display:flex;align-items:center;gap:10px}
+.sl .td-ph{font-size:23px;line-height:1.08;margin:auto 0 8px;letter-spacing:-.02em;font-weight:700}
+
+/* Phones */
+@media (max-width:900px){
+  /* 23:40: the tally rides at the bottom of the screen while the list scrolls, then settles under the list,
+     so it never sits on top of "By 07:30 it is a few taps." */
+  .st-counter{order:1;top:auto!important;bottom:calc(12px + env(safe-area-inset-bottom,0px));background:rgba(28,28,30,.88)!important;-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6)}
+}
+@media (max-width:700px){
+  /* Comparison: each row is the question across the top, then Ferdinand and most tools side by side. */
+  .cmpwrap{overflow:visible}
+  table.cmp,.cmp thead,.cmp tbody{display:block}
+  .cmp tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .cmp thead th:first-child{display:none}
+  .cmp th,.cmp td{width:auto!important}
+  .cmp tbody td:first-child{grid-column:1/-1;padding-bottom:2px;border-bottom:0!important}
+  /* Nav and footer links reach 24px on a phone. */
+  .ft-cols a{padding:8px 0}
+}
+
+/* 404: the site's own page, centred in the first screen. */
+.nf{min-height:calc(100svh - 64px);display:grid;align-items:center;padding-block:80px!important}
+.nf h1{font-size:clamp(40px,7vw,88px);line-height:1.02;margin:10px 0 0}
+.nf .sub{margin:18px auto 0}
+.nf .links{justify-content:center;margin-top:30px;display:flex;flex-wrap:wrap}
