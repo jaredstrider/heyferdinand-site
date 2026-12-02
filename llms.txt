@@ -21,7 +21,7 @@ Price: free to start, then R599 (about US$49) per person per month, billed month
 - [Setup guide](https://heyferdinand.com/setup.html): the first ten minutes, the first week, and which AI employees to hire
 - [Security](https://heyferdinand.com/security.html): what Ferdinand stores, where, and who sees it
 - [Start free](https://app.heyferdinand.com/start)
-- [Download the apps](https://app.heyferdinand.com/download)
+- [Download the apps](https://heyferdinand.com/download.html): Mac, Windows, iPhone and Android, install steps and questions
 
 ## Contact
 

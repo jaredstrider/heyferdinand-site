@@ -42,3 +42,7 @@ The order above stays. Below about 700px:
 ## Pricing card (30 Nov 2026)
 
 One card. The people slider and Monthly or Yearly are inside it and move its one number (R599 a person a month; yearly is ten months' price for twelve). The "Build your team" tick boxes are gone: they never changed the price.
+
+## Download page (2 Dec 2026)
+
+`download.html` is the full download page: the four apps (this device first), the Mac and Windows pictures from the home page, what each app is for, install steps for Mac, Windows and phones, questions, then Start free. Every download button goes to `https://app.heyferdinand.com/download`, because the installers are behind sign-in. The footer's Download column on every page links here, and the home `#download` band ends with a link to it. Its styles are the home page's, plus a small block in its own head.
