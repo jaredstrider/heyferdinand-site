@@ -286,3 +286,11 @@
   .st-how,.st-overnight{height:auto}
   .st-pin{position:static;height:auto;padding-block:96px}
 }
+
+/* Two plans (7 Dec 2026): Personal and Teams side by side, one Monthly/Yearly switch above both. */
+.st-bill{display:inline-flex;margin:28px auto 0}
+.st-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1040px;margin:24px auto 0;align-items:stretch}
+.st-plans .st-pcard{margin:0;max-width:none;display:flex;flex-direction:column}
+.st-plans .st-pcard ul{flex:1;align-content:start}
+.st-pcard-personal .st-amt-note{min-height:0}
+@media (max-width:860px){.st-plans{grid-template-columns:minmax(0,1fr);max-width:560px}}
