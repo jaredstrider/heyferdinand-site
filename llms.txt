@@ -1,27 +1,24 @@
 # Ferdinand
 
-> Ferdinand is the AI that runs a business. He builds a second brain of how the business works (customers, prices, people, decisions and how things are done) from its website, mail, calendar, calls, chats and what the owner tells him. The owner and staff talk to him, and his AI employees and AI bots do the work from that brain. Nothing goes out without a person's tap. Built in South Africa. Mission: bring AI to every business owner.
+> Ferdinand is Full Self-Driving for SMEs: an AI operating system that connects Sales, Stock, Finance, Marketing, and hybrid AI bots into one live company brain. Ferdinand starts in Shadow Mode (learning how the team works without replacing the ERP), moves to Supervised Mode (every job prepared for one tap), and graduates proven workflows to Autopilot with exception alerts. Built in South Africa. Mission: bring AI to every business owner.
 
-Price: free to start, then R599 (about US$49) per person per month, billed monthly. Then only what the AI uses, priced before it runs, with a monthly limit the owner sets. No contracts and no set-up fee.
+Price: Ferdinand Business is R1,199 per person a month with the company AI brain included. Manager seats are R2,398 a month each. Billed monthly with 14 days free. Connected department modules are R5,000 a month each for the whole company (Sales Outbound & CRM, Marketing Desk, Hybrid AI Bots, Stock Sync, Finance Continuous Close). Personal is R349 a month (waiting list). Yearly deal: 12 months, first month free, R0 set-up fee. Book an online call: https://app.heyferdinand.com/book/jared.
 
-## What it does
+## Core capabilities
 
-- The company brain: one place that holds what the business knows, and grows every week.
-- Mail, calendar and meetings: replies drafted in the owner's own words, a daily briefing, and notes from every meeting and online call.
-- Every leading AI model in one app: Claude, GPT, Gemini, Grok and more. Ferdinand picks the best model for each job every week, and the owner can change it.
-- AI employees, for software that connects (Gmail, Outlook, Google Calendar, Facebook, Instagram, websites, Xero, Sage, NetSuite): AI Sales Outbound, AI Receptionist, AI Marketer and AI Bookkeeper. Free to hire.
-- AI bots, for websites with no connection (insurer portals, SARS eFiling, supplier and bank portals): each has its own computer. Shown a task once, a bot repeats it as code and uses AI only when a page changes.
-- Set up for each kind of business: sales teams and suppliers, accounting, professional services, trades and field service, property management, recruitment, insurance and advice.
-- On iPhone, Android, Mac, Windows and the web.
+- One closed-loop company brain: connects customers, visits, stock lots, credit aging, invoices, emails, and marketing into one real-time memory.
+- Every leading AI model in one app (including Claude, GPT, Gemini, Grok, DeepSeek, Qwen, and Kimi). Ferdinand routes each job to the best model automatically or lets teams choose.
+- Zero AI training and zero external retention: no company data is ever given to AI models to train off of. Company usage and data remain inside Ferdinand and never see the outside. UK-hosted and POPIA ready.
+- Hybrid AI bots: API-first across 55+ apps (NetSuite, Sage, Xero, Outlook, Gmail, Shopify, and more) with cloud computers for legacy supplier and courier portals.
+- Available on Mac, Windows, iPhone, Android, and the web.
 
 ## Pages
 
-- [Home](https://heyferdinand.com/): the brain, the free assessment, AI models, AI employees, AI bots and the price
-- [Free AI business assessment](https://heyferdinand.com/assess.html): a free site check for Google and AI search, the brand kit, the time back and the AI team, read from a business's website
-- [Setup guide](https://heyferdinand.com/setup.html): the first ten minutes, the first week, and which AI employees to hire
-- [Security](https://heyferdinand.com/security.html): what Ferdinand stores, where, and who sees it
-- [Start free](https://app.heyferdinand.com/start)
-- [Download the apps](https://heyferdinand.com/download.html): Mac, Windows, iPhone and Android, install steps and questions
+- [Home](https://heyferdinand.com/)
+- [Free AI business assessment](https://heyferdinand.com/assess.html)
+- [Setup guide](https://heyferdinand.com/setup.html)
+- [Security](https://heyferdinand.com/security.html)
+- [Download](https://heyferdinand.com/download.html)
 
 ## Contact
 

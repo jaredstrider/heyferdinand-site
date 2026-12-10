@@ -1,11 +1,14 @@
-/* Shared by every page of heyferdinand.com (30 Nov 2026).
-   1. The phone menu: the Menu button in the top bar opens the same links as the desktop menu (v2.css, .nav-more).
-      It closes when a link is tapped, on Escape, on a tap anywhere else, and when the page scrolls.
-   2. The call button: CALL_LINK is the page where a visitor picks a time for the 30-minute call. While it is empty,
-      every "Book a 30-minute call" button opens an email with the details to fill in. Put the booking link here and
-      every button opens it instead, and the line that explains the email goes away. */
+/* Shared by every page of heyferdinand.com.
+   1. Mobile menu (.nav-more): closes on tap, Escape, outside tap, and scroll.
+   2. Booking links: routes a[data-book], a[data-start], a[data-call] to BOOK_URL while preserving any ?a= assessment token.
+   3. Scroll-spy on the home page: highlights the active section link in the top nav. */
 (function(){
-  var CALL_LINK='';
+  var BOOK_URL='https://app.heyferdinand.com/book/jared';
+  window.FERDINAND_BOOK_URL=BOOK_URL;
+  window.FERDINAND_BOOK_LINK=function(tok){
+    if(!BOOK_URL)return 'https://app.heyferdinand.com/start'+(tok?'?a='+encodeURIComponent(tok):'');
+    return tok?BOOK_URL+(BOOK_URL.indexOf('?')>-1?'&':'?')+'a='+encodeURIComponent(tok):BOOK_URL;
+  };
 
   var more=document.querySelector('.nav-more');
   if(more){
@@ -18,8 +21,31 @@
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&more.open){shut();more.querySelector('summary').focus()}});
   }
 
-  if(CALL_LINK){
-    [].forEach.call(document.querySelectorAll('a[data-call]'),function(a){a.href=CALL_LINK});
+  if(BOOK_URL){
+    [].forEach.call(document.querySelectorAll('a[data-book],a[data-start],a[data-call]'),function(a){
+      var m=(a.getAttribute('href')||'').match(/[?&]a=([0-9a-f-]{36})/i);
+      a.href=window.FERDINAND_BOOK_LINK(m?m[1]:'');
+    });
     [].forEach.call(document.querySelectorAll('[data-call-mail]'),function(e){e.remove()});
+  }
+
+  /* Scroll-spy for home page section links */
+  var spyLinks=[].slice.call(document.querySelectorAll('.nav .menu a[href^="#"]'));
+  if(spyLinks.length && 'IntersectionObserver' in window){
+    var pairs=spyLinks.map(function(a){return {a:a,el:document.querySelector(a.getAttribute('href'))}}).filter(function(p){return p.el});
+    if(pairs.length){
+      var setActive=function(active){
+        pairs.forEach(function(p){p.a.classList.toggle('is-active',p===active)});
+      };
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if(en.isIntersecting){
+            var hit=pairs.find(function(p){return p.el===en.target});
+            if(hit)setActive(hit);
+          }
+        });
+      },{rootMargin:'-22% 0px -65% 0px',threshold:0});
+      pairs.forEach(function(p){io.observe(p.el)});
+    }
   }
 })();

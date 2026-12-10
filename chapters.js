@@ -24,23 +24,23 @@
   if(notes){
     var items=[
       ['Reply to Harlow Foods about the Thursday order','d','fe'],
-      ['Send Mrs Naidoo the revised invoice','d','buffalo'],
+      ['Send Dr Naidoo the new price list','d','fe'],
       ['Call back the 082 number from this morning','d','leopard'],
-      ['Follow up Lerato M. after Tuesday’s site visit','d','fe'],
-      ['Post something on Instagram, it has been 3 weeks','d','rhino'],
-      ['Chase R12,400.00 from Botha & Sons, 47 days','d','buffalo'],
-      ['Book the van in for its service','d','fe'],
+      ['Follow up Lerato M. after Tuesday’s visit','d','fe'],
+      ['Post about the new range, it has been 3 weeks','d','rhino'],
+      ['Quote Cobalt for their monthly reorder','d','fe'],
+      ['Plan tomorrow’s calls for the reps','d','fe'],
       ['Move Thursday 09:00 with Thabo','d','fe'],
-      ['Write the quote for the Bryanston job','w','fe'],
+      ['Write the quote for Harlow’s depot order','w','fe'],
       ['Answer the 4 website enquiries','d','leopard'],
-      ['Thank the Fourie family for the review','d','rhino'],
-      ['Find 10 property managers to email','d','lion'],
-      ['Update the price list, copper went up','w','fe'],
+      ['Thank Fourie Medical for the order','d','fe'],
+      ['Find 10 new pharmacies in my area','d','lion'],
+      ['Tell the reps 3 lines are out of stock','w','fe'],
       ['Confirm Friday’s bookings','d','leopard'],
-      ['Tell Thabo where he is tomorrow','d','fe'],
-      ['Answer the burst geyser question on Facebook','d','rhino'],
+      ['Send Thabo his notes from the Harlow visit','d','fe'],
+      ['Answer the stock question from Dunmore','d','fe'],
       ['Remember what Priya said about deliveries','f','fe'],
-      ['Send the safety file to the body corporate','d','fe'],
+      ['Send the product sheet to the buyer','d','fe'],
       ['Remember Lerato’s daughter is Naledi','f','fe'],
       ['Sleep','y','']
     ];
@@ -76,13 +76,13 @@
   var ov=$('#overnight'),feed=ov&&$('.st-feed',ov),rail=ov&&$('.st-rail',ov);
   if(feed&&rail){
     var evs=[
-      [1384,'leopard','Answered a website enquiry about a leaking geyser. Held Friday 08:00.'],
+      [1384,'leopard','Sorted a website enquiry and drafted the reply. It waits for you.'],
       [1420,'fe','Filed tonight’s voice notes into the brain. 6 new facts.'],
-      [1515,'lion','Found 12 property managers in Sandton with 10 or more buildings.'],
+      [1515,'lion','Found 12 pharmacy groups in Sandton with 5 or more stores.'],
       [1590,'lion','Wrote 5 first emails in your voice. They wait for you.'],
       [1680,'rhino','Drafted Thursday’s post, two ways.'],
-      [1770,'buffalo','Saw Botha & Sons is 47 days late. Drafted a kind reminder.'],
-      [1845,'fe','Wrote your morning brief.'],
+      [1770,'fe','Drafted a reorder quote for Cobalt from last month’s order.'],
+      [1845,'fe','Wrote tomorrow’s call plan and the follow-up after each visit.'],
       [1890,'fe','Good morning, Sam. 9 things wait for one tap each.']
     ];
     var hm=function(m){m=Math.round(m)%1440;var h=Math.floor(m/60),mi=m%60;return(h<10?'0':'')+h+':'+(mi<10?'0':'')+mi};
@@ -112,6 +112,23 @@
   }
   /* A chip in "What eats your week?" can open the AI employee who does that job */
   $$('[data-st-tab]').forEach(function(a){a.addEventListener('click',function(){var id=a.getAttribute('data-st-tab');tabs.forEach(function(t,i){if(t.id===id)sel(i,false)})})});
+
+  /* Interactive micro-demos inside #hires (Approve / Edit / Decline -> confirmation + Undo) */
+  $$('#hires [data-demo-group]').forEach(function(bar){
+    var orig=bar.innerHTML;
+    function bind(){
+      $$('button[data-demo-act]',bar).forEach(function(btn){
+        btn.addEventListener('click',function(){
+          var msg=btn.getAttribute('data-demo-msg')||'Done.';
+          var ok=btn.getAttribute('data-demo-act')==='approve';
+          bar.innerHTML='<span class="st-demo-ok" style="'+(ok?'':'color:var(--muted)')+'">'+(ok?'✓ ':'')+msg+'</span><button type="button" class="st-demo-undo">Undo</button>';
+          var u=bar.querySelector('.st-demo-undo');
+          if(u)u.addEventListener('click',function(){bar.innerHTML=orig;bind()});
+        });
+      });
+    }
+    bind();
+  });
 
   if(!ticks.length)return;
   var queued=false;

@@ -150,14 +150,18 @@
 .st-work{background:var(--card2);border-radius:16px;padding:16px 18px;font-size:15px}
 .st-work .m{display:grid;grid-template-columns:70px minmax(0,1fr);gap:4px 10px;color:var(--muted);padding-bottom:10px;border-bottom:1px solid var(--line2)}
 .st-work .m b{color:var(--fg);font-weight:500}
-.st-work p{margin:10px 0 0;line-height:1.5;color:rgba(255,255,255,.9)}
+.st-work p{margin:10px 0 0;line-height:1.5;color:var(--fg)}
 .st-work .why{margin-top:12px;font-size:13px;color:var(--muted)}
-.st-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.st-btns span{border-radius:10px;padding:9px 16px;font-weight:600;font-size:14px;background:#3A3A3C}
-.st-btns .pri{background:var(--accent);color:#fff}
+.st-btns{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.st-btns span,.st-btns button,.st-btns a{border:0;border-radius:8px;padding:9px 15px;font:600 14px/1.15 var(--sans);background:var(--line2);color:var(--fg);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.st-btns button,.st-btns a{cursor:pointer;transition:transform .16s var(--st-ease),opacity .16s ease,background-color .16s ease}
+.st-btns button:active,.st-btns a:active{transform:scale(.97)}
+.st-btns .pri{background:var(--prim-bg,#fff);color:var(--prim-fg,#000)}
+.st-btns .st-demo-ok{color:var(--ok);font:600 14px/1.3 var(--sans);background:transparent;padding:6px 0}
+.st-btns .st-demo-undo{background:transparent;color:var(--accent);padding:6px 8px;font-weight:600;margin-left:auto}
 .st-msgs{display:grid;gap:8px}
 .st-msgs .st-bub{font-size:15px}
-.st-msgs .c{background:#3A3A3C;border-bottom-left-radius:6px}
+.st-msgs .c{background:var(--line2);color:var(--fg);border-bottom-left-radius:6px}
 .st-msgs .r{justify-self:end;background:var(--st-leopard);color:#fff;border-bottom-right-radius:6px}
 .st-msgs .tm{font-size:12px;color:var(--muted2);text-align:center;margin:0}
 .st-wait{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--warn);font-weight:600}
@@ -286,3 +290,21 @@
   .st-how,.st-overnight{height:auto}
   .st-pin{position:static;height:auto;padding-block:96px}
 }
+
+/* Two plans (7 Dec 2026): Personal and Teams side by side, one Monthly/Yearly switch above both. */
+.st-bill{display:inline-flex;margin:28px auto 0}
+.st-deal-pill{display:inline-flex;align-items:center;gap:8px;margin:24px auto 0;padding:7px 14px;border-radius:999px;background:rgba(48,209,88,.14);color:var(--ok);font:600 13.5px/1.3 var(--sans)}
+.st-deal-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.st-stepper{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border-radius:10px;padding:3px}
+.st-stepper button{width:30px;height:30px;border:0;border-radius:7px;background:var(--card);color:var(--fg);font:600 16px/1 var(--sans);cursor:pointer;display:grid;place-items:center}
+.st-stepper button:disabled{opacity:.35;cursor:default}
+.st-stepper output{min-width:26px;text-align:center;font:600 15px/1 var(--sans);font-variant-numeric:tabular-nums}
+.st-step-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.st-step-row.sub-row{margin-top:12px;padding-top:12px;border-top-style:solid}
+.st-step-row label{font-size:15px;font-weight:500;color:var(--fg)}
+.st-step-row small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.st-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1040px;margin:24px auto 0;align-items:stretch}
+.st-plans .st-pcard{margin:0;max-width:none;display:flex;flex-direction:column}
+.st-plans .st-pcard ul{flex:1;align-content:start}
+.st-pcard-personal .st-amt-note{min-height:0}
+@media (max-width:860px){.st-plans{grid-template-columns:minmax(0,1fr);max-width:560px}}

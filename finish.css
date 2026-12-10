@@ -1,26 +1,30 @@
-/* Finishing pass, 30 Nov 2026, from the jury review (Awwwards-style critic) and the awwwards fixes.
-   Loaded last on every page, so each rule here wins over the older sheets without touching them.
-   What it does: AA contrast on the blue button, a real hover on every main target, a skip link, nav tap
-   targets and the current page, underlined inline links, the 23:40 tally and the comparison table on phones,
-   the drawn app screens' quietest text, the 404 page, and the footer word sized to the grid. */
+/* Finishing pass + unified Dark/Light theme tokens (BRAND.md).
+   Loaded last on every page so tokens, primary buttons, light mode, security matrix, and mobile polish apply cleanly. */
 
-/* Blue button. White words on #0091ff are 3.2:1, under AA (4.5:1). The button fill takes Apple's button blue
-   (#0071e3, 4.6:1); links, eyebrow dots, the progress line and focus rings keep Ferdinand blue. */
-.btn:not(.x-ghost):not(.lt):not(.dl-nav){background:#0071e3!important;border-color:#0071e3!important}
-.btn{transition:transform .2s var(--spring),background-color .2s var(--ease),border-color .2s var(--ease)!important}
+:root{
+  color-scheme:dark light;
+  --prim-bg:#ffffff;
+  --prim-fg:#000000;
+  --prim-hover:#e5e5ea;
+}
 
-/* Hover: every main target answers the pointer. Buttons rise 1px and their fill shifts (no dimming); text links
-   slide their chevron; nav links get a soft pill; the elephant tips his head. */
+/* Primary button matches BRAND.md §6: white fill with black ink on dark, black fill with white ink on light. */
+.btn:not(.x-ghost):not(.lt):not(.dl-nav){background:var(--prim-bg)!important;color:var(--prim-fg)!important;border:0!important}
+.btn.x-ghost,.btn.lt,.btn.dl-nav{background:var(--card2)!important;color:var(--fg)!important;border:0!important}
+.btn{transition:transform .2s var(--spring),background-color .2s var(--ease),opacity .2s var(--ease)!important}
+.p-go{min-height:46px}
+
+/* Hover & active states */
 @media (hover:hover){
   .btn:hover{opacity:1!important;transform:translateY(-1px)!important}
-  .btn:not(.x-ghost):not(.lt):not(.dl-nav):hover{background:#005fc4!important;border-color:#005fc4!important}
-  .btn.x-ghost:hover,.btn.lt:hover,.btn.dl-nav:hover{background:var(--card2)!important}
+  .btn:not(.x-ghost):not(.lt):not(.dl-nav):hover{background:var(--prim-hover)!important}
+  .btn.x-ghost:hover,.btn.lt:hover,.btn.dl-nav:hover{filter:brightness(1.12)}
   .btn:active{transform:scale(.97)!important}
   .go-link:hover,.links a:not(.btn):hover{text-decoration:none}
   .go-link:hover::after,.links a:not(.btn):hover::after{transform:translateX(4px)}
-  .nav .menu a:hover{color:var(--fg);background:rgba(255,255,255,.08)}
+  .nav .menu a:hover{color:var(--fg);background:var(--glass)}
   .nav .brand:hover svg{transform:rotate(-10deg) scale(1.08)}
-  .x-bill button:not([aria-pressed="true"]):hover{color:var(--fg);background:rgba(255,255,255,.07)}
+  .x-bill button:not([aria-pressed="true"]):hover{color:var(--fg);background:var(--glass)}
   .ha-replay:hover{text-decoration:none;background:rgba(0,145,255,.14)}
   .ft-cols a:hover{transform:translateX(3px)}
 }
@@ -29,54 +33,120 @@
 .ha-replay{padding:6px 10px!important;margin-left:-10px;transition:background-color .2s var(--ease)}
 .ft-cols a{transition:color .2s var(--ease),transform .25s var(--spring)}
 
-/* Nav: each link is a 34px tap target, and the page you are on reads in white. */
-.nav .menu{gap:2px!important}
-.nav .menu a{padding:7px 10px;border-radius:var(--r);transition:color .2s var(--ease),background-color .2s var(--ease)}
-.nav .menu a[aria-current="page"],.nav-sheet a[aria-current="page"]{color:var(--fg)}
+/* Nav: 34px tap targets, clean active pill for current page or scroll-spy section */
+.nav .menu{gap:4px!important}
+.nav .menu a{padding:7px 11px;border-radius:var(--r);transition:color .2s var(--ease),background-color .2s var(--ease)}
+.nav .menu a[aria-current="page"],.nav .menu a.is-active{color:var(--fg);background:var(--card2);font-weight:600}
+.nav-sheet a[aria-current="page"]{color:var(--accent);font-weight:600}
 
-/* Skip link: the first stop for a keyboard, out of sight until focused. */
-.skip{position:fixed;left:12px;top:-64px;z-index:1000;padding:10px 16px;border-radius:var(--r);background:#fff;color:#000;font:600 15px/1.2 var(--sans);text-decoration:none;transition:top .2s var(--ease)}
+/* Skip link */
+.skip{position:fixed;left:12px;top:-64px;z-index:1000;padding:10px 16px;border-radius:var(--r);background:var(--prim-bg);color:var(--prim-fg);font:600 15px/1.2 var(--sans);text-decoration:none;transition:top .2s var(--ease)}
 .skip:focus{top:12px}
 
-/* Inline links inside a sentence keep an underline at rest, so they don't rely on colour alone. */
+/* Inline links inside sentences keep an underline at rest */
 .x-assess-or a,.st-setup-fine a{text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px}
 
 @media (prefers-reduced-motion:reduce){
   .btn,.go-link::after,.links a::after,.nav .brand svg,.ft-cols a{transition:none!important}
 }
 
-/* The drawn app screens: their quietest grey text reaches 4.5:1. */
+/* Drawn app screens quiet text */
 .nfa .f-s-search kbd,.nfa .f-cs{color:var(--label-2)}
 
-/* Footer word: as wide as the grid above it. */
+/* Footer word */
 .ft-word{font-size:clamp(76px,17.6vw,258px)}
 
-/* The supplier portal's small headings in the bot screen are labels, not h6. */
+/* Bot screen label headings */
 .td-p .td-ph{font-size:16px;font-weight:600;margin:0 0 10px}
 .pg .td-ph{font-size:1.45em;margin:.2em 0 .6em;font-weight:600;color:#1d1d1f}
 .wshead h3.ws-t{margin:0;font-size:18px;line-height:1.3;letter-spacing:-.01em!important;font-weight:600!important;display:flex;align-items:center;gap:10px}
 .sl .td-ph{font-size:23px;line-height:1.08;margin:auto 0 8px;letter-spacing:-.02em;font-weight:700}
 
+/* Security page scannable Data / Where / Control matrix */
+.sec-matrix{margin:34px auto 0;max-width:860px;background:var(--card);border-radius:var(--r-xl,14px);overflow:hidden;text-align:left}
+.sec-m-row{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:12px;padding:14px 20px;align-items:center;font-size:15px}
+.sec-m-row+.sec-m-row{border-top:1px solid var(--line)}
+.sec-m-row.sec-m-head{background:var(--card2);font-size:13px;font-weight:600;color:var(--muted)}
+.sec-m-row b{font-weight:600;color:var(--fg)}
+.sec-m-row span{color:var(--muted)}
+.sec-m-row .sec-ok{color:var(--ok);font-weight:600}
+.sec-m-row .sec-blue{color:var(--accent);font-weight:600}
+@media (max-width:640px){.sec-m-row{grid-template-columns:1fr;gap:4px;padding:14px 16px}.sec-m-row.sec-m-head{display:none}}
+
+/* Download page: mobile product preview + calm OS security-check disclosures */
+.dl-mobile-shot{display:none;margin:28px auto 0;max-width:520px;background:var(--card);border-radius:var(--r-xl,14px);padding:14px;gap:12px;align-items:center}
+.dl-mobile-shot .dl-ms-desk{flex:1 1 60%;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.dl-mobile-shot .dl-ms-desk img{width:100%;height:auto;display:block}
+.dl-mobile-shot .dl-ms-phone{flex:0 0 92px;border-radius:14px;overflow:hidden;border:2px solid var(--line2);background:#000}
+.dl-mobile-shot .dl-ms-phone img{width:100%;height:auto;display:block}
+@media (max-width:700px){.dl-mobile-shot{display:flex}}
+.dl-check{margin-top:12px;background:var(--card);border-radius:var(--r-xl,14px);padding:14px 18px;text-align:left}
+.dl-check summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14.5px;font-weight:600;color:var(--fg)}
+.dl-check summary::-webkit-details-marker{display:none}
+.dl-check summary::after{content:"";width:8px;height:8px;border-right:1.8px solid var(--muted);border-bottom:1.8px solid var(--muted);transform:rotate(45deg);transition:transform .2s var(--ease);flex:none}
+.dl-check[open] summary::after{transform:rotate(-135deg)}
+.dl-check p{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+
+/* 404 quick recovery links */
+.nf-quick{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.nf-quick a{padding:8px 14px;border-radius:999px;background:var(--card);color:var(--fg);text-decoration:none;font-size:14px;font-weight:500}
+.nf-quick a:hover{background:var(--card2)}
+
 /* Phones */
 @media (max-width:900px){
-  /* 23:40: the tally rides at the bottom of the screen while the list scrolls, then settles under the list,
-     so it never sits on top of "By 07:30 it is a few taps." */
   .st-counter{order:1;top:auto!important;bottom:calc(12px + env(safe-area-inset-bottom,0px));background:rgba(28,28,30,.88)!important;-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6)}
 }
 @media (max-width:700px){
-  /* Comparison: each row is the question across the top, then Ferdinand and most tools side by side. */
   .cmpwrap{overflow:visible}
   table.cmp,.cmp thead,.cmp tbody{display:block}
   .cmp tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .cmp thead th:first-child{display:none}
   .cmp th,.cmp td{width:auto!important}
   .cmp tbody td:first-child{grid-column:1/-1;padding-bottom:2px;border-bottom:0!important}
-  /* Nav and footer links reach 24px on a phone. */
   .ft-cols a{padding:8px 0}
 }
 
-/* 404: the site's own page, centred in the first screen. */
+/* 404 centred layout */
 .nf{min-height:calc(100svh - 64px);display:grid;align-items:center;padding-block:80px!important}
 .nf h1{font-size:clamp(40px,7vw,88px);line-height:1.02;margin:10px 0 0}
 .nf .sub{margin:18px auto 0}
-.nf .links{justify-content:center;margin-top:30px;display:flex;flex-wrap:wrap}
+.nf .ctas,.nf .links{justify-content:center;margin-top:30px;display:flex;flex-wrap:wrap}
+
+/* True Light Mode parity (BRAND.md §4): #F2F2F7 canvas, #FFFFFF cards, #E5E5EA controls, #000000 ink, #0068D6 blue */
+@media (prefers-color-scheme:light){
+  :root{
+    --bg:#f2f2f7; --band:#f2f2f7; --card:#ffffff; --card2:#e5e5ea; --glass:rgba(0,0,0,.05);
+    --fg:#000000; --muted:rgba(60,60,67,.66); --muted2:rgba(60,60,67,.48);
+    --line:rgba(60,60,67,.16); --line2:rgba(60,60,67,.26);
+    --accent:#0068d6; --accent2:#0068d6; --glow:rgba(0,104,214,.16);
+    --ok:#248a3d; --warn:#c45500;
+    --prim-bg:#000000; --prim-fg:#ffffff; --prim-hover:#1c1c1e;
+  }
+  .band{border-top-color:rgba(60,60,67,.12)!important}
+  .band.grey{background:#e9e9ef!important}
+  .band.glow{background:radial-gradient(70% 45% at 50% 0%,rgba(0,104,214,.10),transparent 70%),var(--bg)!important}
+  .band.glow2{background:radial-gradient(60% 38% at 50% 0%,rgba(0,104,214,.07),transparent 70%),var(--bg)!important}
+  .nav{background:rgba(242,242,247,.84)!important;border-bottom:.5px solid var(--line)!important}
+  .nav-sheet{background:#ffffff!important}
+  .ft-word{background:linear-gradient(180deg,rgba(0,0,0,.82) 8%,rgba(0,0,0,0) 96%);-webkit-background-clip:text;background-clip:text}
+  .st-track span{color:var(--fg)!important}
+  .st-ev.fin{background:#1c1c1e!important;color:#fff!important}
+  .st-ev.fin .h{color:rgba(235,235,245,.68)!important}
+  .st-opt .img.a{color:#fff}
+  .fs-win{background:var(--card)!important;border-color:var(--line)!important;box-shadow:0 20px 50px -30px rgba(0,0,0,.18)!important}
+  .fs-win-top,.fs-pick,.fs-log .r,.fs-bbar,.fs-fact-card,.fs-learns li,.fs-get,.fs-who>div,.fs-steps3 li,.fs-kinds>div{background:var(--card)!important;border-color:var(--line)!important;color:var(--fg)!important}
+  .fs-mnames span,.fs-kinds .rls span{background:var(--card2)!important;color:var(--fg)!important;border-color:transparent!important}
+  .fs-bbar{background:var(--card2)!important}
+  .fs-pick{background:var(--card2)!important}
+  /* Keep index.html's signature WebGL dark hero stage intact in light mode so rising phones, grain, chips & fade stay crisp */
+  main>section#top{
+    --bg:#000; --card:#1c1c1e; --card2:#2c2c2e; --fg:#f5f5f7; --muted:rgba(235,235,245,.66); --muted2:rgba(235,235,245,.5);
+    --accent:#0091ff; --accent2:#0091ff; --prim-bg:#ffffff; --prim-fg:#000000; --prim-hover:#e5e5ea;
+    background:#000!important; color:#f5f5f7!important;
+  }
+  main>section#top h1,main>section#top .sub,main>section#top .hero-note,main>section#top .hs-note{color:var(--fg)!important;-webkit-text-fill-color:var(--fg)!important}
+  main>section#top .sub,main>section#top .hero-note,main>section#top .hs-note{color:var(--muted)!important;-webkit-text-fill-color:var(--muted)!important}
+  @media (max-width:900px){
+    .st-counter{background:rgba(255,255,255,.9)!important}
+  }
+}
