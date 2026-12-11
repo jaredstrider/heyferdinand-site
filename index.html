@@ -57,8 +57,8 @@ h3{margin:0 0 8px;font-size:18px;font-weight:600;letter-spacing:-.015em}
 .nav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--blue),var(--rhino),var(--green));transform-origin:0 50%;transform:scaleX(var(--sp,0));pointer-events:none;will-change:transform}
 .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
 .brand{display:inline-flex;align-items:center;gap:9px;font-size:17px;font-weight:700;letter-spacing:-.02em}
-.brand-mark{width:28px;height:28px;border-radius:8px;background:#fff;color:#000;display:grid;place-items:center;flex:0 0 auto}
-.brand-mark svg{width:20px;height:20px;fill:currentColor}
+.brand-mark{width:28px;height:28px;border-radius:8px;background:#000;color:#fff;border:1px solid rgba(255,255,255,.16);display:grid;place-items:center;flex:0 0 auto}
+.brand-mark svg{width:72%;height:72%;fill:currentColor}
 .nav-links{display:flex;align-items:center;gap:22px;font-size:13.5px;color:var(--fg2)}
 .nav-links a:hover{color:#fff}
 .nav-r{display:flex;align-items:center;gap:10px}
@@ -95,7 +95,7 @@ h3{margin:0 0 8px;font-size:18px;font-weight:600;letter-spacing:-.015em}
 .hero-note{margin:14px auto 0;font-size:13px;color:var(--fg2)}
 .hero-voice{margin:28px auto 0;max-width:640px;position:relative;border-radius:999px;background:rgba(28,28,30,.85);border:1px solid var(--line);padding:10px 18px 10px 12px;display:flex;align-items:center;gap:12px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.45)}
 .hv-wave{position:absolute;inset:0;width:100%;height:100%;opacity:.52;pointer-events:none}
-.hv-mic{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;flex:0 0 auto;position:relative;z-index:1;box-shadow:0 0 18px rgba(10,132,255,.55)}
+.hv-mic{width:30px;height:30px;border-radius:50%;background:#000;border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;flex:0 0 auto;position:relative;z-index:1;box-shadow:0 0 18px rgba(10,132,255,.55)}
 .hv-mic svg{width:16px;height:16px;fill:#fff}
 .hv-text{position:relative;z-index:1;font-size:13px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left;flex:1}
 .hv-text span{color:var(--fg2);margin-right:6px;font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em}
@@ -201,12 +201,12 @@ h3{margin:0 0 8px;font-size:18px;font-weight:600;letter-spacing:-.015em}
 @keyframes hubpulse{0%{box-shadow:0 0 0 0 rgba(10,132,255,.55)}100%{box-shadow:0 0 0 26px rgba(10,132,255,0)}}
 .cg-wires{width:100%;height:42px;display:block;overflow:visible}
 .cg-path{fill:none;stroke:rgba(255,255,255,.12);stroke-width:1.6}
-.cg-beam{fill:none;stroke:var(--blue2);stroke-width:2.2;stroke-dasharray:6 180;stroke-dashoffset:186;opacity:0}
-.cg-stage.firing .cg-beam{opacity:1;animation:cgbeam 1.25s var(--ease) forwards}
+.cg-beam{fill:none;stroke:var(--blue2);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:14 120;stroke-dashoffset:14;opacity:0}
+.cg-stage.firing .cg-beam{animation:cgbeam 1.15s var(--ease) forwards}
 .cg-stage.firing .cg-beam.b2{animation-delay:.18s;stroke:var(--green)}
 .cg-stage.firing .cg-beam.b3{animation-delay:.36s;stroke:var(--amber)}
 .cg-stage.firing .cg-beam.b4{animation-delay:.54s;stroke:var(--purple)}
-@keyframes cgbeam{0%{stroke-dashoffset:186;opacity:0}15%{opacity:1}100%{stroke-dashoffset:0;opacity:.85}}
+@keyframes cgbeam{0%{stroke-dashoffset:14;opacity:0}12%{opacity:1}82%{opacity:.9}100%{stroke-dashoffset:-100;opacity:0}}
 .cg-nodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
 .cg-node{background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:13px;transition:border-color .35s,transform .35s var(--ease),box-shadow .35s}
 .cg-node.lit{border-color:rgba(64,156,255,.5);transform:translateY(-2px);box-shadow:0 10px 28px rgba(10,132,255,.14)}
@@ -429,13 +429,68 @@ h3{margin:0 0 8px;font-size:18px;font-weight:600;letter-spacing:-.015em}
 .stepper button:disabled{opacity:.35;cursor:default}
 .stepper output{min-width:22px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
 input[type=range]{width:100%;accent-color:var(--blue)}
-.addons-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.acard{background:var(--card);border:1px solid var(--line2);border-radius:16px;padding:15px;cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:border-color .16s,background .16s}
-.acard.on{border-color:var(--blue);background:rgba(10,132,255,.12)}
-.acard-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.atoggle{width:22px;height:22px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:700}
-.acard.on .atoggle{background:var(--blue);border-color:var(--blue);color:#fff}
-.atotal{margin-top:14px;padding:14px 18px;border-radius:14px;background:#111114;border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mods-wrap{margin-top:34px;text-align:left}
+.mods-hdr{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.mods-title-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.mods-title-row h3{margin:0;font-size:22px;letter-spacing:-.025em}
+.mods-rate-pill{font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--fg2)}
+.mods-presets{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mpreset{font-family:inherit;font-size:12.5px;font-weight:600;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--fg);cursor:pointer;transition:all .18s var(--ease)}
+.mpreset:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.24)}
+.mpreset.active{background:rgba(10,132,255,.18);border-color:rgba(64,156,255,.55);color:#fff}
+.addons-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.acard{--mc:#0a84ff;--mbg:rgba(10,132,255,.14);background:linear-gradient(160deg,rgba(255,255,255,.028),var(--card) 56%);border:1px solid var(--line2);border-radius:20px;padding:18px;cursor:pointer;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:border-color .22s var(--ease),background .22s var(--ease),transform .22s var(--ease),box-shadow .22s var(--ease)}
+.acard::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(240px circle at 0% 0%,var(--mbg),transparent 66%);opacity:.42;transition:opacity .25s}
+.acard:hover{border-color:rgba(255,255,255,.22);transform:translateY(-2px)}
+.acard:hover::after{opacity:.85}
+.acard.on{border-color:var(--mc);background:linear-gradient(160deg,var(--mbg),#121216 68%);box-shadow:0 12px 30px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12)}
+.acard.on::after{opacity:1}
+.acard-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;position:relative;z-index:1}
+.acard-ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--mbg);border:1px solid rgba(255,255,255,.1);color:var(--mc);flex:none;transition:transform .2s var(--ease),box-shadow .2s}
+.acard.on .acard-ico{box-shadow:0 0 18px var(--mbg);transform:scale(1.04)}
+.acard-ico svg{width:20px;height:20px;fill:currentColor}
+.acard-ico.stroke svg{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.atoggle{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:12px;font-weight:600;color:var(--fg2);transition:all .18s var(--ease);white-space:nowrap}
+.acard:hover .atoggle{border-color:rgba(255,255,255,.28);color:#fff}
+.acard.on .atoggle{background:var(--mc);border-color:var(--mc);color:var(--mt,#000);box-shadow:0 0 16px var(--mbg)}
+.acard-body{display:flex;flex-direction:column;gap:5px;position:relative;z-index:1}
+.acard-body b{font-size:16px;letter-spacing:-.015em;line-height:1.25}
+.acard-body p{margin:0;font-size:13.5px;color:var(--fg2);line-height:1.48}
+.acard-foot{margin-top:auto;padding-top:11px;border-top:1px solid rgba(255,255,255,.07);display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;position:relative;z-index:1}
+.acard-tag{color:var(--fg2);font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.acard-dot{width:6px;height:6px;border-radius:50%;background:var(--mc);opacity:.75;flex:none}
+.acard.on .acard-dot{opacity:1;box-shadow:0 0 8px var(--mc)}
+.acard-price{font-weight:600;color:var(--fg);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hub-card{background:linear-gradient(155deg,rgba(10,132,255,.12),rgba(48,209,88,.06) 55%,#121215);border:1px solid rgba(64,156,255,.32);border-radius:20px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;position:relative;overflow:hidden}
+.hub-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.hub-card-top b{font-size:14.5px;letter-spacing:-.01em}
+.hub-count{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(10,132,255,.16);border:1px solid rgba(64,156,255,.32);color:var(--blue2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hub-count.full{background:rgba(48,209,88,.16);border-color:rgba(48,209,88,.4);color:#b9f6ca}
+.hub-svg{width:100%;height:118px;display:block;overflow:visible}
+.hub-spoke{fill:none;stroke:rgba(255,255,255,.15);stroke-width:1.6;stroke-dasharray:4 4;transition:stroke .28s,stroke-width .28s}
+.hub-spoke.on{stroke-width:2.2;animation:dashflow 1.4s linear infinite}
+.hub-node-bg{fill:#141418;stroke:rgba(255,255,255,.18);stroke-width:1.2;transition:all .25s}
+.hub-node-lbl{font-size:9.5px;font-weight:600;fill:var(--fg2);text-anchor:middle;transition:fill .25s}
+.hub-node.on .hub-node-lbl{fill:#fff}
+.hub-btn{width:100%;font-family:inherit;font-size:13px;font-weight:600;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;cursor:pointer;transition:all .18s var(--ease)}
+.hub-btn:hover{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.3)}
+.hub-btn.full{background:rgba(48,209,88,.16);border-color:rgba(48,209,88,.45);color:#b9f6ca}
+.atotal{margin-top:14px;padding:18px 20px;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.04),#111114);border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.atotal-left{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1 1 320px}
+.atotal-sum{font-size:15px;font-weight:600;color:var(--fg)}
+.atotal-chips{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.achip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(255,255,255,.06);border:1px solid var(--line2);color:var(--fg)}
+.achip-dot{width:7px;height:7px;border-radius:50%;flex:none}
+.achip-empty{font-size:12.5px;color:var(--fg2)}
+.atotal-right{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.atotal-num{text-align:right}
+.atotal-num b{display:block;font-size:22px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15}
+.atotal-num small{display:block;font-size:12px;color:var(--fg2);margin-top:2px}
+.sprint-box{margin-top:14px;padding:18px 20px;border-radius:18px;background:linear-gradient(135deg,rgba(10,132,255,.08),var(--card) 55%);border:1px solid rgba(64,156,255,.26);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;text-align:left}
+.sprint-meta{display:flex;flex-direction:column;gap:5px;max-width:540px}
+.sprint-ctrl{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.sprint-price{text-align:right;font-variant-numeric:tabular-nums}
+.sprint-waive{display:inline-block;margin-top:3px;font-size:12px;font-weight:600;color:#b9f6ca}
 
 /* SECTION 12: Restored Closing Privacy Lock + FAQ */
 .lock-stage{margin:0 auto 24px;display:inline-flex;flex-direction:column;align-items:center;gap:10px}
@@ -482,6 +537,7 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
   .nav-links{display:none}
   .nav-more{display:block}
 }
+@media(max-width:980px){.addons-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){
   .band{padding:64px 0}
   .hero{padding:44px 0 64px}
@@ -493,9 +549,11 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
   .shield-top{grid-template-columns:1fr}
   .hero-voice{border-radius:18px;flex-wrap:wrap}
   .hv-text{white-space:normal}
+  .atotal-right{width:100%;justify-content:space-between}
+  .atotal-num,.sprint-price{text-align:left}
 }
 @media(prefers-reduced-motion:reduce){
-  .mtrack,.dash-flow{animation:none!important}
+  .mtrack,.dash-flow,.hub-spoke.on{animation:none!important}
   .mf-w,.vq-w{opacity:1!important}
   .ov-r,.ov-drawer,.ov-e{opacity:1!important;transform:none!important}
   .lock-shackle{transform:translateY(0)!important;stroke:var(--green)}
@@ -766,7 +824,6 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
       <div class="cgraph-card spot">
         <div class="cg-top">
           <div><b>Closed-loop Company Graph</b><small style="display:block;font-size:12px;color:var(--fg2)">One signal fans out across every team automatically</small></div>
-          <button class="fbtn quiet" type="button" id="cg-replay">Replay 12s cascade ↻</button>
         </div>
         <div class="cg-stage" id="cg-stage">
           <div class="cg-hub" id="cg-hub">
@@ -778,10 +835,10 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
             <path class="cg-path" d="M250 2 C250 24, 195 16, 195 42"/>
             <path class="cg-path" d="M250 2 C250 24, 305 16, 305 42"/>
             <path class="cg-path" d="M250 2 C250 24, 410 14, 410 42"/>
-            <path class="cg-beam b1" d="M250 2 C250 24, 90 14, 90 42"/>
-            <path class="cg-beam b2" d="M250 2 C250 24, 195 16, 195 42"/>
-            <path class="cg-beam b3" d="M250 2 C250 24, 305 16, 305 42"/>
-            <path class="cg-beam b4" d="M250 2 C250 24, 410 14, 410 42"/>
+            <path class="cg-beam b1" pathLength="100" d="M250 2 C250 24, 90 14, 90 42"/>
+            <path class="cg-beam b2" pathLength="100" d="M250 2 C250 24, 195 16, 195 42"/>
+            <path class="cg-beam b3" pathLength="100" d="M250 2 C250 24, 305 16, 305 42"/>
+            <path class="cg-beam b4" pathLength="100" d="M250 2 C250 24, 410 14, 410 42"/>
           </svg>
           <div class="cg-nodes">
             <div class="cg-node" data-cgn="0">
@@ -953,7 +1010,7 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
           <span><b>Salesperson &amp; Outbound</b><small>Pre-visit whispers, quotes, leads</small></span>
         </button>
         <button class="etab" type="button" role="tab" id="t-mgr" aria-controls="p-mgr" aria-selected="false">
-          <span class="fav" style="background:var(--blue)"><svg><use href="#fe"/></svg></span>
+          <span class="fav" style="background:#000;color:#fff;border:1px solid rgba(255,255,255,.16)"><svg><use href="#fe"/></svg></span>
           <span><b>Sales Manager</b><small>Live target alerts, zero GPS tracking</small></span>
         </button>
         <button class="etab" type="button" role="tab" id="t-fin" aria-controls="p-fin" aria-selected="false">
@@ -1084,7 +1141,7 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
       <div class="epanel" role="tabpanel" id="p-mgr" aria-labelledby="t-mgr" hidden>
         <div class="ep-head">
           <div class="ep-who">
-            <span class="fav" style="background:var(--blue)"><svg><use href="#fe"/></svg></span>
+            <span class="fav" style="background:#000;color:#fff;border:1px solid rgba(255,255,255,.16)"><svg><use href="#fe"/></svg></span>
             <div><b>Sales Manager: 07:00 Mission Control</b><small>Predictive revenue alerts with zero GPS tracking</small></div>
           </div>
           <span class="stag warn">R340k at risk</span>
@@ -1323,7 +1380,7 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
     <p class="eye" data-rise>Simple, scalable pricing</p>
     <h2 data-rise>Start with your team. Expand across your whole company.</h2>
     <p class="sub" data-rise>Company AI brain included on every Business seat. Add connected department modules as you automate more of your operation.</p>
-    <div class="deal-pill">Yearly deal · 12 months, first month free &amp; R0 set-up fee</div>
+    <div class="deal-pill">Yearly deal · 12 months, first month free &amp; R0 Capture Sprint</div>
 
     <div class="plans" data-rise>
       <div class="pcard spot tilt">
@@ -1368,13 +1425,62 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
       </div>
     </div>
 
-    <div style="margin-top:28px;text-align:left" data-rise>
-      <h3 style="font-size:20px;margin-bottom:4px">Connected department modules <span style="color:var(--fg2);font-weight:500;font-size:15px">(<span data-zar="5000">R5,000</span>/mo each for the whole company, not per seat)</span></h3>
-      <p style="margin:0 0 12px;font-size:14px;color:var(--fg2)">Click to add modules to your monthly estimate. Every module plugs into the same company brain.</p>
+    <div class="mods-wrap" data-rise>
+      <div class="mods-hdr">
+        <div>
+          <div class="mods-title-row">
+            <h3>Connected department modules</h3>
+            <span class="mods-rate-pill"><span data-zar="5000">R5,000</span>/mo each · Whole company, not per seat</span>
+          </div>
+          <p style="margin:0;font-size:14px;color:var(--fg2)">Plug departments straight into your shared Company Brain. Click any module to build your live monthly stack.</p>
+        </div>
+        <div class="mods-presets">
+          <button type="button" class="mpreset" id="mp-dist">Sales + Stock</button>
+          <button type="button" class="mpreset" id="mp-all">Connect all 5</button>
+        </div>
+      </div>
+
       <div class="addons-grid" id="addons-grid"></div>
+
       <div class="atotal">
-        <span id="atotal-summary">Business seats + 0 modules</span>
-        <b id="atotal-price" style="font-size:18px;font-variant-numeric:tabular-nums">R7,194 / month</b>
+        <div class="atotal-left">
+          <span class="atotal-sum" id="atotal-summary">5 people + 0 department modules</span>
+          <div class="atotal-chips" id="atotal-chips"><span class="achip-empty">Core Business seats included · Toggle modules above to plug departments into your brain</span></div>
+        </div>
+        <div class="atotal-right">
+          <div class="atotal-num">
+            <b id="atotal-price">R7,194 / month</b>
+            <small>Seats + company-wide modules</small>
+          </div>
+          <a data-book class="btn btn-sm" href="https://app.heyferdinand.com/book/jared">Book with this stack →</a>
+        </div>
+      </div>
+
+      <div class="sprint-box" id="capture-sprint">
+        <div class="sprint-meta">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+            <b style="font-size:16px">14-Day Capture Sprint</b>
+            <span style="font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(10,132,255,.16);color:var(--blue2)">Scales by captured seats</span>
+          </div>
+          <p style="margin:0;font-size:13.5px;color:var(--fg2);line-height:1.45">
+            <span data-zar="2500">R2,500</span> per captured seat (capped at <span data-zar="35000">R35,000</span> for 14+ seats). Only pay for the people whose workflows we shadow and automate, so a 2-person firm starts at <span data-zar="5000">R5,000</span>. <a class="link-blue" href="setup.html#capture-sprint">See day-by-day plan →</a>
+          </p>
+        </div>
+        <div class="sprint-ctrl">
+          <div style="display:flex;flex-direction:column;gap:4px">
+            <label for="o-cap" style="font-size:12px;color:var(--fg2);font-weight:600">Seats captured</label>
+            <div class="stepper">
+              <button type="button" id="c-dec" aria-label="Fewer captured seats">-</button>
+              <output id="o-cap">5</output>
+              <button type="button" id="c-inc" aria-label="More captured seats">+</button>
+            </div>
+          </div>
+          <div class="sprint-price">
+            <b id="sprint-price" style="font-size:20px;display:block">R12,500 once-off</b>
+            <small id="sprint-note" style="font-size:12.5px;color:var(--fg2);display:block">5 seats × R2,500</small>
+            <span class="sprint-waive">R0 · Waived on annual prepay</span>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -1598,18 +1704,32 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
     if(p2)p2.classList.toggle('on',q>=.9);
     vqWords.forEach(function(w,i){w.classList.toggle('lit',q>=i/vqWords.length*.85)});
   }
-  function fireCascade(){
+  var cgTimers=[],cgActive=false;
+  function clearCg(){
+    cgTimers.forEach(clearTimeout);
+    cgTimers=[];
+  }
+  function resetCascade(){
     if(!cgStage)return;
     cgStage.classList.remove('firing');
     cgHub&&cgHub.classList.remove('pulse');
     cgNodes.forEach(function(n){n.classList.remove('lit')});
+  }
+  function runCascadeLoop(){
+    if(!cgStage||!cgActive)return;
+    clearCg();
+    resetCascade();
     void cgStage.offsetWidth;
     cgStage.classList.add('firing');
     cgHub&&cgHub.classList.add('pulse');
-    cgNodes.forEach(function(n,i){setTimeout(function(){n.classList.add('lit')},220+i*180)});
+    cgNodes.forEach(function(n,i){
+      cgTimers.push(setTimeout(function(){n.classList.add('lit')},240+i*180));
+    });
+    cgTimers.push(setTimeout(function(){
+      resetCascade();
+      cgTimers.push(setTimeout(runCascadeLoop,550));
+    },3600));
   }
-  var cgReplay=$('#cg-replay');
-  if(cgReplay)cgReplay.addEventListener('click',fireCascade);
   var brainEl=$('#brain-stage');
   if(brainEl){
     if(RM){paintRoute(1);cgNodes.forEach(function(n){n.classList.add('lit')})}
@@ -1619,10 +1739,15 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
         var p=cl((H*.85-r.top)/(H*.75));
         paintRoute(p);
       });
-      var cgFired=false;
       new IntersectionObserver(function(es){
-        if(es[0].isIntersecting&&!cgFired){cgFired=true;fireCascade()}
-      },{threshold:.28}).observe(brainEl);
+        var on=es[0].isIntersecting;
+        if(on&&!cgActive){cgActive=true;runCascadeLoop()}
+        else if(!on&&cgActive){cgActive=false;clearCg()}
+      },{threshold:.15}).observe(cgStage||brainEl);
+      document.addEventListener('visibilitychange',function(){
+        if(document.hidden){clearCg()}
+        else if(cgActive){runCascadeLoop()}
+      });
     }
   }
 
@@ -1899,13 +2024,13 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
   }
 
   /* 13. Section 11: Pricing calculator + count-up on entry + multi-currency */
-  var P={cur:'ZAR',f:1,fp:1,seat:1199,mgr:2398,personal:349,addon:5000};
+  var P={cur:'ZAR',f:1,fp:1,seat:1199,mgr:2398,personal:349,addon:5000,sprintSeat:2500,sprintCap:35000};
   var MODULES=[
-    {id:'sales',name:'Sales Outbound & CRM',line:'Finds new accounts, writes first emails, and tracks team pipeline.'},
-    {id:'marketing',name:'Marketing Desk',line:'Field-driven LinkedIn posts, brand-checked brochures, and Google/AI search audits.'},
-    {id:'bots',name:'Hybrid AI Bots',line:'API automation plus cloud computers for supplier, courier, and legacy portals.'},
-    {id:'stock',name:'Stock Sync',line:'Live connection to your warehouse, lots, and consignment system.'},
-    {id:'finance',name:'Finance Continuous Close',line:'Daily remittance splitting, 3-way invoice matching, and context-aware debtors.'}
+    {id:'sales',short:'Sales',name:'Sales Outbound & CRM',line:'Finds new accounts, writes margin-checked quotes and first emails, and tracks team pipeline.',tag:'Pipeline & quotes',color:'#0a84ff',bg:'rgba(10,132,255,.16)',mt:'#fff',sym:'hp-lion',nx:44,ny:26},
+    {id:'marketing',short:'Marketing',name:'Marketing Desk',line:'Field-driven LinkedIn posts, brand-checked brochures, and Google & AI search audits.',tag:'Brand, social & SEO',color:'#bf5af2',bg:'rgba(191,90,242,.16)',mt:'#fff',sym:'hp-rhino',nx:144,ny:18},
+    {id:'bots',short:'AI Bots',name:'Hybrid AI Bots',line:'API automation across 55+ apps plus cloud computers for supplier, courier, and legacy portals.',tag:'24/7 legacy portals',color:'#30d158',bg:'rgba(48,209,88,.16)',mt:'#000',sym:'hp-leopard',nx:244,ny:26},
+    {id:'stock',short:'Stock',name:'Stock & Consignment Sync',line:'Live connection to your warehouse, lot expiry, and hospital or customer consignment bins.',tag:'4s bin & lot check',color:'#32d7ef',bg:'rgba(50,215,239,.15)',mt:'#000',sym:'cube',nx:72,ny:98},
+    {id:'finance',short:'Finance',name:'Finance Continuous Close',line:'Daily remittance splitting, 3-way supplier invoice matching, and dispute-aware debtor chases.',tag:'Daily close & cash',color:'#ff9f0a',bg:'rgba(255,159,10,.16)',mt:'#000',sym:'hp-buffalo',nx:216,ny:98}
   ];
   var picked={};
   function round(v){if(P.cur==='ZAR')return Math.round(v);var st=v>=10000?100:v>=1000?10:1;return Math.round(v/st)*st}
@@ -1914,22 +2039,80 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
   function moneyP(v){return fmt(v*P.fp)}
 
   var grid=$('#addons-grid');
+  function modIcon(m){
+    if(m.sym==='cube'){
+      return '<span class="acard-ico stroke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span>';
+    }
+    return '<span class="acard-ico"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#'+m.sym+'"/></svg></span>';
+  }
   function renderModules(){
     if(!grid)return;
-    grid.innerHTML=MODULES.map(function(m){
+    var activeCount=MODULES.filter(function(m){return !!picked[m.id]}).length;
+    var allOn=activeCount===MODULES.length;
+    var cardsHtml=MODULES.map(function(m){
       var on=!!picked[m.id];
-      return '<div class="acard'+(on?' on':'')+'" data-mod="'+m.id+'" role="button" tabindex="0" aria-pressed="'+on+'">'+
-        '<div class="acard-top"><b>'+m.name+'</b><span class="atoggle">'+(on?'✓':'+')+'</span></div>'+
-        '<p style="margin:0;font-size:13.5px;color:var(--fg2);line-height:1.45">'+m.line+'</p></div>';
+      return '<div class="acard spot'+(on?' on':'')+'" style="--mc:'+m.color+';--mbg:'+m.bg+';--mt:'+m.mt+'" data-mod="'+m.id+'" role="button" tabindex="0" aria-pressed="'+on+'">'+
+        '<div class="acard-top">'+modIcon(m)+'<span class="atoggle">'+(on?'✓ Connected':'+ Add')+'</span></div>'+
+        '<div class="acard-body"><b>'+m.name+'</b><p>'+m.line+'</p></div>'+
+        '<div class="acard-foot"><span class="acard-tag"><span class="acard-dot"></span>'+m.tag+'</span><span class="acard-price">+'+money(P.addon)+'/mo</span></div>'+
+      '</div>';
     }).join('');
+    var spokes=MODULES.map(function(m){
+      var on=!!picked[m.id];
+      return '<line class="hub-spoke'+(on?' on':'')+'" x1="144" y1="62" x2="'+m.nx+'" y2="'+m.ny+'" style="'+(on?'stroke:'+m.color:'')+'"/>';
+    }).join('');
+    var nodes=MODULES.map(function(m){
+      var on=!!picked[m.id];
+      return '<g class="hub-node'+(on?' on':'')+'" transform="translate('+m.nx+','+m.ny+')">'+
+        '<rect class="hub-node-bg" x="-31" y="-11" width="62" height="22" rx="11" style="'+(on?'fill:'+m.bg+';stroke:'+m.color:'')+'"/>'+
+        '<text class="hub-node-lbl" y="3.5">'+m.short+'</text>'+
+      '</g>';
+    }).join('');
+    var hubHtml='<div class="hub-card">'+
+      '<div class="hub-card-top"><b>Shared Company Brain</b><span class="hub-count'+(allOn?' full':'')+'">'+(allOn?'Full OS · 5/5':activeCount+' of 5 plugged in')+'</span></div>'+
+      '<svg class="hub-svg" viewBox="0 0 288 118" aria-hidden="true">'+
+        spokes+nodes+
+        '<g transform="translate(144,62)">'+
+          '<circle r="25" fill="'+(allOn?'rgba(48,209,88,.14)':activeCount?'rgba(10,132,255,.16)':'rgba(255,255,255,.04)')+'"/>'+
+          '<circle r="20" fill="#000" stroke="'+(allOn?'#30d158':'#409cff')+'" stroke-width="1.7"/>'+
+          '<use href="#fe" x="-11" y="-11" width="22" height="22" fill="#fff"/>'+
+        '</g>'+
+      '</svg>'+
+      '<button type="button" class="hub-btn'+(allOn?' full':'')+'" id="hub-toggle">'+(allOn?'All 5 connected · Clear modules':'Connect full Company OS →')+'</button>'+
+    '</div>';
+    grid.innerHTML=cardsHtml+hubHtml;
     $$('.acard',grid).forEach(function(c){
       function tog(){var id=c.dataset.mod;picked[id]=!picked[id];renderModules();calc()}
       c.addEventListener('click',tog);
       c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog()}});
+      c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
     });
+    var ht=$('#hub-toggle');
+    if(ht)ht.addEventListener('click',function(){
+      var next=!allOn;
+      MODULES.forEach(function(m){picked[m.id]=next});
+      renderModules();calc();
+    });
+    var bDist=$('#mp-dist'),bAll=$('#mp-all');
+    var distOn=!!picked.sales&&!!picked.stock&&activeCount===2;
+    if(bDist)bDist.classList.toggle('active',distOn);
+    if(bAll){bAll.classList.toggle('active',allOn);bAll.textContent=allOn?'Clear all 5':'Connect all 5'}
   }
+  var bDist=$('#mp-dist'),bAll=$('#mp-all');
+  if(bDist)bDist.addEventListener('click',function(){
+    var distOn=!!picked.sales&&!!picked.stock&&Object.keys(picked).filter(function(k){return picked[k]}).length===2;
+    MODULES.forEach(function(m){picked[m.id]=!distOn&&(m.id==='sales'||m.id==='stock')});
+    renderModules();calc();
+  });
+  if(bAll)bAll.addEventListener('click',function(){
+    var allOn=MODULES.every(function(m){return !!picked[m.id]});
+    MODULES.forEach(function(m){picked[m.id]=!allOn});
+    renderModules();calc();
+  });
   var team=$('#s-team'),mgr=$('#s-mgr'),mgrWrap=$('#mgr-wrap');
   var pDec=$('#p-dec'),pInc=$('#p-inc'),mDec=$('#m-dec'),mInc=$('#m-inc');
+  var cDec=$('#c-dec'),cInc=$('#c-inc'),oCap=$('#o-cap');
+  var capCustom=false,capSeats=5;
   var lastSeatsCost=5995;
   function calc(){
     $('#amt-p').textContent=moneyP(P.personal);
@@ -1937,12 +2120,19 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
     team.value=String(n);mgrWrap.hidden=n<2;mgr.max=String(n);
     var m=n<2?0:Math.max(0,Math.min(+mgr.value||0,n));
     mgr.value=String(m);
+    if(!capCustom)capSeats=n;
+    capSeats=Math.max(1,Math.min(n,capSeats));
     $('#o-team').textContent=n;$('#o-mgr').textContent=m;
+    if(oCap)oCap.textContent=capSeats;
     pDec.disabled=n<=1;pInc.disabled=n>=50;mDec.disabled=m<=0;mInc.disabled=m>=n;
+    if(cDec)cDec.disabled=capSeats<=1;
+    if(cInc)cInc.disabled=capSeats>=n;
     var seatsCost=P.seat*(n-m)+P.mgr*m;
     lastSeatsCost=seatsCost;
     var modCount=Object.keys(picked).filter(function(k){return picked[k]}).length;
     var total=seatsCost+modCount*P.addon;
+    var rawSprint=capSeats*P.sprintSeat;
+    var sprintCost=Math.min(rawSprint,P.sprintCap);
     $('#plan-name').textContent=n===1?'Business, 1 person':'Business, '+n+' people';
     $('#amt').textContent=money(seatsCost);
     $('#amt-note').textContent=
@@ -1950,12 +2140,21 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
       money(P.seat)+' per seat/mo. Company AI brain included.';
     $('#atotal-summary').textContent=n+(n===1?' person':' people')+' + '+modCount+(modCount===1?' department module':' department modules');
     $('#atotal-price').textContent=money(total)+' / month';
+    var chips=$('#atotal-chips');
+    if(chips){
+      var act=MODULES.filter(function(x){return !!picked[x.id]});
+      chips.innerHTML=act.length?act.map(function(x){return '<span class="achip"><span class="achip-dot" style="background:'+x.color+'"></span>'+x.short+'</span>'}).join(''):'<span class="achip-empty">Core Business seats included · Toggle modules above to plug departments into your brain</span>';
+    }
+    if($('#sprint-price'))$('#sprint-price').textContent=money(sprintCost)+' once-off';
+    if($('#sprint-note'))$('#sprint-note').textContent=rawSprint>P.sprintCap?('Capped at 14+ seats ('+capSeats+' captured)'):(capSeats+(capSeats===1?' seat':' seats')+' × '+money(P.sprintSeat));
   }
   team.addEventListener('input',calc);mgr.addEventListener('input',calc);
   pDec.addEventListener('click',function(){team.value=String(Math.max(1,(+team.value||1)-1));calc()});
   pInc.addEventListener('click',function(){team.value=String(Math.min(50,(+team.value||1)+1));calc()});
   mDec.addEventListener('click',function(){mgr.value=String(Math.max(0,(+mgr.value||0)-1));calc()});
   mInc.addEventListener('click',function(){mgr.value=String(Math.min(+team.value||1,(+mgr.value||0)+1));calc()});
+  if(cDec)cDec.addEventListener('click',function(){capCustom=true;capSeats=Math.max(1,capSeats-1);calc()});
+  if(cInc)cInc.addEventListener('click',function(){capCustom=true;capSeats=Math.min(+team.value||1,capSeats+1);calc()});
   renderModules();calc();
 
   /* Count-up animation when pricing enters viewport */
@@ -1978,7 +2177,7 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
     if(!d||!d.currency||d.currency==='ZAR'||!(d.seat_minor>0))return;
     P.cur=d.currency;P.f=d.seat_minor/119900;P.fp=d.personal_minor>0?d.personal_minor/34900:P.f;
     $$('[data-zar]').forEach(function(e){e.textContent=e.dataset.plan==='personal'?moneyP(+e.dataset.zar):money(+e.dataset.zar)});
-    calc();
+    renderModules();calc();
     $('#price-note').textContent='Prices shown in '+d.currency+'.';
   }).catch(function(){});
 
