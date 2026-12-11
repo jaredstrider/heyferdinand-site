@@ -3,8 +3,12 @@
 window.FERDINAND_ADDONS = {
   price: 5000,
   setupMonths: 1,
-  captureSprintPerSeat: 2500,
-  captureSprintCap: 35000,
+  captureSprintModel: "progressive_brackets",
+  captureSprintBrackets: [
+    { fromSeat: 1,  toSeat: 10,   days14PerSeat: 2500, days30PerSeat: 4000 },
+    { fromSeat: 11, toSeat: 20,   days14PerSeat: 2000, days30PerSeat: 3500 },
+    { fromSeat: 21, toSeat: null, days14PerSeat: 1500, days30PerSeat: 2500 }
+  ],
   captureSprintAnnualWaived: true,
   items: [
     {

@@ -491,6 +491,11 @@ input[type=range]{width:100%;accent-color:var(--blue)}
 .sprint-ctrl{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .sprint-price{text-align:right;font-variant-numeric:tabular-nums}
 .sprint-waive{display:inline-block;margin-top:3px;font-size:12px;font-weight:600;color:#b9f6ca}
+.sprint-seg{display:inline-flex;padding:3px;border-radius:999px;background:#111114;border:1px solid var(--line);gap:2px}
+.sprint-seg button{border:0;background:transparent;color:var(--fg2);font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer;transition:background .15s,color .15s;font-family:inherit}
+.sprint-seg button.on{background:var(--blue);color:#fff}
+.sprint-tiers{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px;font-size:12px;color:var(--fg3);font-variant-numeric:tabular-nums}
+.sprint-tiers span.cur{color:var(--fg);font-weight:600}
 
 /* SECTION 12: Restored Closing Privacy Lock + FAQ */
 .lock-stage{margin:0 auto 24px;display:inline-flex;flex-direction:column;align-items:center;gap:10px}
@@ -1459,14 +1464,26 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
       <div class="sprint-box" id="capture-sprint">
         <div class="sprint-meta">
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-            <b style="font-size:16px">14-Day Capture Sprint</b>
-            <span style="font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(10,132,255,.16);color:var(--blue2)">Scales by captured seats</span>
+            <b style="font-size:16px" id="sprint-title">14-Day Capture Sprint</b>
+            <span style="font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(10,132,255,.16);color:var(--blue2)">Progressive per-seat brackets</span>
           </div>
           <p style="margin:0;font-size:13.5px;color:var(--fg2);line-height:1.45">
-            <span data-zar="2500">R2,500</span> per captured seat (capped at <span data-zar="35000">R35,000</span> for 14+ seats). Only pay for the people whose workflows we shadow and automate, so a 2-person firm starts at <span data-zar="5000">R5,000</span>. <a class="link-blue" href="setup.html#capture-sprint">See day-by-day plan →</a>
+            Only pay for the seats whose workflows we shadow and automate. Choose a fast 14-day sprint or a deeper 30-day capture. <a class="link-blue" href="setup.html#capture-sprint">See day-by-day plan →</a>
           </p>
+          <div class="sprint-tiers" id="sprint-tiers">
+            <span data-tier="0">First 10 seats: <b data-zar="2500">R2,500</b> (14d) · <b data-zar="4000">R4,000</b> (30d)</span>
+            <span data-tier="1">Seats 11-20: <b data-zar="2000">R2,000</b> (14d) · <b data-zar="3500">R3,500</b> (30d)</span>
+            <span data-tier="2">Seats 21+: <b data-zar="1500">R1,500</b> (14d) · <b data-zar="2500">R2,500</b> (30d)</span>
+          </div>
         </div>
         <div class="sprint-ctrl">
+          <div style="display:flex;flex-direction:column;gap:4px">
+            <span style="font-size:12px;color:var(--fg2);font-weight:600">Capture window</span>
+            <div class="sprint-seg" role="group" aria-label="Capture sprint duration">
+              <button type="button" id="sd-14" class="on" aria-pressed="true">14 days</button>
+              <button type="button" id="sd-30" aria-pressed="false">30 days</button>
+            </div>
+          </div>
           <div style="display:flex;flex-direction:column;gap:4px">
             <label for="o-cap" style="font-size:12px;color:var(--fg2);font-weight:600">Seats captured</label>
             <div class="stepper">
@@ -1477,7 +1494,7 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
           </div>
           <div class="sprint-price">
             <b id="sprint-price" style="font-size:20px;display:block">R12,500 once-off</b>
-            <small id="sprint-note" style="font-size:12.5px;color:var(--fg2);display:block">5 seats × R2,500</small>
+            <small id="sprint-note" style="font-size:12.5px;color:var(--fg2);display:block">5 seats × R2,500 (14-day)</small>
             <span class="sprint-waive">R0 · Waived on annual prepay</span>
           </div>
         </div>
@@ -2024,7 +2041,7 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
   }
 
   /* 13. Section 11: Pricing calculator + count-up on entry + multi-currency */
-  var P={cur:'ZAR',f:1,fp:1,seat:1199,mgr:2398,personal:349,addon:5000,sprintSeat:2500,sprintCap:35000};
+  var P={cur:'ZAR',f:1,fp:1,seat:1199,mgr:2398,personal:349,addon:5000,sprint:{14:[2500,2000,1500],30:[4000,3500,2500]}};
   var MODULES=[
     {id:'sales',short:'Sales',name:'Sales Outbound & CRM',line:'Finds new accounts, writes margin-checked quotes and first emails, and tracks team pipeline.',tag:'Pipeline & quotes',color:'#0a84ff',bg:'rgba(10,132,255,.16)',mt:'#fff',sym:'hp-lion',nx:44,ny:26},
     {id:'marketing',short:'Marketing',name:'Marketing Desk',line:'Field-driven LinkedIn posts, brand-checked brochures, and Google & AI search audits.',tag:'Brand, social & SEO',color:'#bf5af2',bg:'rgba(191,90,242,.16)',mt:'#fff',sym:'hp-rhino',nx:144,ny:18},
@@ -2112,8 +2129,16 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
   var team=$('#s-team'),mgr=$('#s-mgr'),mgrWrap=$('#mgr-wrap');
   var pDec=$('#p-dec'),pInc=$('#p-inc'),mDec=$('#m-dec'),mInc=$('#m-inc');
   var cDec=$('#c-dec'),cInc=$('#c-inc'),oCap=$('#o-cap');
-  var capCustom=false,capSeats=5;
+  var capCustom=false,capSeats=5,capDays=14;
+  var sd14=$('#sd-14'),sd30=$('#sd-30');
   var lastSeatsCost=5995;
+  function sprintCalc(seats,days){
+    var r=P.sprint[days];
+    var b1=Math.min(seats,10),b2=Math.max(0,Math.min(seats-10,10)),b3=Math.max(0,seats-20);
+    var cost=b1*r[0]+b2*r[1]+b3*r[2];
+    var tier=b3>0?2:b2>0?1:0;
+    return {cost:cost,avg:cost/seats,tier:tier,b1:b1,b2:b2,b3:b3};
+  }
   function calc(){
     $('#amt-p').textContent=moneyP(P.personal);
     var n=Math.max(1,Math.min(50,+team.value||1));
@@ -2131,8 +2156,9 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
     lastSeatsCost=seatsCost;
     var modCount=Object.keys(picked).filter(function(k){return picked[k]}).length;
     var total=seatsCost+modCount*P.addon;
-    var rawSprint=capSeats*P.sprintSeat;
-    var sprintCost=Math.min(rawSprint,P.sprintCap);
+    var sp=sprintCalc(capSeats,capDays);
+    var tierIdx=sp.tier;
+    var sprintCost=sp.cost;
     $('#plan-name').textContent=n===1?'Business, 1 person':'Business, '+n+' people';
     $('#amt').textContent=money(seatsCost);
     $('#amt-note').textContent=
@@ -2145,8 +2171,14 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
       var act=MODULES.filter(function(x){return !!picked[x.id]});
       chips.innerHTML=act.length?act.map(function(x){return '<span class="achip"><span class="achip-dot" style="background:'+x.color+'"></span>'+x.short+'</span>'}).join(''):'<span class="achip-empty">Core Business seats included · Toggle modules above to plug departments into your brain</span>';
     }
+    if($('#sprint-title'))$('#sprint-title').textContent=capDays===30?'30-Day Capture':'14-Day Capture Sprint';
     if($('#sprint-price'))$('#sprint-price').textContent=money(sprintCost)+' once-off';
-    if($('#sprint-note'))$('#sprint-note').textContent=rawSprint>P.sprintCap?('Capped at 14+ seats ('+capSeats+' captured)'):(capSeats+(capSeats===1?' seat':' seats')+' × '+money(P.sprintSeat));
+    if($('#sprint-note'))$('#sprint-note').textContent=sp.tier===0?(capSeats+(capSeats===1?' seat':' seats')+' × '+money(P.sprint[capDays][0])+' ('+(capDays===30?'30-day':'14-day')+')'):(capSeats+' seats · '+money(sp.avg)+'/seat avg ('+(capDays===30?'30-day':'14-day')+')');
+    $$('#sprint-tiers [data-tier]').forEach(function(el){el.classList.toggle('cur',+el.dataset.tier<=tierIdx)});
+    if(sd14&&sd30){
+      sd14.classList.toggle('on',capDays===14);sd14.setAttribute('aria-pressed',String(capDays===14));
+      sd30.classList.toggle('on',capDays===30);sd30.setAttribute('aria-pressed',String(capDays===30));
+    }
   }
   team.addEventListener('input',calc);mgr.addEventListener('input',calc);
   pDec.addEventListener('click',function(){team.value=String(Math.max(1,(+team.value||1)-1));calc()});
@@ -2155,6 +2187,8 @@ footer{border-top:1px solid var(--line2);padding:42px 0;font-size:13px;color:var
   mInc.addEventListener('click',function(){mgr.value=String(Math.min(+team.value||1,(+mgr.value||0)+1));calc()});
   if(cDec)cDec.addEventListener('click',function(){capCustom=true;capSeats=Math.max(1,capSeats-1);calc()});
   if(cInc)cInc.addEventListener('click',function(){capCustom=true;capSeats=Math.min(+team.value||1,capSeats+1);calc()});
+  if(sd14)sd14.addEventListener('click',function(){capDays=14;calc()});
+  if(sd30)sd30.addEventListener('click',function(){capDays=30;calc()});
   renderModules();calc();
 
   /* Count-up animation when pricing enters viewport */
