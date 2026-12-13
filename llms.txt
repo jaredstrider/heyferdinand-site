@@ -17,7 +17,7 @@ Price: Ferdinand Business is R1,199 per person a month with the company AI brain
 - [Home](https://heyferdinand.com/)
 - [Free AI business assessment](https://heyferdinand.com/assess.html)
 - [Setup guide](https://heyferdinand.com/setup.html)
-- [Security](https://heyferdinand.com/security.html)
+- [Security](https://heyferdinand.com/security.html): what is kept and where, approvals, POPIA, and post-quantum encryption (ML-KEM connections, AES-256 stored sign-ins, ML-DSA on signed documents)
 - [Download](https://heyferdinand.com/download.html)
 
 ## Contact
