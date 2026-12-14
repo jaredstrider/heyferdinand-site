@@ -89,11 +89,11 @@ main>section:first-child::after{display:none}
 .w-on .w-tick{border-color:var(--accent)}
 .w-on .w-tick::after{content:"";position:absolute;inset:3.5px;border-radius:50%;background:var(--accent)}
 .w-done .w-tick{background:var(--ok);border-color:var(--ok)}
-.w-done .w-tick::after{content:"";position:absolute;left:5px;top:2px;width:4px;height:8px;border:solid #000;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.w-done .w-tick::after{content:"";position:absolute;left:5px;top:2px;width:4px;height:8px;border:solid #1d1c1a;border-width:0 2px 2px 0;transform:rotate(45deg)}
 .w-found{display:flex;align-items:center;gap:10px;margin-top:16px;padding:10px 14px;border-radius:12px;background:var(--card2)}
 .w-found[hidden]{display:none}
 .w-found img{width:28px;height:28px;object-fit:contain;border-radius:6px;background:#fff;padding:2px}
-.w-found i{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);display:block}
+.w-found i{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,250,240,.2);display:block}
 .p-pal{display:flex;flex-wrap:wrap;gap:10px}
 .p-pal div{display:grid;gap:3px;justify-items:start;font-size:12px}
 .p-pal i{display:block;width:44px;height:44px;border-radius:12px;border:1px solid var(--line2)}

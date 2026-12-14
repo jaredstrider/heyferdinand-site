@@ -1,0 +1,150 @@
+/* Design v3 for heyferdinand.com, 14 December 2026. The same look as the apps (ferdinand/app docs/DESIGN.md, "Design v3"):
+   warm dark greys, never pure black; Ferdinand blue as the one accent; Source Serif 4 for titles and for what Ferdinand
+   says, the system font for controls and data; pill buttons (white main, outlined second); rounder cards with a
+   hairline; no glows or gradients on chrome. Load this file last on every page. */
+
+@font-face{font-family:"Source Serif 4";src:url("/assets/fonts/SourceSerif4-Regular-latin.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("/assets/fonts/SourceSerif4-SemiBold-latin.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+
+:root{
+  color-scheme:dark;
+  /* v3 tokens */
+  --v3-bg:#1d1c1a; --v3-bg2:#2a2926; --v3-bg3:#34332f; --v3-side:#171614;
+  --v3-label:#f4f2ee; --v3-label2:#a29e96; --v3-label3:#8b877f;
+  --v3-sep:#3a3935; --v3-line-strong:#4a4843; --v3-hair:rgba(255,248,235,.07);
+  --v3-tint:#0091ff; --v3-tint-text:#47abff; --v3-red:#ff5a52;
+  --v3-glass:rgba(42,41,38,.72); --v3-glass-edge:rgba(255,248,235,.09);
+  --v3-serif:"Source Serif 4","Iowan Old Style","New York",Georgia,serif;
+  --v3-ease:cubic-bezier(.22,1,.36,1);
+
+  /* The home page's names (index.html, download.html, watch.html) */
+  --bg:var(--v3-bg); --bg1:#232220; --bg2:#262523; --surface:#252421; --card:var(--v3-bg2); --card2:var(--v3-bg3);
+  --fg:var(--v3-label); --fg2:var(--v3-label2); --fg3:var(--v3-label3);
+  --line:var(--v3-sep); --line2:var(--v3-hair);
+  --blue:var(--v3-tint); --blue2:var(--v3-tint-text); --red:var(--v3-red);
+  /* The other pages' names (v2.css, finish.css, pages.css, chapters.css) */
+  --band:var(--v3-bg); --glass:rgba(255,248,235,.04); --muted:var(--v3-label2); --muted2:var(--v3-label3);
+  --accent:var(--v3-tint); --accent2:var(--v3-tint-text); --glow:transparent;
+}
+
+html,body{background:var(--v3-bg)!important;color:var(--v3-label)}
+::selection{background:rgba(0,145,255,.32);color:#fff}
+
+/* Two type voices: serif for titles and Ferdinand's words, the system font for the rest */
+h1,h2,.mh1{font-family:var(--v3-serif)!important;font-weight:400!important;letter-spacing:-.018em!important;line-height:1.06!important;
+  background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
+  color:var(--v3-label)!important;-webkit-text-fill-color:var(--v3-label)!important;text-wrap:balance}
+h1,.mh1{letter-spacing:-.025em!important}
+h3{letter-spacing:-.01em}
+.sub,.hero-note{color:var(--v3-label2)!important}
+.brand,.nav .brand,.nav-in .brand{font-family:var(--v3-serif);font-weight:600;font-size:20px;letter-spacing:-.01em}
+.voice-quote,.hv-text,.st-say,.say{font-family:var(--v3-serif)}
+.voice-quote{font-size:15.5px;line-height:1.5}
+
+/* Eyebrows in sentence case with the blue dot, never mono capitals */
+.eye,.marquee-label,.voice-quote small,.hv-text span,.li-ctop,.cmp-row.hdr,.tile .k,.plan .who,.ad-c .who,.stage .reply b{
+  text-transform:none!important;letter-spacing:0!important;font-family:-apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",sans-serif!important}
+.eye{font-size:15px!important;font-weight:500!important;color:var(--v3-label2)!important}
+.eye::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--v3-tint);margin:0 8px 2px 0;vertical-align:middle}
+.marquee-label{font-size:13px!important;font-weight:500!important;color:var(--v3-label3)!important}
+.voice-quote small{font-size:12px!important;color:var(--v3-tint-text)!important;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+
+/* Top bar: warm glass with a hairline; the scroll bar is plain blue */
+.nav{background:rgba(29,28,26,.8)!important;border-bottom:1px solid var(--v3-hair)!important;backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%)}
+.nav::after{background:var(--v3-tint)!important;height:1.5px!important}
+.nav-links a:hover,.nav-pop a:hover{color:var(--v3-label)!important}
+.nav-more[open] .nav-pop{background:var(--v3-bg2)!important;border:1px solid var(--v3-sep)!important;border-radius:22px!important}
+.nav-more summary{border:1.5px solid var(--v3-line-strong)!important}
+.brand-mark{background:var(--v3-bg2)!important;border-color:var(--v3-sep)!important}
+
+/* Buttons: one white pill, the rest outlined pills. No glow, no lift. */
+.btn{border-radius:999px!important;transition:opacity .16s var(--v3-ease),transform .16s var(--v3-ease)!important}
+.btn:hover{box-shadow:none!important;transform:none!important;opacity:.9}
+.btn:active{transform:scale(.97)!important}
+.btn-sec,.btn.sec,.btn.secondary,.btn-ghost-line{background:transparent!important;color:var(--v3-label)!important;border:1.5px solid var(--v3-line-strong)!important}
+.btn-sec:hover,.btn.sec:hover,.btn.secondary:hover{background:rgba(255,248,235,.05)!important;opacity:1}
+.btn-ghost:hover{color:var(--v3-label)!important}
+
+/* Cards: warm fill, a hairline, round corners (24, and 28 for the big stage cards) */
+.card,.tile,.plan,.step,.etab,.dmode,.cg-node,.faq details,.faq-item{border-radius:24px}
+.card,.tile,.plan,.step{border:1px solid var(--v3-hair)!important;background:var(--v3-bg2)}
+.win,.route-card,.cgraph-card,.ov-win,.td-win,.epanel,.dial-preview,.shield-card,.workbox{border-radius:28px!important;border-color:var(--v3-hair)!important}
+.etab,.dmode{border-radius:22px!important}
+.etab[aria-selected="true"],.dmode.on{border-color:rgba(0,145,255,.45)!important;background:var(--v3-bg2)!important}
+.tchip.on,.var-switch button.on{background:var(--v3-label)!important;color:#000!important}
+
+/* Calm: drop the blue washes and glows behind sections and on chrome */
+.hero,.band.glow,.band.glow2{background:var(--v3-bg)!important}
+.band{border-top-color:var(--v3-hair)!important}
+.band.grey{background:#22211f!important}
+.spot::before{background:radial-gradient(360px circle at var(--mx) var(--my),rgba(255,248,235,.05),transparent 62%)!important}
+.hv-mic{box-shadow:none!important;background:var(--v3-bg)!important}
+.hero-voice{background:var(--v3-bg2)!important;border-color:var(--v3-sep)!important;box-shadow:none!important}
+.shield-card{background:var(--v3-bg2)!important;border-color:rgba(48,209,88,.24)!important}
+.cg-hub{background:rgba(0,145,255,.14)!important;box-shadow:none!important;border-color:rgba(0,145,255,.45)!important}
+.dial-bar i{background:var(--v3-tint)!important}
+.td-dot,.mf-step.on .mf-dot{box-shadow:none!important}
+.vmap-box{background:#22211f!important}
+.vmap-prog{filter:none!important}
+.win,.ov-win,.td-win,.hero-phone{box-shadow:0 24px 60px rgba(10,9,8,.5)!important}
+.cg-node.lit{box-shadow:none!important;border-color:rgba(0,145,255,.45)!important}
+
+.manifesto,.last-band{background:var(--v3-bg)!important}
+.mf-text{font-family:var(--v3-serif)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.18!important}
+.mf-w{margin-right:.22em!important}
+.ov-sky{background:radial-gradient(95% 75% at 50% 100%,rgba(0,145,255,.14),rgba(0,145,255,.05) 55%,transparent 100%)!important}
+.pcard.main{background:var(--v3-bg2)!important;border-color:rgba(0,145,255,.45)!important}
+.pcard{border-radius:28px!important}
+.acard{background:var(--v3-bg2)!important;border-radius:24px!important}
+.acard::after{display:none!important}
+.acard.on{background:var(--v3-bg2)!important;box-shadow:none!important}
+.hub-card,.hub-core{background:var(--v3-bg2)!important;border-color:rgba(0,145,255,.4)!important}
+.hub-card{border-radius:24px!important}
+.atotal,.sprint-box{background:var(--v3-bg2)!important;border-radius:24px!important;border-color:var(--v3-hair)!important}
+.gauge i{background:var(--v3-tint)!important}
+.td-scr{background:#22211f!important}
+.hero-phone,.phone-mini{background:var(--v3-bg2)!important}
+/* The app pictures drawn in HTML follow the app: serif page titles, stream cards at a softer radius */
+.pane-top b,.ep-who b,.route-head b{font-family:var(--v3-serif);font-weight:600;letter-spacing:-.01em}
+.pane-top b{font-size:19px}
+.fcard{border-radius:18px!important}
+
+/* Links in body text use the blue that reads on warm grey */
+.link-blue,a.more,.more-link{color:var(--v3-tint-text)!important}
+
+/* The main button tokens the other pages read (finish.css, v2.css) */
+:root{--prim-bg:#fff;--prim-fg:#000;--prim-hover:#ecebe8}
+.btn.x-ghost,.btn.lt,.btn.dl-nav{background:transparent!important;color:var(--v3-label)!important;border:1.5px solid var(--v3-line-strong)!important}
+
+/* Page titles on the other pages: the serif reads larger than the old sans, so a step smaller */
+:root:not([data-v3-dark]) main>section:first-child h1,:root:not([data-v3-dark]) main>section:first-child .mh1{font-size:clamp(42px,6.4vw,84px)!important}
+.nf h1{font-size:clamp(40px,6.4vw,80px)!important}
+
+/* Warm paper, for people whose device is set to light. The home page (data-v3-dark on <html>) stays dark. */
+@media (prefers-color-scheme:light){
+  :root:not([data-v3-dark]){
+    color-scheme:light;
+    --v3-bg:#f5f3ee; --v3-bg2:#fff; --v3-bg3:#ece9e2; --v3-side:#edeae3;
+    --v3-label:#1d1c1a; --v3-label2:#67635b; --v3-label3:#736f66;
+    --v3-sep:#e3dfd7; --v3-line-strong:#cfcac0; --v3-hair:rgba(29,28,26,.07);
+    --v3-tint:#0068d6; --v3-tint-text:#0060c8; --v3-red:#d2232a;
+    --glass:rgba(29,28,26,.04);
+    --prim-bg:#1d1c1a; --prim-fg:#fff; --prim-hover:#34332f;
+  }
+  :root:not([data-v3-dark]) .nav{background:rgba(245,243,238,.84)!important}
+  :root:not([data-v3-dark]) .brand-mark{background:#1d1c1a!important;color:#fff!important;border-color:#1d1c1a!important}
+  :root:not([data-v3-dark]) .band.grey{background:#eceae4!important}
+  :root:not([data-v3-dark]) .btn-sec:hover,:root:not([data-v3-dark]) .btn.x-ghost:hover{background:rgba(29,28,26,.04)!important}
+  :root:not([data-v3-dark]) ::selection{background:rgba(0,104,214,.2);color:#1d1c1a}
+}
+
+@media(prefers-reduced-motion:reduce){.btn:active{transform:none!important}}
+
+/* The big footer wordmark is the serif wordmark, as in the apps */
+.ft-word{font-family:var(--v3-serif)!important;font-weight:600!important;letter-spacing:-.03em!important}
+
+/* "Show it once" demo: the month label and the post button are pills, the rows are rounder */
+.td-month{border-radius:999px!important;padding:5px 14px!important}
+.td-post{border-radius:999px!important;background:transparent!important;border:1.5px solid var(--v3-line-strong)!important}
+.td-post.hit{background:var(--green)!important;border-color:var(--green)!important;color:#000!important}
+.td-row{border-radius:16px!important}

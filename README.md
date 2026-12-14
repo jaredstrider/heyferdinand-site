@@ -46,3 +46,12 @@ One card. The people slider and Monthly or Yearly are inside it and move its one
 ## Download page (2 Dec 2026)
 
 `download.html` is the full download page: the four apps (this device first), the Mac and Windows pictures from the home page, what each app is for, install steps for Mac, Windows and phones, questions, then Start free. Every download button goes to `https://app.heyferdinand.com/download`, because the installers are behind sign-in. The footer's Download column on every page links here, and the home `#download` band ends with a link to it. Its styles are the home page's, plus a small block in its own head.
+
+## Design v3 (14 Dec 2026)
+
+The site has the apps' Design v3 look (ferdinand/app `docs/DESIGN.md`, "Design v3"): warm dark greys, Ferdinand blue as the one accent, Source Serif 4 for titles, pill buttons, round cards and no glows.
+
+1. `v3.css` loads last on every page. It holds the tokens, the serif (`assets/fonts`, licence in `assets/fonts/OFL.txt`), buttons, cards and the calm overrides. Put new look rules there.
+2. Every cool grey in the page styles was changed to its warm v3 grey, and iOS blue to Ferdinand blue.
+3. `index.html`, `download.html` and `watch.html` have `data-v3-dark` on `<html>` and stay dark. The other pages follow the device: warm paper in light, warm grey in dark.
+4. Not changed: the app pictures (`assets/app/*.webp`) still show the old black app. Re-shoot them from the v3 app.

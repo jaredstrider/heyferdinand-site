@@ -4,8 +4,8 @@
 :root{
   color-scheme:dark light;
   --prim-bg:#ffffff;
-  --prim-fg:#000000;
-  --prim-hover:#e5e5ea;
+  --prim-fg:#1d1c1a;
+  --prim-hover:#e6e4e0;
 }
 
 /* Primary button matches BRAND.md §6: white fill with black ink on dark, black fill with white ink on light. */
@@ -58,7 +58,7 @@
 
 /* Bot screen label headings */
 .td-p .td-ph{font-size:16px;font-weight:600;margin:0 0 10px}
-.pg .td-ph{font-size:1.45em;margin:.2em 0 .6em;font-weight:600;color:#1d1d1f}
+.pg .td-ph{font-size:1.45em;margin:.2em 0 .6em;font-weight:600;color:#2c2b28}
 .wshead h3.ws-t{margin:0;font-size:18px;line-height:1.3;letter-spacing:-.01em!important;font-weight:600!important;display:flex;align-items:center;gap:10px}
 .sl .td-ph{font-size:23px;line-height:1.08;margin:auto 0 8px;letter-spacing:-.02em;font-weight:700}
 
@@ -77,7 +77,7 @@
 .dl-mobile-shot{display:none;margin:28px auto 0;max-width:520px;background:var(--card);border-radius:var(--r-xl,14px);padding:14px;gap:12px;align-items:center}
 .dl-mobile-shot .dl-ms-desk{flex:1 1 60%;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
 .dl-mobile-shot .dl-ms-desk img{width:100%;height:auto;display:block}
-.dl-mobile-shot .dl-ms-phone{flex:0 0 92px;border-radius:14px;overflow:hidden;border:2px solid var(--line2);background:#000}
+.dl-mobile-shot .dl-ms-phone{flex:0 0 92px;border-radius:14px;overflow:hidden;border:2px solid var(--line2);background:#1d1c1a}
 .dl-mobile-shot .dl-ms-phone img{width:100%;height:auto;display:block}
 @media (max-width:700px){.dl-mobile-shot{display:flex}}
 .dl-check{margin-top:12px;background:var(--card);border-radius:var(--r-xl,14px);padding:14px 18px;text-align:left}
@@ -94,7 +94,7 @@
 
 /* Phones */
 @media (max-width:900px){
-  .st-counter{order:1;top:auto!important;bottom:calc(12px + env(safe-area-inset-bottom,0px));background:rgba(28,28,30,.88)!important;-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6)}
+  .st-counter{order:1;top:auto!important;bottom:calc(12px + env(safe-area-inset-bottom,0px));background:rgba(43,42,40,.88)!important;-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6)}
 }
 @media (max-width:700px){
   .cmpwrap{overflow:visible}
@@ -112,41 +112,41 @@
 .nf .sub{margin:18px auto 0}
 .nf .ctas,.nf .links{justify-content:center;margin-top:30px;display:flex;flex-wrap:wrap}
 
-/* True Light Mode parity (BRAND.md §4): #F2F2F7 canvas, #FFFFFF cards, #E5E5EA controls, #000000 ink, #0068D6 blue */
+/* True Light Mode parity (BRAND.md §4): #f3f1ed canvas, #FFFFFF cards, #e6e4e0 controls, #1d1c1a ink, #0068D6 blue */
 @media (prefers-color-scheme:light){
   :root{
-    --bg:#f2f2f7; --band:#f2f2f7; --card:#ffffff; --card2:#e5e5ea; --glass:rgba(0,0,0,.05);
-    --fg:#000000; --muted:rgba(60,60,67,.66); --muted2:rgba(60,60,67,.48);
+    --bg:#f3f1ed; --band:#f3f1ed; --card:#ffffff; --card2:#e6e4e0; --glass:rgba(14,12,9,.05);
+    --fg:#1d1c1a; --muted:rgba(60,60,67,.66); --muted2:rgba(60,60,67,.48);
     --line:rgba(60,60,67,.16); --line2:rgba(60,60,67,.26);
     --accent:#0068d6; --accent2:#0068d6; --glow:rgba(0,104,214,.16);
     --ok:#248a3d; --warn:#c45500;
-    --prim-bg:#000000; --prim-fg:#ffffff; --prim-hover:#1c1c1e;
+    --prim-bg:#1d1c1a; --prim-fg:#ffffff; --prim-hover:#2b2a28;
   }
   .band{border-top-color:rgba(60,60,67,.12)!important}
-  .band.grey{background:#e9e9ef!important}
+  .band.grey{background:#eae8e4!important}
   .band.glow{background:radial-gradient(70% 45% at 50% 0%,rgba(0,104,214,.10),transparent 70%),var(--bg)!important}
   .band.glow2{background:radial-gradient(60% 38% at 50% 0%,rgba(0,104,214,.07),transparent 70%),var(--bg)!important}
-  .nav{background:rgba(242,242,247,.84)!important;border-bottom:.5px solid var(--line)!important}
+  .nav{background:rgba(243,241,237,.84)!important;border-bottom:.5px solid var(--line)!important}
   .nav-sheet{background:#ffffff!important}
-  .ft-word{background:linear-gradient(180deg,rgba(0,0,0,.82) 8%,rgba(0,0,0,0) 96%);-webkit-background-clip:text;background-clip:text}
+  .ft-word{background:linear-gradient(180deg,rgba(14,12,9,.82) 8%,rgba(14,12,9,0) 96%);-webkit-background-clip:text;background-clip:text}
   .st-track span{color:var(--fg)!important}
-  .st-ev.fin{background:#1c1c1e!important;color:#fff!important}
-  .st-ev.fin .h{color:rgba(235,235,245,.68)!important}
+  .st-ev.fin{background:#2b2a28!important;color:#fff!important}
+  .st-ev.fin .h{color:rgba(237,235,231,.68)!important}
   .st-opt .img.a{color:#fff}
-  .fs-win{background:var(--card)!important;border-color:var(--line)!important;box-shadow:0 20px 50px -30px rgba(0,0,0,.18)!important}
+  .fs-win{background:var(--card)!important;border-color:var(--line)!important;box-shadow:0 20px 50px -30px rgba(14,12,9,.18)!important}
   .fs-win-top,.fs-pick,.fs-log .r,.fs-bbar,.fs-fact-card,.fs-learns li,.fs-get,.fs-who>div,.fs-steps3 li,.fs-kinds>div{background:var(--card)!important;border-color:var(--line)!important;color:var(--fg)!important}
   .fs-mnames span,.fs-kinds .rls span{background:var(--card2)!important;color:var(--fg)!important;border-color:transparent!important}
   .fs-bbar{background:var(--card2)!important}
   .fs-pick{background:var(--card2)!important}
   /* Keep index.html's signature WebGL dark hero stage intact in light mode so rising phones, grain, chips & fade stay crisp */
   main>section#top{
-    --bg:#000; --card:#1c1c1e; --card2:#2c2c2e; --fg:#f5f5f7; --muted:rgba(235,235,245,.66); --muted2:rgba(235,235,245,.5);
-    --accent:#0091ff; --accent2:#0091ff; --prim-bg:#ffffff; --prim-fg:#000000; --prim-hover:#e5e5ea;
-    background:#000!important; color:#f5f5f7!important;
+    --bg:#1d1c1a; --card:#2b2a28; --card2:#333230; --fg:#f5f3ef; --muted:rgba(237,235,231,.66); --muted2:rgba(237,235,231,.5);
+    --accent:#0091ff; --accent2:#0091ff; --prim-bg:#ffffff; --prim-fg:#1d1c1a; --prim-hover:#e6e4e0;
+    background:#1d1c1a!important; color:#f5f3ef!important;
   }
   main>section#top h1,main>section#top .sub,main>section#top .hero-note,main>section#top .hs-note{color:var(--fg)!important;-webkit-text-fill-color:var(--fg)!important}
   main>section#top .sub,main>section#top .hero-note,main>section#top .hs-note{color:var(--muted)!important;-webkit-text-fill-color:var(--muted)!important}
   @media (max-width:900px){
-    .st-counter{background:rgba(255,255,255,.9)!important}
+    .st-counter{background:rgba(255,250,240,.9)!important}
   }
 }
