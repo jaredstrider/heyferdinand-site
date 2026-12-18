@@ -1,30 +1,57 @@
 # Ferdinand
 
-> Ferdinand is Full Self-Driving for SMEs: an AI operating system that connects Sales, Stock, Finance, Marketing, and hybrid AI bots into one live company brain. Ferdinand starts in Shadow Mode (learning how the team works without replacing the ERP), moves to Supervised Mode (every job prepared for one tap), and graduates proven workflows to Autopilot with exception alerts. Built in South Africa. Mission: bring AI to every business owner.
+> Ferdinand is an AI assistant that runs the admin of a company. After a meeting, a call or a visit, a person talks for a minute. Ferdinand writes the note, drafts the email, keeps the next step and answers "where are we with this?". Nothing goes out until a person taps. Made in South Africa. Updated 2026-12-17.
 
-Price: Ferdinand Business is R1,199 per person a month with the company AI brain included. Manager seats are R2,398 a month each. Billed monthly with 14 days free. Connected department modules are R5,000 a month each for the whole company (Sales Outbound & CRM, Marketing Desk, Hybrid AI Bots, Stock Sync, Finance Continuous Close). Personal is R349 a month (waiting list). Yearly deal: 12 months, first month free, R0 set-up fee. Book an online call: https://app.heyferdinand.com/book/jared.
+## Facts
 
-## Core capabilities
+- What to call it: Ferdinand. Website: https://heyferdinand.com/. Founder: Jared. Contact: hello@heyferdinand.com.
+- How it works: say it, ask it, tap it. You say it, Ferdinand writes it, a person approves it. If you did not say it, he does not fill it in. He marks the gap and asks.
+- Price: Ferdinand Business is R1,199 a person a month. A manager seat, with the team overview, is R2,398 a month. Add-ons are R5,000 a month each for the whole company: AI admin, Sales CRM team, Marketing desk, Stock sync. Ferdinand Personal, for one person, is R349 a month (waiting list).
+- Set-up: one month of the bill, once, paid up front. If a company pays the year up front, one month is free and the set-up is free.
+- AI use is paid as used, on the company card, inside a monthly limit that the owner sets.
+- Where it runs: iPhone, Android, Mac, Windows and the web. It works on top of the accounting, stock and mail systems that a company already has. It does not replace them.
+- AI admin: an AI that does office tasks on its own computer. You show the task once, and you get a straight answer: yes, partly, or not yet. It asks before it sends, pays or deletes.
+- Data: encrypted, stored in London, exported or deleted at any time, never used to train an AI model. Ferdinand keeps no recording of your voice. A POPIA operator agreement comes before the data.
+- What Ferdinand does not do: give legal, financial or insurance advice, sign off books, choose candidates, set the price of a home, or follow people by GPS.
 
-- One closed-loop company brain: connects customers, visits, stock lots, credit aging, invoices, emails, and marketing into one real-time memory.
-- Every leading AI model in one app (including Claude, GPT, Gemini, Grok, DeepSeek, Qwen, and Kimi). Ferdinand routes each job to the best model automatically or lets teams choose.
-- Zero AI training and zero external retention: no company data is ever given to AI models to train off of. Company usage and data remain inside Ferdinand and never see the outside. UK-hosted and POPIA ready.
-- Hybrid AI bots: API-first across 55+ apps (NetSuite, Sage, Xero, Outlook, Gmail, Shopify, and more) with cloud computers for legacy supplier and courier portals.
-- Available on Mac, Windows, iPhone, Android, and the web.
+## Kinds of business
 
-## Pages
+- [AI for accounting firms in South Africa](https://heyferdinand.com/for/accounting-firms/): Ferdinand writes the client note, asks for missing documents and tracks each deadline for accounting firms. You approve every email. R1,199 a person a month. Plain text: https://heyferdinand.com/for/accounting-firms/index.md
+- [AI for estate agents in South Africa](https://heyferdinand.com/for/estate-agencies/): Ferdinand writes up each viewing, answers buyers in your words and reports to the seller. For estate agencies. You approve every message. R1,199 a person a month. Plain text: https://heyferdinand.com/for/estate-agencies/index.md
+- [AI for financial advisers in South Africa](https://heyferdinand.com/for/financial-advisers/): Ferdinand drafts the record of advice from your own words, asks for missing documents and tracks each transfer. He never gives advice. R1,199 a person a month. Plain text: https://heyferdinand.com/for/financial-advisers/index.md
+- [AI for insurance brokers in South Africa](https://heyferdinand.com/for/insurance-brokers/): Ferdinand tracks renewals, asks clients for missing details and drafts claim updates for insurance brokers. You approve every email. R1,199 a person a month. Plain text: https://heyferdinand.com/for/insurance-brokers/index.md
+- [AI for law firms in South Africa](https://heyferdinand.com/for/law-firms/): Ferdinand writes the file note, drafts client updates and shows which matters wait, for small law firms. He never gives legal advice. R1,199 a person a month. Plain text: https://heyferdinand.com/for/law-firms/index.md
+- [AI for marketing agencies in South Africa](https://heyferdinand.com/for/marketing-agencies/): Ferdinand writes the brief, asks the client for missing photos and shows which jobs are close to late, for marketing agencies. R1,199 a person a month. Plain text: https://heyferdinand.com/for/marketing-agencies/index.md
+- [AI for medical sales teams in South Africa](https://heyferdinand.com/for/medical-sales-teams/): Ferdinand logs the visit by voice, drafts the follow-up and shows the manager which customers are quiet, for medical sales teams. R1,199 a person a month. Plain text: https://heyferdinand.com/for/medical-sales-teams/index.md
+- [AI for recruitment agencies in South Africa](https://heyferdinand.com/for/recruitment-agencies/): Ferdinand writes the candidate note, offers interview times and asks clients for feedback, for recruitment agencies. You choose who fits. R1,199 a person a month. Plain text: https://heyferdinand.com/for/recruitment-agencies/index.md
+- [AI for wholesalers and distributors in South Africa](https://heyferdinand.com/for/wholesalers-and-distributors/): Ferdinand writes up orders by voice, shows which ones did not go out and tells customers the new day, for wholesalers. R1,199 a person a month. Plain text: https://heyferdinand.com/for/wholesalers-and-distributors/index.md
+- [AI for small business in South Africa](https://heyferdinand.com/for/small-business/): Ferdinand does the notes, emails, reminders and forms that take your evenings. For small businesses in South Africa. You approve all of it. R1,199 a person a month. Plain text: https://heyferdinand.com/for/small-business/index.md
 
-- [Home](https://heyferdinand.com/)
+## Films, with the full words on the page
+
+- [Watch an accounting firm use it.](https://heyferdinand.com/watch-accounting.html) (6:58)
+- [Watch an estate agency use it.](https://heyferdinand.com/watch-property.html) (7:28)
+- [Watch an advice firm use it.](https://heyferdinand.com/watch-advice.html) (7:25)
+- [Watch an insurance broker use it.](https://heyferdinand.com/watch-insurance.html) (7:27)
+- [Watch a law firm use it.](https://heyferdinand.com/watch-law.html) (6:53)
+- [Watch an agency use it.](https://heyferdinand.com/watch-agency.html) (6:51)
+- [Watch a sales team use it.](https://heyferdinand.com/watch.html) (12:40)
+- [Watch a recruitment firm use it.](https://heyferdinand.com/watch-recruitment.html) (6:59)
+- [Watch a wholesaler use it.](https://heyferdinand.com/watch-wholesale.html) (7:27)
+- [Watch a company use it.](https://heyferdinand.com/watch-your-business.html) (7:39)
+
+## Other pages
+
+- [Home](https://heyferdinand.com/): choose your kind of business and see the one number that must go up
+- [Who it is for](https://heyferdinand.com/for/)
 - [Free AI business assessment](https://heyferdinand.com/assess.html)
 - [Setup guide](https://heyferdinand.com/setup.html)
-- [Security](https://heyferdinand.com/security.html): what is kept and where, approvals, POPIA, and post-quantum encryption (ML-KEM connections on web, Mac, Windows, iPhone and Android, AES-256 stored sign-ins, ML-DSA on signed documents)
+- [Security](https://heyferdinand.com/security.html): what is kept and where, approvals, POPIA, and post-quantum encryption
 - [Download](https://heyferdinand.com/download.html)
+- [Best AI operating system for South African SMEs](https://heyferdinand.com/blog/ai-operating-system-for-smes-south-africa/)
+- [Field sales CRM and Skynamo alternative in South Africa](https://heyferdinand.com/answers/field-sales-crm-south-africa/)
+- [All ten kinds of business in one text file](https://heyferdinand.com/llms-full.txt)
 
-## Guides and answers
+## Book a call
 
-- [Best AI operating system for South African SMEs](https://heyferdinand.com/blog/ai-operating-system-for-smes-south-africa/): comparison of Ferdinand's closed-loop company brain against disconnected point tools, ERP integration, POPIA compliance, and ZAR pricing
-- [Field sales CRM and Skynamo alternative in South Africa](https://heyferdinand.com/answers/field-sales-crm-south-africa/): voice visit logging, offline debrief queue, Sage/Xero/NetSuite ERP compatibility, no GPS tracking, and ZAR pricing
-
-## Contact
-
-hello@heyferdinand.com
+https://app.heyferdinand.com/book/jared

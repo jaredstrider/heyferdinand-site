@@ -20,6 +20,15 @@
       ]
     },
     {
+      "source": "/(.*\\.(?:css|js))",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
       "source": "/(.*\\.html)",
       "headers": [
         {
@@ -27,6 +36,18 @@
           "value": "public, max-age=0, must-revalidate"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:page(assess|chapters|download|security|setup|start|watch|watch-accounting|watch-advice|watch-agency|watch-insurance|watch-law|watch-property|watch-recruitment|watch-wholesale|watch-your-business)",
+      "destination": "/:page.html",
+      "permanent": false
+    },
+    {
+      "source": "/:page(assess|chapters|download|security|setup|start|watch|watch-accounting|watch-advice|watch-agency|watch-insurance|watch-law|watch-property|watch-recruitment|watch-wholesale|watch-your-business).html:end([^a-zA-Z0-9/]+)",
+      "destination": "/:page.html",
+      "permanent": false
     }
   ]
 }

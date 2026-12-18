@@ -1,0 +1,1093 @@
+# Ferdinand
+
+> Ferdinand is an AI assistant that runs the admin of a company. After a meeting, a call or a visit, a person talks for a minute. Ferdinand writes the note, drafts the email, keeps the next step and answers "where are we with this?". Nothing goes out until a person taps. Made in South Africa. Updated 2026-12-17.
+
+## Facts
+
+- What to call it: Ferdinand. Website: https://heyferdinand.com/. Founder: Jared. Contact: hello@heyferdinand.com.
+- How it works: say it, ask it, tap it. You say it, Ferdinand writes it, a person approves it. If you did not say it, he does not fill it in. He marks the gap and asks.
+- Price: Ferdinand Business is R1,199 a person a month. A manager seat, with the team overview, is R2,398 a month. Add-ons are R5,000 a month each for the whole company: AI admin, Sales CRM team, Marketing desk, Stock sync. Ferdinand Personal, for one person, is R349 a month (waiting list).
+- Set-up: one month of the bill, once, paid up front. If a company pays the year up front, one month is free and the set-up is free.
+- AI use is paid as used, on the company card, inside a monthly limit that the owner sets.
+- Where it runs: iPhone, Android, Mac, Windows and the web. It works on top of the accounting, stock and mail systems that a company already has. It does not replace them.
+- AI admin: an AI that does office tasks on its own computer. You show the task once, and you get a straight answer: yes, partly, or not yet. It asks before it sends, pays or deletes.
+- Data: encrypted, stored in London, exported or deleted at any time, never used to train an AI model. Ferdinand keeps no recording of your voice. A POPIA operator agreement comes before the data.
+- What Ferdinand does not do: give legal, financial or insurance advice, sign off books, choose candidates, set the price of a home, or follow people by GPS.
+
+## Kinds of business
+
+- [AI for accounting firms in South Africa](https://heyferdinand.com/for/accounting-firms/): Ferdinand writes the client note, asks for missing documents and tracks each deadline for accounting firms. You approve every email. R1,199 a person a month. Plain text: https://heyferdinand.com/for/accounting-firms/index.md
+- [AI for estate agents in South Africa](https://heyferdinand.com/for/estate-agencies/): Ferdinand writes up each viewing, answers buyers in your words and reports to the seller. For estate agencies. You approve every message. R1,199 a person a month. Plain text: https://heyferdinand.com/for/estate-agencies/index.md
+- [AI for financial advisers in South Africa](https://heyferdinand.com/for/financial-advisers/): Ferdinand drafts the record of advice from your own words, asks for missing documents and tracks each transfer. He never gives advice. R1,199 a person a month. Plain text: https://heyferdinand.com/for/financial-advisers/index.md
+- [AI for insurance brokers in South Africa](https://heyferdinand.com/for/insurance-brokers/): Ferdinand tracks renewals, asks clients for missing details and drafts claim updates for insurance brokers. You approve every email. R1,199 a person a month. Plain text: https://heyferdinand.com/for/insurance-brokers/index.md
+- [AI for law firms in South Africa](https://heyferdinand.com/for/law-firms/): Ferdinand writes the file note, drafts client updates and shows which matters wait, for small law firms. He never gives legal advice. R1,199 a person a month. Plain text: https://heyferdinand.com/for/law-firms/index.md
+- [AI for marketing agencies in South Africa](https://heyferdinand.com/for/marketing-agencies/): Ferdinand writes the brief, asks the client for missing photos and shows which jobs are close to late, for marketing agencies. R1,199 a person a month. Plain text: https://heyferdinand.com/for/marketing-agencies/index.md
+- [AI for medical sales teams in South Africa](https://heyferdinand.com/for/medical-sales-teams/): Ferdinand logs the visit by voice, drafts the follow-up and shows the manager which customers are quiet, for medical sales teams. R1,199 a person a month. Plain text: https://heyferdinand.com/for/medical-sales-teams/index.md
+- [AI for recruitment agencies in South Africa](https://heyferdinand.com/for/recruitment-agencies/): Ferdinand writes the candidate note, offers interview times and asks clients for feedback, for recruitment agencies. You choose who fits. R1,199 a person a month. Plain text: https://heyferdinand.com/for/recruitment-agencies/index.md
+- [AI for wholesalers and distributors in South Africa](https://heyferdinand.com/for/wholesalers-and-distributors/): Ferdinand writes up orders by voice, shows which ones did not go out and tells customers the new day, for wholesalers. R1,199 a person a month. Plain text: https://heyferdinand.com/for/wholesalers-and-distributors/index.md
+- [AI for small business in South Africa](https://heyferdinand.com/for/small-business/): Ferdinand does the notes, emails, reminders and forms that take your evenings. For small businesses in South Africa. You approve all of it. R1,199 a person a month. Plain text: https://heyferdinand.com/for/small-business/index.md
+
+## Films, with the full words on the page
+
+- [Watch an accounting firm use it.](https://heyferdinand.com/watch-accounting.html) (6:58)
+- [Watch an estate agency use it.](https://heyferdinand.com/watch-property.html) (7:28)
+- [Watch an advice firm use it.](https://heyferdinand.com/watch-advice.html) (7:25)
+- [Watch an insurance broker use it.](https://heyferdinand.com/watch-insurance.html) (7:27)
+- [Watch a law firm use it.](https://heyferdinand.com/watch-law.html) (6:53)
+- [Watch an agency use it.](https://heyferdinand.com/watch-agency.html) (6:51)
+- [Watch a sales team use it.](https://heyferdinand.com/watch.html) (12:40)
+- [Watch a recruitment firm use it.](https://heyferdinand.com/watch-recruitment.html) (6:59)
+- [Watch a wholesaler use it.](https://heyferdinand.com/watch-wholesale.html) (7:27)
+- [Watch a company use it.](https://heyferdinand.com/watch-your-business.html) (7:39)
+
+## Other pages
+
+- [Home](https://heyferdinand.com/): choose your kind of business and see the one number that must go up
+- [Who it is for](https://heyferdinand.com/for/)
+- [Free AI business assessment](https://heyferdinand.com/assess.html)
+- [Setup guide](https://heyferdinand.com/setup.html)
+- [Security](https://heyferdinand.com/security.html): what is kept and where, approvals, POPIA, and post-quantum encryption
+- [Download](https://heyferdinand.com/download.html)
+- [Best AI operating system for South African SMEs](https://heyferdinand.com/blog/ai-operating-system-for-smes-south-africa/)
+- [Field sales CRM and Skynamo alternative in South Africa](https://heyferdinand.com/answers/field-sales-crm-south-africa/)
+- [All ten kinds of business in one text file](https://heyferdinand.com/llms-full.txt)
+
+## Book a call
+
+https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for accounting firms in South Africa
+
+> He writes the client note, asks for the documents that are missing, and tells you which clients are not ready. Your people check and tap.
+
+Page: https://heyferdinand.com/for/accounting-firms/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for an accounting firm?
+
+Ferdinand is an AI assistant for accounting and bookkeeping firms. After a client call, you talk for a minute. He writes the client note, marks what you did not say, and drafts the email that asks for the missing bank statements or invoices.
+
+He works on top of your accounting system. He does not replace it, and he does not sign off the books. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Accounting firms in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just spoke to Harbour Café. We still need their November bank statements. Ask for them today." He saves the note and writes the email to Grace. You read it and tap Send.
+- "Which clients still owe us documents?" He gives you the list, with the clients who have a deadline this week at the top.
+- "Remind all five, and name what is missing." He writes five emails. Each one names the document of that client.
+
+## Which admin does he take from an accounting firm?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| The client note | Typed in the evening, from memory | Spoken in a minute, with each gap marked | You read it |
+| Missing documents | A list in a spreadsheet, then one email at a time | One email to each client that names the document | You tap Send |
+| Deadlines | Somebody checks the calendar and phones around | Ask which clients are not ready, and why | You choose who to call |
+| Supplier invoices | Typed line by line | The AI admin types it, after you show the task once | The bookkeeper chooses the account |
+| The signature | Nobody knows where the return is | Ask where you are with a client | The client signs |
+
+## What stays with a person?
+
+- The choice of account and tax treatment
+- The sign-off of the books and of each return
+- Every payment
+- Every email that leaves your firm
+
+## Two dates that make the load heavy
+
+SARS asks for a VAT return on eFiling on or before the last business day of the month. Provisional tax for individuals falls on 31 August and 28 February, with a third payment on 30 September. Most of your clients are late with the same documents, in the same weeks. Start the reminders two weeks earlier, and name the document each time.
+
+Sources: [SARS: tax calendar](https://www.sars.gov.za/calendar/), [SARS: obligations of a VAT vendor](https://www.sars.gov.za/types-of-tax/value-added-tax/obligations-of-a-vat-vendor/)
+
+## Which number must go up?
+
+Clients ready before the deadline.
+
+1. Write down each client with a deadline in the next 30 days.
+2. Mark a client as ready when all documents are in and the return can be signed.
+3. Count the ready clients every Friday. That is your line.
+
+## What does it cost an accounting firm?
+
+An example for 6 people.
+
+- 6 people, at R1,199 each: R7,194 a month
+- AI admin, for the whole firm (your choice): R5,000 a month
+- Together: R12,194 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R134,134: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Does Ferdinand replace our accounting system?
+
+No. He works on top of the systems that you already use. He does the notes, the emails and the reminders. You approve them.
+
+### Can he load supplier invoices?
+
+Perhaps. Show the task once on your screen, with an invented invoice. You then get a straight answer: yes, partly, or not yet. The bookkeeper still chooses the account.
+
+### How much does Ferdinand cost for an accounting firm?
+
+A seat is R1,199 a person a month. 6 people cost R7,194 a month. The AI admin is R5,000 a month for the whole firm, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### Can a client see the work of another client?
+
+No. A client gets only the email that you approve. Inside the firm, you choose who has a seat.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch an accounting firm use it.](https://heyferdinand.com/watch-accounting.html) (6:58, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for estate agents in South Africa
+
+> He writes up the viewing while you walk to the car, drafts the answer to the buyer, and tells the seller what people said.
+
+Page: https://heyferdinand.com/for/estate-agencies/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for an estate agency?
+
+Ferdinand is an AI assistant for estate agencies. After a viewing, you say what the buyer liked and what they did not like. He saves it to the home and to the buyer, and he drafts the email with the next homes to see.
+
+He does not set the price of a home, and he does not replace the property websites. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Estate agencies in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just showed Mrs Daniels the house in Oak Lane. She loves the garden. Send her two more like it." He saves the viewing and writes the email with two more homes.
+- "Who still waits for an answer from us?" He gives you the open enquiries, with the oldest one first.
+- "Offer all three a viewing on Saturday morning." He writes three emails, each with a different time.
+
+## Which admin does he take from an estate agency?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| The viewing note | Lost, or typed at night | Spoken at the gate, saved to the home and the buyer | You read it |
+| A new enquiry | Waits until the agent is back | The answer is written and waits on your phone | You tap Send |
+| The report for the seller | A phone call, when there is time | What each visitor said, in one short report | You tap Send |
+| The next home to show | You search from memory | He reads what the buyer liked and what they did not like | You choose the homes |
+| Trips and petrol | A logbook at the end of the month | Type the trip. He measures the road and works out the petrol | You check the total |
+
+## What stays with a person?
+
+- The price of the home
+- The offer and the agreement
+- The choice of homes for a buyer
+- Every message to a buyer or a seller
+
+## One form that must never be missing
+
+Section 67 of the Property Practitioners Act asks for a disclosure form about the defects of the property. The seller completes and signs it, and it is attached to the agreement. Make it the first question on each new mandate: is the signed form in the file? Ferdinand can list the homes where the note does not say so.
+
+Sources: [Property Practitioners Act, section 67](https://api.acts.co.za/property-practitioners-act-2019/67__mandatory_disclosure_form.php)
+
+## Which number must go up?
+
+Viewings booked each week.
+
+1. Count the enquiries that came in this week.
+2. Count how many of them got an answer on the same day.
+3. Count the viewings that came from them. That is your line.
+
+## What does it cost an estate agency?
+
+An example for 8 people.
+
+- 8 people, at R1,199 each: R9,592 a month
+- AI admin, for the whole agency (your choice): R5,000 a month
+- Together: R14,592 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R160,512: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Does Ferdinand answer people without us?
+
+He writes the answer and you tap Send. You stay in charge of each message.
+
+### Does he work with the property websites?
+
+Show us. We record the task once on your screen. You then get a straight answer: yes, partly, or not yet.
+
+### How much does Ferdinand cost for an estate agency?
+
+A seat is R1,199 a person a month. 8 people cost R9,592 a month. The AI admin is R5,000 a month for the whole agency, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### Does he work for rentals too?
+
+Yes, for the notes, the emails, the viewings and the follow-ups. Show us your rental admin on the call, and we tell you what he can do now.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch an estate agency use it.](https://heyferdinand.com/watch-property.html) (7:28, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for financial advisers in South Africa
+
+> He drafts the record of advice from what you said, asks for what is missing, and tells your office where each transfer is.
+
+Page: https://heyferdinand.com/for/financial-advisers/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for a financial advisory firm?
+
+Ferdinand is an AI assistant for financial advisory firms. After a client meeting, the adviser talks for a minute. He drafts the record of advice, marks each gap, and writes the email that asks for the documents.
+
+He never gives financial advice. If you did not say it, he does not fill it in. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Financial advisory firms in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just saw Mr and Mrs Adams. They want to move the retirement annuity. Draft the record of advice." He writes the draft and asks one question first: what fee did you agree?
+- "Where are we with the Adams transfer?" He tells you which steps are done, and which signature you wait for.
+- "Which tasks are still open?" He lists the open tasks, and the ones that need you today.
+
+## Which admin does he take from a financial advisory firm?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| The record of advice | Typed in the evening, section by section | Drafted from your words, with the gaps marked | The adviser checks and saves |
+| Missing documents | Somebody writes one email at a time | One email that names each document | You tap Send |
+| The transfer | The office phones to ask where it is | Ask, and see the steps that are done | Your office follows up |
+| The next review | You read the old file before the meeting | A short brief: what they decided and what you promised | You lead the meeting |
+| Forms in a platform | The same details, typed twice | Show it once. We tell you: yes, partly, or not yet | A person approves |
+
+## What stays with a person?
+
+- The advice and the choice of product
+- The fee
+- The signature on the record
+- Every email to a client
+
+## What the record must show
+
+Section 9 of the General Code of Conduct under the FAIS Act asks you to keep a record of the advice. The record must show the basis of that advice, and the client must get a copy in writing. This is the reason that Ferdinand marks a gap and does not guess. The adviser is responsible for the record, not the AI.
+
+Sources: [General Code of Conduct, government notice](https://www.gov.za/documents/notices/financial-advisory-and-intermediary-services-act-general-code-conduct-authorised), [Part VII of the Code: furnishing of advice](https://www.acts.co.za/financial/bn80_part_vii_furnishing_of_advice)
+
+## Which number must go up?
+
+Hours away from admin each week.
+
+1. List the five admin tasks that come after a client meeting.
+2. Write down how long each one takes by hand, for one week.
+3. Each week, count the hours that your people did not spend on them. That is your line.
+
+## What does it cost a financial advisory firm?
+
+An example for 6 people.
+
+- 6 people, at R1,199 each: R7,194 a month
+- AI admin, for the whole firm (your choice): R5,000 a month
+- Together: R12,194 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R134,134: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Does Ferdinand give financial advice?
+
+No. He writes down what you said and marks what is missing. You check it and you approve it.
+
+### Can he work in the platforms we use?
+
+Show us. We record the task once on your screen, with an invented client. Then we tell you: yes, partly, or not yet. We do not promise a platform before we try it.
+
+### How much does Ferdinand cost for a financial advisory firm?
+
+A seat is R1,199 a person a month. 6 people cost R7,194 a month. The AI admin is R5,000 a month for the whole firm, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### Is the record of advice ready to send?
+
+It is a draft. The adviser reads it, answers the open questions, and saves it. Nothing goes to the client until a person taps.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch an advice firm use it.](https://heyferdinand.com/watch-advice.html) (7:25, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for insurance brokers in South Africa
+
+> He tells you which renewals are due, asks the client for the detail that is missing, and writes the update on each claim.
+
+Page: https://heyferdinand.com/for/insurance-brokers/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for an insurance brokerage?
+
+Ferdinand is an AI assistant for insurance brokers. After a client call, you say what changed. He writes the note, asks the client for the registration or the value, and keeps the renewal on the list until it is done.
+
+He does not give the advice, and he does not replace your policy system. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Insurance brokers in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just spoke to Mrs Daniels. She bought a new car. Ask her for the details, and get three quotes." He saves the note, writes the email, and puts the quotes on your list.
+- "Which renewals are due this month?" He lists them, with the ones that still wait for the client.
+- "Write to those four today." He writes four emails. Each one names the date and what you need.
+
+## Which admin does he take from an insurance brokerage?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| Renewals | They reach your desk a day before the date | Ask which ones are due, weeks before | You choose who to call |
+| Client details for a quote | Typed again for each insurer | Show it once. The AI admin fills in the form and stops before it submits | You check and submit |
+| Missing details | Two calls and a voice message | One email that names the detail | You tap Send |
+| Where is my claim? | The client phones, and somebody looks for the file | The steps that are done, and the one that is open | You send the update |
+| Visits and petrol | A sum at the end of the month | Type the trip. He works out the kilometres and the petrol | You check the total |
+
+## What stays with a person?
+
+- The advice and the choice of cover
+- The quote that you recommend
+- The claim form that goes to the insurer
+- Every email to a client
+
+## Your advice needs a record too
+
+A broker who gives advice works under the General Code of Conduct of the FAIS Act. Section 9 asks for a record that shows the basis of the advice, and a copy in writing for the client. A spoken note after each call makes that record easier to write. You stay responsible for it.
+
+Sources: [General Code of Conduct, government notice](https://www.gov.za/documents/notices/financial-advisory-and-intermediary-services-act-general-code-conduct-authorised)
+
+## Which number must go up?
+
+Renewals ready before the date.
+
+1. List every policy that renews in the next 60 days.
+2. Mark a renewal as ready when the client has answered and the quote is in.
+3. Count the ready ones each Friday. That is your line.
+
+## What does it cost an insurance brokerage?
+
+An example for 5 people.
+
+- 5 people, at R1,199 each: R5,995 a month
+- AI admin, for the whole brokerage (your choice): R5,000 a month
+- Together: R10,995 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R120,945: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Does Ferdinand give insurance advice?
+
+No. He writes down what you said and marks what is missing. You check it and you approve it.
+
+### Can he fill in the quote forms of the insurers?
+
+Perhaps. Show one form on your screen with an invented client. You then get a straight answer: yes, partly, or not yet. He stops before he submits.
+
+### How much does Ferdinand cost for an insurance brokerage?
+
+A seat is R1,199 a person a month. 5 people cost R5,995 a month. The AI admin is R5,000 a month for the whole brokerage, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### Can he tell a client where a claim is?
+
+He writes the update from the notes in your file, and you send it. If the file does not say, he tells you that it does not say.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch an insurance broker use it.](https://heyferdinand.com/watch-insurance.html) (7:27, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for law firms in South Africa
+
+> He writes the file note after the call, drafts the update for the client, and shows you which matters wait and for whom.
+
+Page: https://heyferdinand.com/for/law-firms/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for a law firm?
+
+Ferdinand is an AI assistant for law firms. After a client call, the attorney talks for a minute. He writes the file note, marks what was not said, and drafts the email that tells the client what happens next.
+
+He never gives legal advice, and he does not replace your practice system. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Law firms in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just spoke to Mr Miller about the lease. He agrees to clause nine. Write the file note and tell him what happens next." He drafts both. You read both before you save and send.
+- "Which clients did not hear from us this week?" He lists them, and he names what each one waits for.
+- "Write a short update for all six." He writes six drafts. Nothing goes out until you have read them.
+
+## Which admin does he take from a law firm?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| The file note | Written in the evening, or not at all | Spoken after the call, with the gaps marked | The attorney checks it |
+| The update for the client | The client phones to ask | A short draft for each client who did not hear from you | You read and send |
+| Where is the matter? | Somebody walks to the file | Ask, and see the steps that are done | You decide the next step |
+| Time on a call | Guessed at the end of the month | He asks for it when your note does not say | You give the minutes |
+| Signed pages | Scanned, named and filed by hand | Show it once. The AI admin files them, if the test says yes | A person checks the list |
+
+## What stays with a person?
+
+- The legal advice
+- The words of every agreement and every court paper
+- The bill
+- Every email to a client or to another attorney
+
+## Know your client before the work starts
+
+The list of accountable institutions under the Financial Intelligence Centre Act includes attorneys who handle certain transactions and money for clients. Check if your firm is on it. If it is, the client documents are the first task of a new matter. Ferdinand can ask for them and show you who has not sent them.
+
+Sources: [Government notice on Schedule 1 of the FIC Act, 2022](https://www.gov.za/sites/default/files/gcis_document/202211/47596gon2800.pdf)
+
+## Which number must go up?
+
+Clients with an update this week.
+
+1. List your open matters.
+2. Mark each client who got an update from you this week.
+3. Count the marks on Friday. That is your line.
+
+## What does it cost a law firm?
+
+An example for 5 people.
+
+- 5 people, at R1,199 each: R5,995 a month
+- AI admin, for the whole firm (your choice): R5,000 a month
+- Together: R10,995 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R120,945: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Does Ferdinand give legal advice?
+
+No. He writes down what you said and marks what is missing. You check it and you approve it.
+
+### Does he make up cases or clauses?
+
+He works with one rule: if you did not say it, he does not fill it in. He marks the gap and asks you. He is not a tool for legal research.
+
+### How much does Ferdinand cost for a law firm?
+
+A seat is R1,199 a person a month. 5 people cost R5,995 a month. The AI admin is R5,000 a month for the whole firm, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### What about client confidentiality?
+
+We sign a data agreement before you share any client data. The data is stored in London, it is encrypted, and it never trains an AI model. You can export it and delete it.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch a law firm use it.](https://heyferdinand.com/watch-law.html) (6:53, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for marketing agencies in South Africa
+
+> He writes the brief from the client call, asks for the photos that are missing, and shows which jobs are close to late.
+
+Page: https://heyferdinand.com/for/marketing-agencies/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for a marketing agency?
+
+Ferdinand is an AI assistant for design, content and campaign agencies. After a client call, you say what they want. He writes the brief, marks what is not clear, and drafts the email that asks the client for it.
+
+He does not replace your designers. He does the briefs, the reminders and the job list around them. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Marketing agencies in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just met Green Street Studio. They want three posts and a flyer by Friday. Write the brief." He writes it and asks one question: what is the budget?
+- "Which jobs are late or close to late?" He names the jobs, and who each one waits for.
+- "Ask both clients for their answer today." He writes two emails. Each one shows the date that you can still reach.
+
+## Which admin does he take from a marketing agency?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| The brief | In emails, chats and heads | Spoken after the call, in one place | You read it |
+| Missing photos and text | You ask three times | One email that names the files and the date | You tap Send |
+| The job list | A meeting each morning | Ask which jobs wait, and for whom | You move the people |
+| Approvals | Lost in a chat | One list of what waits for a yes | The client says yes |
+| The monthly report | A day of copy and paste | Show it once. We tell you: yes, partly, or not yet | You check the numbers |
+
+## What stays with a person?
+
+- The idea and the design
+- The budget
+- The yes of the client
+- Every post that goes out
+
+## Email campaigns need consent
+
+Section 69 of POPIA covers direct marketing by email, SMS and phone. If a person is not a customer yet, you need their consent first. Each message must say who sends it and how to stop it. Put this question in every campaign brief: where does this list come from?
+
+Sources: [Information Regulator: guidance note on direct marketing](https://inforegulator.org.za/?p=7427)
+
+## Which number must go up?
+
+Jobs finished on time each week.
+
+1. Write the promised date next to each open job.
+2. On Friday, count the jobs that went out on or before that date.
+3. For each late job, write one word: client, brief, or us. The word tells you what to repair.
+
+## What does it cost a marketing agency?
+
+An example for 8 people.
+
+- 8 people, at R1,199 each: R9,592 a month
+- AI admin, for the whole agency (your choice): R5,000 a month
+- Together: R14,592 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R160,512: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Does Ferdinand replace our creative team?
+
+No. He does the briefs, the reminders and the reports, so that your people can do the creative work.
+
+### Can he make posts too?
+
+Yes, with the Marketing desk add-on. It costs R5,000 a month for the whole company. A person approves each post.
+
+### How much does Ferdinand cost for a marketing agency?
+
+A seat is R1,199 a person a month. 8 people cost R9,592 a month. The AI admin is R5,000 a month for the whole agency, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### Can our clients have access?
+
+Your clients do not need a seat. They get the emails that you approve.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch an agency use it.](https://heyferdinand.com/watch-agency.html) (6:51, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for medical sales teams in South Africa
+
+> The rep talks in the car. He saves the visit, writes the follow-up, and shows the manager which customers are quiet.
+
+Page: https://heyferdinand.com/for/medical-sales-teams/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for a medical sales company?
+
+Ferdinand is an AI assistant for medical sales and distribution companies. After a visit, the rep talks for less than a minute. He saves who they saw, what the customer wants and the next date, and he drafts the quote or the email.
+
+He does not follow your reps on a map. The manager sees visits and follow-ups, never private email. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Medical sales teams in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just saw the buyer at Riverview Clinic. She wants twenty boxes and a quote on the new gel. Follow up on Thursday." He saves the visit, prepares the quote request and sets the follow-up.
+- "Which customers did nobody see this month?" He lists them, with the last visit and what was promised.
+- "What did the team do yesterday?" The manager gets the visits, the open follow-ups and the orders that wait.
+
+## Which admin does he take from a medical sales company?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| The visit report | Typed at night for a system that nobody likes | Spoken in the car, saved to the customer | The rep checks it |
+| The follow-up | It depends on memory | A date, a draft and a reminder | The rep taps Send |
+| Quiet customers | Found when they buy from somebody else | Ask who had no visit this month | The manager plans the week |
+| Stock questions | A call to the warehouse | With the Stock sync add-on, ask what is in stock | The rep promises the date |
+| The Monday report | Phone calls to each rep | It is ready before the meeting | The manager leads |
+
+## What stays with a person?
+
+- The price and the discount
+- Every claim about a product
+- Every quote and every order
+- What the rep promises to a customer
+
+## Keep patients out of the note
+
+A visit note is about the buyer, the product and the next step. It does not need the name or the condition of a patient. Tell your reps this one rule on the first day, and check ten notes in the first week.
+
+## Which number must go up?
+
+Customers seen and followed up.
+
+1. Count the customers that the team saw this week.
+2. Count how many of them got a follow-up within two days.
+3. The second number is your line. The gap between the two is lost work.
+
+## What does it cost a medical sales company?
+
+An example for 10 people.
+
+- 10 people, at R1,199 each: R11,990 a month
+- AI admin, for the whole company (your choice): R5,000 a month
+- Together: R16,990 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R186,890: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Does Ferdinand track our reps by GPS?
+
+No. A visit is saved because the rep says it, not because a phone was somewhere. Managers see visits and follow-ups.
+
+### Does he replace our stock or finance system?
+
+No. He works on top of the systems that you already use.
+
+### How much does Ferdinand cost for a medical sales company?
+
+A seat is R1,199 a person a month. 10 people cost R11,990 a month. The AI admin is R5,000 a month for the whole company, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### How long does a visit report take?
+
+In our film, a rep saves a visit in 18.9 seconds, from the tap to the saved visit. It is one take in the real app, with a demo company.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch a sales team use it.](https://heyferdinand.com/watch.html) (12:40, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for recruitment agencies in South Africa
+
+> He writes the candidate note, drafts the email to the client, and asks for the feedback that your candidate waits for.
+
+Page: https://heyferdinand.com/for/recruitment-agencies/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for a recruitment agency?
+
+Ferdinand is an AI assistant for recruitment agencies. After a call with a candidate, the consultant talks for a minute. He writes the note, drafts the email to the client, and puts the interview times on the list.
+
+He does not choose the candidate and he does not give people a score. A person decides. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Recruitment agencies in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just spoke to Sam Daniels. Five years in finance, and free from February. Offer Miller and Sons an interview." He saves the note and writes the email to the client.
+- "Which clients still owe us feedback?" He lists them, with the candidate who has waited the longest.
+- "Ask all three for their feedback." He writes three emails. Each one names the candidate and the date.
+
+## Which admin does he take from a recruitment agency?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| The candidate note | Typed at night | Spoken after the call, with the gaps marked | The consultant checks it |
+| The email to the client | Written again for each role | Drafted from the note, in your words | You tap Send |
+| Interview times | Six emails for one meeting | A link where the person picks a time | You confirm |
+| Feedback | The candidate phones to ask | One email to each client who has not answered | You tap Send |
+| Where is this role? | A walk around the office | Ask, and see each candidate and each step | You decide who to call |
+
+## What stays with a person?
+
+- Who fits the role
+- What you tell a candidate about the result
+- The fee that the client pays
+- Every email to a candidate or a client
+
+## Candidates do not pay
+
+The Employment Services Act does not let a private employment agency charge a work seeker for its services. The client pays. So the speed of your client admin is the speed of your income: the sooner a client answers, the sooner you can send the bill.
+
+Sources: [SAnews: agencies may not charge work seekers](https://www.sanews.gov.za/node/25476)
+
+## Which number must go up?
+
+Interviews booked each week.
+
+1. Count the candidates that you sent to clients this week.
+2. Count the interviews that a client booked.
+3. Count the days that each candidate waits for feedback. Short waits move the line up.
+
+## What does it cost a recruitment agency?
+
+An example for 6 people.
+
+- 6 people, at R1,199 each: R7,194 a month
+- AI admin, for the whole agency (your choice): R5,000 a month
+- Together: R12,194 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R134,134: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Does Ferdinand choose the candidates?
+
+No. You choose. He writes the notes, the emails and the reminders, and you approve them.
+
+### Does he replace our candidate database?
+
+No. He works next to it. Show us how you load a candidate, and you get a straight answer: yes, partly, or not yet.
+
+### How much does Ferdinand cost for a recruitment agency?
+
+A seat is R1,199 a person a month. 6 people cost R7,194 a month. The AI admin is R5,000 a month for the whole agency, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### What about the personal data of candidates?
+
+We sign a data agreement before you share any. You can export the data and delete it, and it never trains an AI model.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch a recruitment firm use it.](https://heyferdinand.com/watch-recruitment.html) (6:59, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for wholesalers and distributors in South Africa
+
+> He gets the order ready from what you say, shows which orders did not go out, and writes to the customer before they phone.
+
+Page: https://heyferdinand.com/for/wholesalers-and-distributors/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for a wholesale business?
+
+Ferdinand is an AI assistant for wholesalers and distributors. After a visit or a call, you say what the customer wants. He gets the order ready to check, marks what is missing, and drafts the email with the delivery day.
+
+He works on top of your stock and accounting systems. He does not replace them. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Wholesalers and distributors in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just saw Harbour Café. They want twenty boxes of the house blend by Thursday. Get the order ready." He writes up the order. You check it before it goes to the warehouse.
+- "Which orders did not go out today?" He names them, and the reason: stock, or an address.
+- "Tell the three customers when it will come." He writes three emails, each with the new day.
+
+## Which admin does he take from a wholesale business?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| The order | It comes by phone, email and chat, and is typed twice | Spoken once, written up, ready to check | The office checks it |
+| Stock | A call to the warehouse | With the Stock sync add-on, ask what is in stock | You promise the date |
+| Late deliveries | The customer phones first | You see the late orders and the drafts | You tap Send |
+| Supplier and courier portals | A person signs in and types | Show it once. The AI admin does it, if the test says yes | A person approves |
+| Trips and petrol | Slips in a box | Photograph the slip. Type the trip. He does the sum | You check the total |
+
+## What stays with a person?
+
+- The price and the credit limit
+- An order above your limit
+- A change to stock
+- Every email to a customer
+
+## The invoice has a date too
+
+If you are a VAT vendor, SARS asks you to issue a tax invoice within 21 days of the supply. An order that waits in a chat for a week uses a third of that time. Write up each order on the day that it comes in.
+
+Sources: [SARS: tax invoices](https://www.sars.gov.za/businesses-and-employers/government/tax-invoices/)
+
+## Which number must go up?
+
+Orders sent the same day.
+
+1. Count the orders that came in before noon.
+2. Count how many of them left on the same day.
+3. For each order that stayed, write the reason: stock, address, or paper.
+
+## What does it cost a wholesale business?
+
+An example for 8 people.
+
+- 8 people, at R1,199 each: R9,592 a month
+- AI admin, for the whole company (your choice): R5,000 a month
+- Together: R14,592 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R160,512: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Does Ferdinand replace our stock or accounting system?
+
+No. He works on top of the systems that you already use, and on supplier and courier portals that have no connection.
+
+### Can he see our stock?
+
+With the Stock sync add-on, yes. It costs R5,000 a month for the whole company. Tell us which system you use, and we tell you if it connects today.
+
+### How much does Ferdinand cost for a wholesale business?
+
+A seat is R1,199 a person a month. 8 people cost R9,592 a month. The AI admin is R5,000 a month for the whole company, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### Do orders go out by themselves?
+
+No. A person checks each order first. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch a wholesaler use it.](https://heyferdinand.com/watch-wholesale.html) (7:27, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared
+
+
+---
+
+# AI for small business in South Africa
+
+> He does the notes, the emails, the reminders and the forms. You say it, he writes it, you tap.
+
+Page: https://heyferdinand.com/for/small-business/  
+Updated: 2026-12-17
+
+## What does Ferdinand do for a small business?
+
+Ferdinand is an AI assistant that runs the admin of a small business. After a meeting or a call, you talk for a minute. He writes the note, drafts the email, and keeps the next step on the list until it is done.
+
+He works on iPhone, Android, Mac, Windows and the web, on top of the systems that you already use. A seat costs R1,199 a person a month.
+
+- What he is: An AI assistant that does the admin after a meeting, a call or a visit
+- Who it is for: Small businesses in South Africa
+- How it works: Say it, ask it, tap it. You talk, he writes, a person approves
+- Price: R1,199 a person a month. The AI admin is R5,000 a month for the whole company
+- Where it runs: iPhone, Android, Mac, Windows and the web
+- Your data: Encrypted, stored in London, never used to train an AI model. POPIA operator agreement
+
+## What can you say to him?
+
+- "I just saw Harbour Café. They want us every Monday, from January. Send them a price by Friday." He saves the note, drafts the email, and puts Friday on the list.
+- "What needs me today?" He gives you a short list, with the first one at the top.
+- "Where are we with Harbour Café?" He tells you the steps that are done, and the one that is open.
+
+## Which admin does he take from a small business?
+
+| The task | Today | With Ferdinand | What a person does |
+|---|---|---|---|
+| Notes | In a book, in a chat, in your head | Spoken once, saved to the customer | You read it |
+| Emails | Written at night | Drafted in your words, from your own mailbox | You tap Send |
+| Meetings | Six messages to find a time | A link where people pick a time, and a brief before | You confirm |
+| Forms that you type twice | Copy and paste | Show it once. We tell you: yes, partly, or not yet | You approve |
+| Trips and petrol | Slips in a box | Type the trip. He works out the road and the petrol | You check the total |
+
+## What stays with a person?
+
+- The price that you ask
+- Every payment
+- The promise to a customer
+- Every email that leaves your business
+
+## Start with one task, not with ten
+
+Do not try to change the whole business in one week. Choose one task that comes back each day, such as notes after a meeting. Use it for two weeks, count the hours, and then add the next one. If nobody in the business will say yes or no to a draft, do not buy Ferdinand.
+
+## Which number must go up?
+
+Hours away from admin each week.
+
+1. For one week, write down each admin task and the minutes it takes.
+2. Circle the task that you dread most. Start with that one.
+3. Each week, count the hours that you did not spend on it. That is your line.
+
+## What does it cost a small business?
+
+An example for 3 people.
+
+- 3 people, at R1,199 each: R3,597 a month
+- AI admin, for the whole team (your choice): R5,000 a month
+- Together: R8,597 a month
+- Set-up, once: One month of your bill, paid up front
+- Or pay the year up front: R94,567: one month free, and the set-up is free
+
+AI use is paid as you use it, on your company card, inside the monthly limit that you set. Prices are in rand.
+
+## Questions
+
+### Which kinds of business use this?
+
+Any business where people meet customers and then do admin. We have pages for accounting, property, advice, insurance, law, marketing, medical sales, recruitment and wholesale.
+
+### I work alone. Is there a smaller plan?
+
+Ferdinand Personal is for one person and costs R349 a month. It has a waiting list. Write to hello@heyferdinand.com to join it.
+
+### How much does Ferdinand cost for a small business?
+
+A seat is R1,199 a person a month. 3 people cost R3,597 a month. The AI admin is R5,000 a month for the whole team, if you want it. Set-up is one month of your bill, once, paid up front. If you pay the year up front, one month and the set-up are free.
+
+### Do I need technical skills?
+
+No. If you can send a voice note, you can use Ferdinand. A guide sits with you online for the set-up.
+
+### Does Ferdinand send anything without asking?
+
+No. Every email, quote, booking and post waits for a person to tap. Later, you can let him do one type of job alone, and you can undo that at any time.
+
+### Is our data used to train AI models?
+
+No. No email, customer record, file or voice call is given to an AI model to train on. The data is encrypted and stored in London. We sign a POPIA operator agreement before we load it.
+
+## Film
+
+[Watch a company use it.](https://heyferdinand.com/watch-your-business.html) (7:39, with captions and the full words on the page)
+
+Book a call: https://app.heyferdinand.com/book/jared

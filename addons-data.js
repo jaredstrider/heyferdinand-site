@@ -12,17 +12,17 @@ window.FERDINAND_ADDONS = {
   captureSprintAnnualWaived: true,
   items: [
     {
-      id: "sales", name: "Sales Outbound & CRM", icon: "hp-lion", color: "#1E86FC",
+      id: "sales", name: "Sales Outbound & CRM", icon: "hp-lion", color: "#56718F",
       line: "Finds new accounts, prepares pre-visit whispers, writes first emails, and tracks live team pipeline.",
       points: ["New accounts found automatically from your territory", "Margin-checked quotes and first emails wait for one tap", "Predictive team pipeline with zero GPS tracking"]
     },
     {
-      id: "marketing", name: "Marketing Desk", icon: "hp-rhino", color: "#8F59F9",
+      id: "marketing", name: "Marketing Desk", icon: "hp-rhino", color: "#7C6283",
       line: "Turns real field objections from rep visits into brand-checked LinkedIn posts, collateral, and AI search updates.",
-      points: ["Field-driven posts and brochures from your brand kit", "Google and AI search checks with prioritized fixes", "Every post waits for human approval"]
+      points: ["Field-driven posts and brochures from your brand kit", "Google and AI search checks with prioritized fixes", "A board of 12 AI marketing advisers, and you choose who sits on it", "Every post waits for human approval"]
     },
     {
-      id: "bots", name: "Hybrid AI Bots (API + CDP + Vision)", icon: "hp-leopard", color: "#14C16F",
+      id: "bots", name: "Hybrid AI Bots (API + CDP + Vision)", icon: "hp-leopard", color: "#64805F",
       line: "API-first automation across 55+ apps, plus CDP & Vision cloud computers for legacy supplier and courier portals. Scales per bot and AWU.",
       points: ["Compiles repeated portal workflows into fast, deterministic code", "Autonomous Work Units (AWUs) run inside your exact monthly spend cap", "Watch any bot live, audit every step, or take over in one click"]
     },
@@ -32,7 +32,7 @@ window.FERDINAND_ADDONS = {
       points: ["Live depot and hospital bin checks in 4 seconds", "Automatic expiry, lot traceability, and rotation alerts"]
     },
     {
-      id: "finance", name: "Finance Continuous Close", icon: "hp-buffalo", color: "#F59312",
+      id: "finance", name: "Finance Continuous Close", icon: "hp-buffalo", color: "#A17C3F",
       line: "Daily remittance splitting, 3-way supplier invoice matching, fraud checks, and context-aware debtor chases.",
       points: ["Pauses debtor chases automatically when a rep logs a dispute", "Immutable approval and audit trail across every ledger write"]
     }

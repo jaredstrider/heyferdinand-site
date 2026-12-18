@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your first day with Ferdinand · Ferdinand</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d1c1a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="video.other">
+<meta property="og:title" content="Your first day with Ferdinand.">
+<meta property="og:description" content="Three minutes: sign in, make your SARS logbook, connect your email, talk to Ferdinand, and show a task to your AI admin.">
+<meta property="og:image" content="https://heyferdinand.com/assets/vsl/ferdinand-start-2026-12-16d-og.jpg">
+<meta name="description" content="Three minutes: sign in, make your SARS logbook, connect your email, talk to Ferdinand, and show a task to your AI admin.">
+<link rel="preload" href="/assets/fonts/SourceSerif4-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/page.css">
+<script src="/t.js" defer></script>
+<style>.chaps{display:flex;flex-wrap:wrap;gap:10px;margin-top:calc(18px*var(--z));max-width:var(--fw)}.chaps .btn2{font-size:calc(14px*var(--z));padding:.6em 1.05em;gap:.6em}.chaps span{color:var(--label2);font-weight:400;font-variant-numeric:tabular-nums}.chaps .on{background:rgba(255,255,255,.1);border-color:#77736a}@media(max-width:640px){.chaps{flex-wrap:nowrap;overflow-x:auto;max-width:none;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}.chaps .btn2{flex:none}}.todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:calc(44px*var(--z)) calc(64px*var(--z))}.todo h2{font-size:calc(26px*var(--z));line-height:1.2}.act .note a{color:var(--label);text-decoration:underline;text-underline-offset:3px}</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="fe" viewBox="0 0 100 100"><path fill-rule="evenodd" d="M49.0 19.0L43.8 19.8L39.4 21.4L35.0 24.0L31.2 27.5L28.2 31.8L26.2 36.2L25.2 41.2L25.1 46.5L26.6 52.7L29.6 58.4L32.8 62.2L35.7 64.5L39.6 67.0L41.6 69.6L42.2 71.8L42.8 77.5L42.5 84.8L42.9 86.4L43.8 88.2L46.4 90.5L53.3 93.1L58.5 95.8L60.9 95.9L63.0 95.0L64.4 93.4L65.0 91.1L64.8 89.7L64.1 88.1L59.6 83.9L57.7 80.8L57.2 77.2L58.1 70.4L59.0 68.6L60.1 67.3L65.2 63.9L68.1 61.3L71.6 56.5L73.4 52.7L74.5 48.8L75.0 44.9L74.8 40.8L73.8 36.2L71.8 31.8L69.2 28.0L66.1 24.9L62.5 22.4L58.2 20.4L53.6 19.3ZM15.1 23.0L11.8 23.6L9.1 24.7L6.7 26.2L4.5 28.4L2.8 30.9L1.7 33.6L1.1 36.3L1.1 39.4L1.6 42.2L2.5 44.6L7.2 51.3L10.8 59.7L13.7 62.5L15.9 63.5L17.9 63.9L20.4 63.9L23.0 63.2L25.1 62.0L26.8 60.3L24.3 55.6L22.9 52.0L22.0 47.5L21.8 43.6L22.1 39.8L23.1 35.5L24.6 31.7L26.8 27.6L24.2 25.5L21.7 24.1L18.6 23.2ZM83.2 23.0L80.3 23.5L77.6 24.4L75.1 25.9L73.2 27.6L75.9 32.8L77.1 36.3L78.0 40.5L78.2 44.4L77.9 48.4L76.8 52.7L75.3 56.5L73.2 60.1L74.9 62.0L77.8 63.5L80.5 64.0L83.5 63.7L86.9 62.1L89.5 59.3L92.6 51.7L96.7 46.0L97.8 43.9L98.7 41.1L99.0 37.8L98.7 34.9L97.8 32.1L96.1 29.1L94.3 27.1L91.9 25.2L89.2 23.9L86.3 23.2ZM39.4 38.2L40.7 38.3L42.1 38.8L43.1 39.8L43.7 41.2L43.7 42.8L43.1 44.2L42.1 45.2L40.7 45.7L39.4 45.8L37.9 45.2L36.9 44.2L36.3 42.8L36.3 41.3L36.8 39.9L38.0 38.7ZM59.4 38.2L61.0 38.3L62.3 39.0L63.3 40.0L63.8 41.5L63.6 43.0L63.1 44.2L62.1 45.2L60.7 45.7L59.2 45.7L58.0 45.2L57.0 44.3L56.3 42.8L56.3 41.3L56.8 39.9L57.8 38.9Z"/></symbol></defs></svg>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="Ferdinand home"><span class="brand-mark"><svg aria-hidden="true"><use href="#fe"/></svg></span><span>Ferdinand</span></a>
+    <nav class="nav-links" aria-label="Primary"><a href="/#how">Product</a><a href="/#hires">Add-ons</a><a href="/#pricing">Pricing</a><a href="/security.html">Security</a><a href="/download.html">Download</a></nav>
+    <div class="nav-r">
+      <a class="lg" href="https://app.heyferdinand.com/login">Log in</a>
+      <a data-call class="btn" href="https://app.heyferdinand.com/book/jared">Book a call</a>
+      <details class="menu"><summary>Menu</summary><div class="menu-pop"><a href="/#how">Product</a><a href="/#hires">Add-ons</a><a href="/#pricing">Pricing</a><a href="/security.html">Security</a><a href="/download.html">Download</a><a href="/watch.html">Watch the video</a><a href="https://app.heyferdinand.com/login">Log in</a></div></details>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="band film"><div class="wrap">
+  <h1>Your first day with Ferdinand.</h1>
+  <p class="sub">Three minutes: sign in, make your SARS logbook, connect your email, talk to Ferdinand, and show a task to your AI admin.</p>
+  <video controls playsinline preload="metadata" poster="assets/vsl/ferdinand-start-2026-12-16d.jpg">
+    <source src="assets/vsl/ferdinand-start-2026-12-16d.mp4" type="video/mp4">
+    <track kind="captions" src="assets/vsl/ferdinand-start-2026-12-16d.vtt" srclang="en" label="English">
+  </video>
+  <div class="chaps" role="group" aria-label="Jump to a part of the film">
+    <button type="button" class="btn2" data-at="9.6">Sign in<span>0:09</span></button>
+    <button type="button" class="btn2" data-at="27.1">SARS logbook<span>0:27</span></button>
+    <button type="button" class="btn2" data-at="112.2">Connect your email<span>1:52</span></button>
+    <button type="button" class="btn2" data-at="126.1">Ask by voice<span>2:06</span></button>
+    <button type="button" class="btn2" data-at="149.7">Show a task<span>2:29</span></button>
+    <button type="button" class="btn2" data-at="180.2">Training<span>3:00</span></button>
+  </div>
+  <div class="act">
+    <a class="btn" href="https://app.heyferdinand.com/login">Open Ferdinand</a>
+    <p class="note">The company and the people in the film are invented. Are you stuck? Press Talk and ask, or write to <a href="mailto:hello@heyferdinand.com">hello@heyferdinand.com</a>.</p>
+  </div>
+</div></section>
+<section class="band"><div class="wrap">
+  <div class="todo">
+    <section><h2>Sign in</h2><ol class="steps"><li>Open app.heyferdinand.com and type your work email.</li><li>Press Forgot password, then Send reset code. A six-digit code comes to your email.</li><li>Type the code and choose a password.</li></ol></section>
+    <section><h2>SARS logbook</h2><ol class="steps"><li>Open Customers, then Trips and fuel, then SARS logbook.</li><li>Choose your spreadsheet. One file can hold more than one car.</li><li>Type the address where your trips start.</li><li>Type the real address for each place that has no address yet.</li><li>Look at the days to check: home to office, and days longer than the road.</li><li>Press Download for SARS. Keep the file for five years.</li></ol></section>
+    <section><h2>Connect your email</h2><ol class="steps"><li>Open Settings, then Connected apps.</li><li>Choose Google, Microsoft Outlook or another email, and press Connect.</li><li>Sign in as you always do. Nothing is sent without your yes.</li></ol></section>
+    <section><h2>Talk to Ferdinand</h2><ol class="steps"><li>Press Talk, on the phone or on the computer.</li><li>Say what you want in your own words. For example: "Add a new customer", or "What do I have today?"</li><li>Ask "How do I do that?" at any time. Ferdinand shows you.</li></ol></section>
+    <section><h2>Show a task to your AI admin</h2><ol class="steps"><li>Use Chrome or Edge on a computer. Open Team, then Show a task.</li><li>Type what the task is, switch on the two lines, and press Choose the screen.</li><li>Do the work as you always do, and say what you do.</li><li>Use a test client with an invented name. Never use a real client file.</li><li>Press Stop. You see which steps the AI admin can do.</li></ol></section>
+    <section><h2>Training</h2><ol class="steps"><li>Open Settings, then Training.</li><li>Do one short lesson a day. You finish each lesson when you do it in the app.</li></ol></section>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="/" style="font-size:17px"><span class="brand-mark" style="width:24px;height:24px"><svg aria-hidden="true"><use href="#fe"/></svg></span><span>Ferdinand</span></a>
+      <nav aria-label="Footer"><a href="/download.html">Download</a><a href="/assess.html">Free audit</a><a href="/setup.html">Setup</a><a href="/security.html">Security</a><a href="https://app.heyferdinand.com/privacy">Privacy</a><a href="https://app.heyferdinand.com/terms">Terms</a><a href="https://app.heyferdinand.com/refunds">Refunds</a><a href="mailto:hello@heyferdinand.com">hello@heyferdinand.com</a></nav>
+      <span>&copy; 2026 Ferdinand</span>
+    </div>
+    <p class="credit">Sky: NASA/Goddard Scientific Visualization Studio and ESA/Gaia/DPAC. We use your internet address once to find your city. We do not save it.</p>
+    <div class="foot-word" aria-hidden="true">Ferdinand</div>
+  </div>
+</footer>
+<script src="/site.js" defer></script>
+<script src="/sky.js" defer></script>
+<script>(function(){var v=document.querySelector('.film video'),b=[].slice.call(document.querySelectorAll('.chaps button'));b.forEach(function(x){x.addEventListener('click',function(){v.currentTime=+x.dataset.at+.05;v.play();v.scrollIntoView({block:'center',behavior:'smooth'})})});v.addEventListener('timeupdate',function(){var t=v.currentTime,on=null;b.forEach(function(x){if(t>=+x.dataset.at)on=x});b.forEach(function(x){x.classList.toggle('on',x===on)})})})()</script>
+</body>
+</html>
