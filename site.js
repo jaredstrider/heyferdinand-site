@@ -21,6 +21,14 @@
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&more.open){shut();more.querySelector('summary').focus()}});
   }
 
+  /* Top bar: turns to glass after the first scroll; the phone menu closes on a link, outside and on Escape. */
+  var nav=document.getElementById('nav'),menu=document.querySelector('details.menu');
+  if(nav){var glass=function(){nav.classList.toggle('scrolled',window.scrollY>8)};window.addEventListener('scroll',glass,{passive:true});glass()}
+  if(menu){
+    document.addEventListener('click',function(e){if(menu.open&&(!menu.contains(e.target)||e.target.closest('a')))menu.removeAttribute('open')});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.open){menu.removeAttribute('open');menu.querySelector('summary').focus()}});
+  }
+
   if(BOOK_URL){
     [].forEach.call(document.querySelectorAll('a[data-book],a[data-start],a[data-call]'),function(a){
       var m=(a.getAttribute('href')||'').match(/[?&]a=([0-9a-f-]{36})/i);

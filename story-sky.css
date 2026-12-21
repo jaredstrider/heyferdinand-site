@@ -1,0 +1,88 @@
+/* Story layer: stars, down to earth, then the live sunrise. Loads after wide.css. */
+h1{font-size:min(6.4vw,14vh)}
+@media(min-aspect-ratio:2/1){h1{font-size:min(5vw,16vh)}}
+.hero .sub{max-width:30em}
+/* bottom left: one title, one small line */
+.here .whose{display:flex;align-items:baseline;gap:.28em;font-size:clamp(21px,1.55vw,54px);margin:0 0 .25em;flex-wrap:wrap}
+.pick-w{position:relative;display:inline-block}
+.pick{display:inline-flex;align-items:baseline;gap:.32em;font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.45);padding:0;cursor:pointer;transition:border-color .2s}
+.pick:hover,.pick[aria-expanded=true]{border-color:#fff}.pick:focus-visible{outline:2px solid #fff;outline-offset:5px;border-radius:6px}
+.pick svg{width:.5em;height:.34em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transform:translateY(-.12em);transition:transform .25s var(--v3-ease)}
+.pick[aria-expanded=true] svg{transform:translateY(-.12em) rotate(180deg)}
+/* the city menu: liquid glass. The stars shine through, the edge catches the light */
+.cities{position:absolute;left:calc(-14px*var(--z));bottom:calc(100% + 14px*var(--z));z-index:30;display:grid;grid-auto-flow:column;grid-template-rows:repeat(var(--rows,8),auto);grid-auto-columns:minmax(calc(156px*var(--z)),max-content);column-gap:calc(4px*var(--z));padding:calc(10px*var(--z));overflow:auto;scrollbar-width:none;border-radius:calc(28px*var(--z));
+ font-family:var(--v3-sans,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif);font-size:calc(15.5px*var(--z));line-height:1.2;letter-spacing:0;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.55);
+ background:linear-gradient(150deg,rgba(255,255,255,.17),rgba(255,255,255,.04) 42%,rgba(255,255,255,.1)),rgba(24,25,32,.3);-webkit-backdrop-filter:blur(14px) saturate(1.7) brightness(.82);backdrop-filter:blur(14px) saturate(1.7) brightness(.82);
+ box-shadow:inset 0 10px 22px -12px rgba(255,255,255,.38),inset 0 -12px 24px -14px rgba(255,255,255,.26),inset 0 0 28px rgba(255,255,255,.06),0 24px 60px rgba(0,0,0,.5);transform-origin:calc(60px*var(--z)) 100%;animation:glass-in .26s var(--v3-ease)}
+.cities::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;background:linear-gradient(140deg,rgba(255,255,255,.85),rgba(255,255,255,.14) 26%,rgba(255,255,255,.05) 58%,rgba(255,255,255,.22) 78%,rgba(255,255,255,.65));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.cities[hidden]{display:none}.cities::-webkit-scrollbar{display:none}
+.cities [role=option]{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:calc(40px*var(--z));padding:0 calc(14px*var(--z));border-radius:calc(18px*var(--z));white-space:nowrap;cursor:pointer;outline:0;transition:background .15s}
+.cities [role=option]:hover,.cities [role=option]:focus{background:rgba(255,255,255,.17);box-shadow:inset 0 .5px 0 rgba(255,255,255,.35)}
+.cities [aria-selected=true]{font-weight:600}.cities [aria-selected=true]::after{content:"";width:.42em;height:.75em;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-.1em,-.1em)}
+@keyframes glass-in{from{opacity:0;transform:scale(.94) translateY(8px)}}
+/* where the menu covers the words and buttons of the hero, they step back while it is open */
+.hero .sub,.hero .btns{transition:opacity .2s}
+@media(max-width:860px),(max-height:800px){.hero:has(.cities:not([hidden])) :is(.sub,.btns){opacity:0;pointer-events:none}}
+@media(prefers-reduced-motion:reduce){.cities{animation:none}.pick svg{transition:none}}
+@media(prefers-reduced-transparency:reduce){.cities{background:#2a2926;-webkit-backdrop-filter:none;backdrop-filter:none!important}}
+.here .real{font-size:calc(13.5px*var(--z));color:#c9c5bc}.here .real b{color:#c9c5bc;font-weight:400}
+/* words in the sky, work on the ground: each photo rises out of the stars and sinks back into the page */
+.scene{--ph:max(43vw,74vh);position:relative;isolation:isolate;border:0;padding:clamp(90px,16vh,260px) 0 calc(var(--ph)*.56)}
+.shot{position:absolute;left:0;right:0;bottom:0;height:var(--ph);z-index:-1;-webkit-mask-image:linear-gradient(transparent 0,rgba(0,0,0,.5) 24%,#000 46%,#000 84%,transparent 100%);mask-image:linear-gradient(transparent 0,rgba(0,0,0,.5) 24%,#000 46%,#000 84%,transparent 100%)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,70%) 100%;display:block}
+/* the building stays solid: no stars shine through it */
+#talk .shot{--m:linear-gradient(transparent 0,rgba(0,0,0,.5) 24%,#000 46%),radial-gradient(56% 74% at 104% 64%,#000 60%,transparent 85%);-webkit-mask:var(--m);mask:var(--m)}
+#talk .shot::after{content:"";position:absolute;inset:auto 0 0;height:24%;background:linear-gradient(transparent,#1d1c1a)}
+#see{background:#1d1c1a}#talk h2 span{white-space:nowrap}
+#clock{display:none}
+/* say it, ask it, tap it */
+#talk h2{font-size:clamp(40px,5.2vw,170px);text-shadow:0 2px 40px rgba(0,0,0,.5);max-width:none}
+.says{list-style:none;margin:clamp(22px,2.4vw,70px) 0 0;padding:0;width:min(100%,calc(600px*var(--z)))}
+.say{display:flex;align-items:flex-start;gap:calc(18px*var(--z));width:100%;text-align:left;background:none;border:0;color:#fff;padding:calc(15px*var(--z)) 0;cursor:pointer;font:inherit;opacity:.66;transition:opacity .25s}
+.say:hover,.say[aria-pressed=true]{opacity:1}
+.say:focus-visible{outline:2px solid #47abff;outline-offset:4px;border-radius:14px}
+.say small{display:block;font-size:calc(13.5px*var(--z));color:#d8d3c9}
+.said{display:block;font-family:var(--v3-serif);font-size:clamp(20px,1.6vw,54px);line-height:1.28;letter-spacing:-.012em;text-shadow:0 1px 14px rgba(0,0,0,.65);text-wrap:balance}
+.pl{flex:none;width:calc(44px*var(--z));height:calc(44px*var(--z));border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);margin-top:calc(4px*var(--z));transition:background .2s,color .2s}
+.say[aria-pressed=true] .pl{background:#fff;color:#000;border-color:#fff}
+.pl svg{width:46%;height:46%}.i-play{fill:currentColor}.i-stop{display:none;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.say.on .i-play{display:none}.say.on .i-stop{display:block}
+.talk-card{position:absolute;left:calc(var(--gut)/var(--z));bottom:calc(var(--ph)*.15/var(--z));zoom:var(--z);width:330px;background:rgba(35,34,31,.86);transition:opacity .25s,transform .25s}
+.talk-card.off{opacity:.0;transform:translateY(6px)}
+.talk-card b{font-size:15px}
+/* the film */
+.see-h{text-align:center;margin-bottom:clamp(24px,2.2vw,64px)}.see-h h2{margin-left:auto;margin-right:auto}.see-h .sub{margin:.6em auto 0}
+.film{border-radius:calc(28px*var(--z));overflow:hidden;border:1px solid var(--v3-hair);background:#0c0d12;aspect-ratio:16/9;margin:0 auto;max-width:min(62vw,calc(58vh*16/9))}
+.film video{width:100%;height:100%;display:block;object-fit:cover}.cut{position:relative;height:100%}.cut.tall{display:none}.film-play{position:absolute;inset:0;width:100%;border:0;background:rgba(8,9,14,.5);color:#111;font:inherit;font-weight:600;cursor:pointer;display:grid;place-items:center;grid-auto-flow:column;justify-content:center;color:transparent;font-size:0}.film-play::after{content:"Play, 35 seconds";grid-area:1/1;background:#fff;color:#111;font-size:calc(16px*var(--z));line-height:1;padding:1.1em 1.6em 1.1em 3em;border-radius:99px}.film-play svg{grid-area:1/1;z-index:1;width:calc(20px*var(--z));height:calc(20px*var(--z));color:#111;justify-self:start;margin-left:calc(20px*var(--z))}.film-play:focus-visible{outline:2px solid var(--v3-blue,#2997ff);outline-offset:-6px}.cut.on .film-play{display:none}.film-wait{height:100%;background:url(/assets/talk/demo-wait.jpg) center/cover}
+/* night and morning */
+#brain{--ph:max(43vw,74vh)}#brain .split{align-items:end}#brain .ask{background:rgba(35,34,31,.88)}
+#hires{padding-bottom:clamp(40px,5vw,120px)}#hires .shot{bottom:auto;top:0;height:calc(var(--ph) + 14vh)}
+#hires .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,12,10,.66),rgba(14,12,10,.42) 40%,transparent 62%)}
+#hires h2{max-width:9em;text-shadow:0 2px 34px rgba(0,0,0,.45)}#hires .eye{color:#e4e0d8}#hires .sub{color:#fff;max-width:26em;text-shadow:0 1px 14px rgba(0,0,0,.6)}
+#hires .ms-new{margin-top:calc(var(--ph)*.50)}
+.mods{padding:clamp(40px,4vw,110px) 0}.mods .models{margin:0;padding:0 var(--gut);overflow:hidden}
+.sec+.scene,.scene+.sec{border:0}
+@media(max-width:860px){
+ h1{font-size:13vw}
+ .here .whose{position:relative}.pick-w{position:static}.cities{left:-8px;transform-origin:50% 100%;grid-auto-columns:minmax(0,calc(50vw - 30px));width:calc(100vw - 24px);max-width:380px}.cities [role=option]{min-height:44px}
+ .here .whose{font-size:21px}.here .real{line-height:1.5}
+ .scene{--ph:64svh;padding:72px 0 calc(var(--ph)*.62)}
+ #talk{padding-bottom:calc(var(--ph)*.72)}#talk .shot img{object-position:84% 100%}
+ #talk h2{font-size:11vw}
+ .talk-card{left:20px;right:20px;width:auto;bottom:22px}
+ .see-h{text-align:left}.see-h h2{margin-left:0}.see-h .sub{margin:12px 0 0}.film{aspect-ratio:9/16;max-height:none;max-width:340px}.cut.wide{display:none}.cut.tall{display:block}
+ #brain .shot img{object-position:90% 100%}#hires .shot img{object-position:86% 100%}
+ #hires{padding-bottom:32px}#hires .shot{height:calc(var(--ph) + 190px)}#hires .ms-new{margin-top:calc(var(--ph)*.55)}.mods{padding:28px 0}
+}
+
+/* the board of marketing advisers: one question, three answers, one decision */
+.ms-board{zoom:var(--z);padding:26px 28px 24px}
+.ms-board .ms-q{font-family:var(--v3-serif);font-size:clamp(27px,2.3vw,34px);line-height:1.15;letter-spacing:-.015em;color:var(--v3-label);margin:26px 0 24px;text-wrap:balance}
+.ms-say{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ms-say p{margin:0;padding:18px 20px 22px;border-radius:18px;background:var(--v3-bg3,#34332f);font-size:18px;line-height:1.4;color:var(--v3-label)}
+.ms-say b,.ms-end p b{display:block;font-size:15px;font-weight:600;margin-bottom:6px;color:var(--v3-label2)}
+.ms-end{display:flex;align-items:center;justify-content:space-between;gap:18px 28px;margin-top:24px}
+.ms-end p{margin:0;font-size:20px;line-height:1.35;color:var(--v3-label)}.ms-end p b{color:var(--v3-tint-text,#cdb07e)}
+.ms-end .ms-act{flex:none}.ms-end .ms-b1,.ms-end .ms-b2{font-size:15px}.ms-end .ms-done{font-size:15px}
+.ms-board .ms-small{font-size:13.5px;margin-top:20px}
+@media(max-width:860px){.ms-board{padding:20px 18px}.ms-board .ms-q{margin:20px 0 18px}.ms-say{grid-template-columns:1fr;gap:10px}.ms-say p{padding:14px 16px 16px;font-size:17px}.ms-end{flex-direction:column;align-items:flex-start}.ms-end p{font-size:18px}}

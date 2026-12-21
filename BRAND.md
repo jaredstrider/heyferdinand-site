@@ -6,7 +6,7 @@ Version 1, 24 November 2026. One page for everything people see: the website, th
 
 **You talk. Ferdinand does the rest.** Every business gets a full team: Ferdinand, an assistant you speak to, and AI employees that do the admin, the follow-ups and the enquiries. Nothing goes out without a person's yes.
 
-The brand should feel like a first-party Apple app that happens to run a small business's back office: calm, black, exact, with one blue and real work on every screen.
+The brand should feel like a first-party Apple app that happens to run a small business's back office: calm, warm, exact, with earth tones and real work on every screen.
 
 ## 2. Names and words
 
@@ -34,35 +34,36 @@ The brand should feel like a first-party Apple app that happens to run a small b
 
 ## 4. Colour
 
-One black canvas, one blue, and status colours that always mean something.
+Changed on 15 December 2026 (Jared: "We're going away from the harsh colors"). One warm dark canvas, eight earth tones, and status colours that always mean something. The app tokens in `app/docs/DESIGN.md` (v3.2, v3.8b, v3.8c) are the source.
 
 | Role | Dark (default) | Light (by choice) |
 |---|---|---|
-| Canvas | `#000000` | `#F2F2F7` |
-| Group, card | `#1C1C1E` | `#FFFFFF` |
-| Control, row inside a card | `#2C2C2E` | `#E5E5EA` |
-| Text | `#FFFFFF` | `#000000` |
-| Secondary text | white at 60% | `#3C3C43` at 60% |
-| Quiet text, chevrons | white at 30% | `#3C3C43` at 30% |
-| **Ferdinand blue** (tint) | `#0091FF` | `#0068D6` |
-| Success | `#30D158` | `#34C759` |
-| Needs a look | `#FF9230` | `#C45500` |
-| Caution | `#FFD600` | `#96630F` |
-| Error, destructive | `#FF4245` | `#E0262B` |
+| Canvas | `#1D1C1A` | `#F5F3EE` |
+| Group, card | `#2A2926` | `#FFFFFF` |
+| Control, row inside a card | `#34332F` | `#ECE9E2` |
+| Text | `#F4F2EE` | `#1D1C1A` |
+| Secondary text | `#A29E96` | `#67635B` |
+| **Slate** (focus, counts) | `#56718F` | `#4C637E` |
+| **Ochre** (a highlighted word) | `#CDB07E` | `#755A2C` |
+| Success | `#9DB392` | `#4D6848` |
+| Needs a look | `#D69E80` | `#8F4F33` |
+| Error, destructive | `#D9908A` | `#8F3E42` |
 
-- Blue is for what you can tap or what is live: links, the selected tab, focus rings, the speaking wave, a new item's ring. Never for headings or body text.
+- **The eight earth tones:** slate `#56718F`, sage `#64805F`, terracotta `#AE6240`, plum `#7C6283`, teal `#3E7B78`, ochre `#A17C3F`, brick `#98474B`, brown `#7F6048`.
+- A thing to tap is a button. Never use coloured words for it. A link in a sentence is underlined in the colour of the sentence.
+- Never put a coloured outline round a card.
 - A status colour always comes with a word or symbol.
-- **AI employee colours** are fixed and reserved. Each is drawn as its animal in white on a solid circle of its colour, with no ring, halo or tint:
+- **AI employees** are a white animal (front view) on a rounded square in an earth tone. The corner is 29% of the side, the animal 74%. No ring, halo or tint. These are the standard colours; a customer can change them:
 
 | AI employee | Animal | Colour |
 |---|---|---|
-| AI Sales Outbound | lion | `#1E86FC` |
-| AI Receptionist | leopard | `#14C16F` |
-| AI Marketer | rhino | `#8F59F9` |
-| AI Bookkeeper (coming soon) | buffalo | `#F59312`, grey while coming soon |
-| A company's own AI bot | its chosen animal | its chosen colour from `#FD690F #13B7A2 #FB2B3E #A06B39` |
-
-- **Pipeline stages** go from grey-blue to Ferdinand blue: New `#7A8291`, Contacted `#6F84AB`, Replied `#567AB7`, Meeting `#5183DB`, Proposal `#0091FF`. Won is green.
+| AI Sales Outbound | lion | slate |
+| AI Marketer | rhino | plum |
+| AI Bookkeeper | buffalo | ochre |
+| AI Marketing Engineer | leopard | terracotta |
+| Recruitment | lion | sage |
+| Property | buffalo | teal |
+| A company's own AI bot | its chosen animal | its chosen earth tone |
 
 ## 5. Type
 
@@ -75,7 +76,7 @@ One black canvas, one blue, and status colours that always mean something.
 | Hero line | 46 to 104 px, 500, tracking -0.035em | 34/41, 700 (large title) |
 | Section heading | 30 to 52 px, 500, tracking -0.035em | 22/28, 700 |
 | Lead paragraph | 17 to 21 px, 60% white | 17/22 |
-| Eyebrow over a heading | 15 px, 500, 60% white, with a 6 px blue dot before it | not used |
+| Eyebrow over a heading | 15 px, 500, 60% white, with a 6 px terracotta dot before it | not used |
 | Label over a figure | 13 to 15 px, 60% white, sentence case | 13, grey, sentence case |
 
 Letter-spacing is 0 in the apps. Only the website's big headings are tightened.
@@ -94,8 +95,8 @@ These are Ferdinand's and are used only where listed.
 | Signature | Where | Rule |
 |---|---|---|
 | White elephant mark | everywhere | see Logo |
-| Voice orb | the app's Today first screen | blue sphere that breathes; swells while you speak |
-| Edge glow and three-line wave | the Talk screen; the website's last call | coloured rim while listening; the wave is white, blue and violet |
+| Voice orb | the app's Today first screen | soft slate sphere that breathes; swells while you speak |
+| Edge glow and three-line wave | the Talk screen; the website's last call | coloured rim while listening; the wave is white and slate |
 | Blue aurora | website hero only | three soft blurred blobs, 35% opacity, desaturated |
 | Soft blue glow | website: top of the hero, pricing and AI employee bands; behind Today's orb in the app | a radial wash at 7 to 11%, never on buttons, bars, tabs or cards |
 

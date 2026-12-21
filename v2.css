@@ -108,11 +108,6 @@ footer .cols3 a,footer .cols3 span{color:var(--muted)!important}
 .ad-c[data-emp=marketer]{--emp:var(--emp-marketer)}
 .ad-c[data-emp=own]{--emp:var(--emp-own)}
 .ad-c[data-emp] .who::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--emp);margin:0 8px 1px 0;vertical-align:middle}
-/* Not built yet (the AI Bookkeeper): "Coming soon" where the price would be, and nothing to buy. */
-.ad-c.soon .who::before{background:#64615b!important}
-.ad-c.soon .amt{font-size:28px!important;line-height:44px;color:var(--muted)}
-.ad-c.soon .per{color:var(--muted)!important}
-.ad-c.soon ul{color:var(--muted)}
 .x-row.x-soon{cursor:default}
 .x-row.x-soon>div{font-size:15.5px}
 .x-row.x-soon .x-dash{width:18px;height:18px;border:1px dashed var(--line2);border-radius:4px}
