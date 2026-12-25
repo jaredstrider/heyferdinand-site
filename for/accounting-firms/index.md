@@ -95,6 +95,6 @@ No. No email, customer record, file or voice call is given to an AI model to tra
 
 ## Film
 
-[Watch an accounting firm use it.](https://heyferdinand.com/watch-accounting.html) (8:55, with captions and the full words on the page)
+[Watch an accounting firm use it.](https://heyferdinand.com/watch-accounting.html) (8:41, with captions and the full words on the page)
 
 Book a call: https://app.heyferdinand.com/book/jared

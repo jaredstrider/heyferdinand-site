@@ -13,7 +13,7 @@ The brand should feel like a first-party Apple app that happens to run a small b
 | Say | Never say |
 |---|---|
 | Ferdinand (he) | the bot, the AI, Ferdy |
-| AI employees: AI Sales Outbound, AI Receptionist, AI Marketer, AI Bookkeeper | bots (for these), AI Sales Rep, AI Rep Assistant |
+| AI employees: AI Sales Outbound, AI Receptionist, AI Marketer | bots (for these), AI Sales Rep, AI Rep Assistant |
 | AI bots: a company's own bots that work on a computer | own AI employee |
 | Approve, Edit, Decline | Done, Submit, OK |
 | Start free, Sign in, Sign up | Get started now!, Try it today, Log in |
@@ -59,7 +59,6 @@ Changed on 15 December 2026 (Jared: "We're going away from the harsh colors"). O
 |---|---|---|
 | AI Sales Outbound | lion | slate |
 | AI Marketer | rhino | plum |
-| AI Bookkeeper | buffalo | ochre |
 | AI Marketing Engineer | leopard | terracotta |
 | Recruitment | lion | sage |
 | Property | buffalo | teal |

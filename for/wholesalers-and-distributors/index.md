@@ -95,6 +95,6 @@ No. No email, customer record, file or voice call is given to an AI model to tra
 
 ## Film
 
-[Watch a wholesaler use it.](https://heyferdinand.com/watch-wholesale.html) (9:24, with captions and the full words on the page)
+[Watch a wholesaler use it.](https://heyferdinand.com/watch-wholesale.html) (9:16, with captions and the full words on the page)
 
 Book a call: https://app.heyferdinand.com/book/jared

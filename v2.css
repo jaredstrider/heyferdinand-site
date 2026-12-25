@@ -96,15 +96,15 @@ footer .cols3 a,footer .cols3 span{color:var(--muted)!important}
 #r-team{grid-template-columns:repeat(2,minmax(0,1fr))}
 
 /* Employee colours: the app's own (DESIGN 12.3). AI Sales Outbound blue lion, AI Receptionist green leopard,
-   AI Marketer purple rhino, AI Bookkeeper amber buffalo; an own AI bot keeps the colour its owner picked. */
-:root{--emp-ferdinand:#0091ff;--emp-sales:#1E86FC;--emp-reception:#14C16F;--emp-marketer:#8F59F9;--emp-books:#F59312;--emp-own:#FD690F;
-  --emp-sales-soft:rgba(30,134,252,.16);--emp-reception-soft:rgba(20,193,111,.16);--emp-marketer-soft:rgba(143,89,249,.16);--emp-books-soft:rgba(245,147,18,.16);--emp-own-soft:rgba(253,105,15,.16)}
+   AI Marketer purple rhino; an own AI bot keeps the colour its owner picked. */
+:root{--emp-ferdinand:#0091ff;--emp-sales:#1E86FC;--emp-reception:#14C16F;--emp-marketer:#8F59F9;--emp-own:#FD690F;
+  --emp-sales-soft:rgba(30,134,252,.16);--emp-reception-soft:rgba(20,193,111,.16);--emp-marketer-soft:rgba(143,89,249,.16);--emp-own-soft:rgba(253,105,15,.16)}
 /* AI employee cards (#hires, assessment results): the employee colour as a 6px dot before the name. Spec F, dark theme. */
 .ad-c{position:relative;overflow:hidden}
 .ad-c[data-emp=ferdinand]{--emp:var(--emp-ferdinand)}
 .ad-c[data-emp=sales]{--emp:var(--emp-sales)}
 .ad-c[data-emp=reception]{--emp:var(--emp-reception)}
-.ad-c[data-emp=books]{--emp:var(--emp-books)}
+
 .ad-c[data-emp=marketer]{--emp:var(--emp-marketer)}
 .ad-c[data-emp=own]{--emp:var(--emp-own)}
 .ad-c[data-emp] .who::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--emp);margin:0 8px 1px 0;vertical-align:middle}

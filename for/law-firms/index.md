@@ -95,6 +95,6 @@ No. No email, customer record, file or voice call is given to an AI model to tra
 
 ## Film
 
-[Watch a law firm use it.](https://heyferdinand.com/watch-law.html) (8:49, with captions and the full words on the page)
+[Watch a law firm use it.](https://heyferdinand.com/watch-law.html) (8:42, with captions and the full words on the page)
 
 Book a call: https://app.heyferdinand.com/book/jared

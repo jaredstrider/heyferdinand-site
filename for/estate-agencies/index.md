@@ -95,6 +95,6 @@ No. No email, customer record, file or voice call is given to an AI model to tra
 
 ## Film
 
-[Watch an estate agency use it.](https://heyferdinand.com/watch-property.html) (9:25, with captions and the full words on the page)
+[Watch an estate agency use it.](https://heyferdinand.com/watch-property.html) (9:18, with captions and the full words on the page)
 
 Book a call: https://app.heyferdinand.com/book/jared

@@ -95,6 +95,6 @@ No. No email, customer record, file or voice call is given to an AI model to tra
 
 ## Film
 
-[Watch an insurance broker use it.](https://heyferdinand.com/watch-insurance.html) (9:23, with captions and the full words on the page)
+[Watch an insurance broker use it.](https://heyferdinand.com/watch-insurance.html) (9:16, with captions and the full words on the page)
 
 Book a call: https://app.heyferdinand.com/book/jared

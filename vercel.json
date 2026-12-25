@@ -50,8 +50,8 @@
       "permanent": false
     },
     {
-      "source": "/assets/vsl/:name(.*)-2026-12-20c:rest(.*)",
-      "destination": "/assets/vsl/:name-2026-12-21a:rest",
+      "source": "/assets/vsl/ferdinand-:kind(accounting|advice|agency|insurance|law|other|property|recruitment|vsl|wholesale)-2026-12-:day(14[a-f]|15[a-f]|16[a-f]|17[a-f]|18[a-f]|20[a-f]|21[a-f]):rest(.*)",
+      "destination": "/assets/vsl/ferdinand-:kind-2026-12-22a:rest",
       "permanent": false
     }
   ]
